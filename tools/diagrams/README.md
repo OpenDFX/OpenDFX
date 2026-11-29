@@ -113,3 +113,4 @@ KiCad example files will be offered for download alongside diagrams where a real
 | D68 | Legend beside vias, over tented vias (acceptable, slightly distorted) and over open vias (clipped), with a cross-section of ink over a tented via (PCB-DFM-045) | `trials/python-68-legend-over-vias.svg` |
 | D69 | Designators that read from two edges of the board, not four (PCB-DFA-127) | `trials/python-69-legend-orientation.svg` |
 | D70 | A callout box: a box round tightly packed parts and a map box beside it with their designators in the same places (PCB-DFA-128) | `trials/python-70-legend-callout-box.svg` |
+| D71 | One 0.4 mm-pitch QFN footprint (after one maker's 7 × 7 mm, 56-pin land pattern) with mask openings at 1:1, 0.02 mm and 0.10 mm (no dam left), whole and with two pads on each side of a corner enlarged (PCB-DFM-046) | `trials/python-71-ldi-expansion.svg` |

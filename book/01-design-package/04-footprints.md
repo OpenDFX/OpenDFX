@@ -146,6 +146,7 @@ Without it, the solder runs together along the row into one long bridge.
 **Typical values:** 0.25 mm (10 mil) between copper pads, made up of 0.075 mm (3 mil) of mask registration on each side and a 0.1 mm (4 mil) dam in the middle.
 Green solder mask can hold a 0.075 mm (3 mil) dam, but 0.1 mm is recommended for every color.
 Where the pitch is too fine for 0.25 mm between pads (0.4 mm pitch, for example), trim the copper pads, or use a fab that images solder mask with a laser, which needs less registration: 0.2 mm copper and a 0.3 mm opening leaves the same 0.1 mm dam.
+At a fab whose laser line holds openings the same size as the pads, 0.2 mm copper leaves a 0.2 mm dam (see [PCB-DFM-046](../03-bare-board-fabrication/07-solder-mask.md#pcb-dfm-046-where-pads-are-close-together-ask-for-laser-imaged-mask-and-open-it-to-the-size-of-the-pad)).
 Never give up the dam itself.
 
 ![D10: Enlarged and drawn to scale: three pads of a 0.5 mm-pitch part, 0.25 mm wide and 0.25 mm apart, each in its own mask opening 0.075 mm larger on each side, leaving a 0.1 mm solder mask dam between them; below, the same pads in one large opening with no dams.](images/mask-dam.svg)
@@ -158,11 +159,11 @@ At the bottom, the same pads share one large opening, with bare board between th
 **What goes wrong if you don't:** Solder bridges across a whole row of pins, which then have to be cleared by hand on every board.
 
 **Applies to:** General practice.
-Laser-imaged solder mask varies by fab; check with yours.
+Laser-imaged solder mask varies by fab; check with yours (see [PCB-DFM-046](../03-bare-board-fabrication/07-solder-mask.md#pcb-dfm-046-where-pads-are-close-together-ask-for-laser-imaged-mask-and-open-it-to-the-size-of-the-pad)).
 
 **Sources:** [“Gloves not Mittens”](https://www.buzzsprout.com/1066066/episodes/19269842-gloves-not-mittens) (Jun 2026), [21:00](https://www.buzzsprout.com/1066066/episodes/19269842?t=1260)–23:00 and [26:00](https://www.buzzsprout.com/1066066/episodes/19269842?t=1560)–28:00; [“The PCB CAM Process w/ Dave Wilcox”](https://www.buzzsprout.com/1066066/episodes/8226431-the-pcb-cam-process-w-dave-wilcox) (Mar 2021), [36:00](https://www.buzzsprout.com/1066066/episodes/8226431?t=2160)–41:00; [“An EDA Tool Walks Into a CM w/ Fusion 360 Electronics Product Manager, Ben Jordan”](https://www.buzzsprout.com/1066066/episodes/9171908-an-eda-tool-walks-into-a-cm-w-fusion-360-electronics-product-manager-ben-jordan) (Sep 2021), [56:00](https://www.buzzsprout.com/1066066/episodes/9171908?t=3360)–58:00; [“An overview of bare PCB fabrication w/ Dave Wilcox”](https://www.buzzsprout.com/1066066/episodes/6388663-an-overview-of-bare-pcb-fabrication-w-dave-wilcox) (Nov 2020), [12:00](https://www.buzzsprout.com/1066066/episodes/6388663?t=720); [Solder Mask Dams Between Fine Pitch Devices](https://www.worthingtonassembly.com/blog/2021/11/19/solder-mask-dams-between-fine-pitch-devices) (Worthington Assembly, 2021).
 
-*Last reviewed: 2026-11-03*
+*Last reviewed: 2026-11-29*
 
 ---
 

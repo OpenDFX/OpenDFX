@@ -246,6 +246,8 @@ class Sheet:
             self.d.append(dw.Line(X2, Y, X2 + 14 * f, Y, class_="dim"))
             self._arrowhead(X1, Y, 0)
             self._arrowhead(X2, Y, math.pi)
+        if not label:
+            return
         if inside:
             ty = Y - 5 * f if text_above else Y + 15 * f
             self.d.append(dw.Text(label, self.fs(12), (X1 + X2) / 2, ty, text_anchor="middle", class_="dimtxt"))
@@ -273,6 +275,8 @@ class Sheet:
             self.d.append(dw.Line(X, Y2, X, Y2 + 14 * f, class_="dim"))
             self._arrowhead(X, Y1, math.pi / 2)
             self._arrowhead(X, Y2, -math.pi / 2)
+        if not label:
+            return
         tx = X - 6 * f if text_left else X + 6 * f
         self.d.append(dw.Text(label, self.fs(12), tx, (Y1 + Y2) / 2 + 4 * f, text_anchor="end" if text_left else "start",
                               class_="dimtxt"))
