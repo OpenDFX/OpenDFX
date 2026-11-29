@@ -699,19 +699,20 @@ def _ldi_expansion(W, H):
     # D71 (PCB-DFM-046): one 0.4 mm-pitch QFN footprint with three solder mask expansions.
     # The footprint follows one maker's published land pattern for a 7 x 7 mm, 56-pin QFN at 0.4 mm pitch:
     # pads 0.2 by 0.875 mm from 3.0 to 3.875 mm off center, ground pad 3.2 mm square.
-    s = Sheet(W, H, "Mask expansion on a 0.4 mm-pitch QFN: 1:1, 0.02 mm and 0.05 mm",
+    s = Sheet(W, H, "Mask expansion on a 0.4 mm-pitch QFN: 1:1, 0.02 mm and 0.10 mm",
               "Drawn to scale, plan views of the footprint of a 7 by 7 mm, 56-pin QFN with 0.4 mm pitch: pads 0.2 mm "
               "wide and 0.875 mm long, 0.2 mm apart, round a 3.2 mm ground pad. Top row: the whole footprint three "
-              "times, with mask openings the same size as the pads (1:1), 0.02 mm larger on each side, and 0.05 mm "
-              "larger on each side. Bottom row: the corner of each, enlarged. At 1:1 the mask meets the copper and "
-              "the dam between pads is 0.2 mm wide. At 0.02 mm a thin line of bare board shows round each pad and the "
-              "dam is 0.16 mm. At 0.05 mm a wider line shows and the dam is 0.1 mm, the least to plan for.",
+              "times, with mask openings the same size as the pads (1:1), 0.02 mm larger on each side, and 0.1 mm "
+              "larger on each side. Bottom row: two pads on each side of one corner, enlarged. At 1:1 the mask meets "
+              "the copper and the dam between pads is 0.2 mm wide. At 0.02 mm a thin line of bare board shows round "
+              "each pad and the dam is 0.16 mm. Marked wrong, at 0.1 mm the openings run into each other and no dam "
+              "is left.",
               scale=31, ox=40, oy=110)
     f = s.f
     P, PW, P0, P1, EP, RX = 0.4, 0.2, 3.0, 3.875, 3.2, 0.04
     CEN = [-2.6 + i * P for i in range(14)]
-    cases = [(0.0, "1:1, no expansion", "Dam 0.20 mm"), (0.02, "0.02 mm expansion", "Dam 0.16 mm"),
-             (0.05, "0.05 mm expansion", "Dam 0.10 mm")]
+    cases = [(0.0, "\u2713 1:1, no expansion", "Dam 0.20 mm"), (0.02, "\u2713 0.02 mm expansion", "Dam 0.16 mm"),
+             (0.1, "\u2717 0.10 mm expansion", "No dam")]
 
     def pads():
         out = []
@@ -727,13 +728,20 @@ def _ldi_expansion(W, H):
             add(s.R(cx - EP / 2, cy - EP / 2, EP, EP, cu, rx=0.1))
             for x, y, w, h in pads():
                 add(s.R(cx + x, cy + y, w, h, cu, rx=RX))
-        openings = [s.R(cx + x - e, cy + y - e, w + 2 * e, h + 2 * e, "bg", rx=RX + e) for x, y, w, h in pads()]
+        if 2 * e >= P - PW:                   # the openings meet: one opening along each row of pads
+            lo, hi = CEN[0] - PW / 2 - e, CEN[-1] + PW / 2 + e
+            openings = [s.R(cx + lo, cy + sg * (P0 + P1) / 2 - (P1 - P0) / 2 - e, hi - lo, P1 - P0 + 2 * e, "bg",
+                            rx=RX + e) for sg in (-1, 1)]
+            openings += [s.R(cx + sg * (P0 + P1) / 2 - (P1 - P0) / 2 - e, cy + lo, P1 - P0 + 2 * e, hi - lo, "bg",
+                             rx=RX + e) for sg in (-1, 1)]
+        else:
+            openings = [s.R(cx + x - e, cy + y - e, w + 2 * e, h + 2 * e, "bg", rx=RX + e) for x, y, w, h in pads()]
         openings.append(s.R(cx - EP / 2 - e, cy - EP / 2 - e, EP + 2 * e, EP + 2 * e, "bg", rx=0.1 + e))
         s.board_view((cx + win[0], cy + win[1], win[2], win[3]), geom, openings)
 
     # top row: the whole footprint, three times
     FULL, GAP = 8.6, 1.4
-    ZX, ZY, ZW = -4.05, 1.15, 2.9            # the corner shown enlarged below
+    ZX, ZY, ZW = -4.0, 2.0, 2.0              # the corner shown enlarged below: two pads on each side
     for k, (e, title, _) in enumerate(cases):
         cx = FULL / 2 + k * (FULL + GAP)
         view(cx, FULL / 2, e, (-FULL / 2, -FULL / 2, FULL, FULL))
@@ -742,27 +750,28 @@ def _ldi_expansion(W, H):
     top_end = s.Y(FULL)
 
     # bottom row: the corner of each, enlarged
-    s.scale = 94
-    s.ox, s.oy = 40, top_end + 52 * f
-    Z = ZW + 0.3                              # pitch of the enlarged views, in mm at the new scale
-    s.ox = 40 + (W - 80 - s.L(3 * ZW + 2 * 0.3)) / 2
+    G = 0.3                                   # gap between the enlarged views, in mm at the new scale
+    s.scale = (W - 120) / (3 * ZW + 2 * G)
+    s.oy = top_end + 52 * f
+    Z = ZW + G
+    s.ox = 40 + (W - 80 - s.L(3 * ZW + 2 * G)) / 2 + 20
     for k, (e, title, dam) in enumerate(cases):
         cx, cy = -ZX + k * Z, -ZY             # put the window's top left at (k * Z, 0)
         view(cx, cy, e, (ZX, ZY, ZW, ZW))
         s.text(dam, s.X(k * Z + ZW / 2), s.Y(0) - 10 * f, size=14, anchor="middle", weight="600", px=True)
-        x1, x2 = cx - 2.6 + PW / 2 + e, cx - 2.2 - PW / 2 - e      # the dam between two bottom-row pads
-        s.dim_h(x1, x2, ZW + 0.2, "", ext_from=cy + P1 + e + 0.02)
-    bot = s.Y(ZW + 0.2)
+        if 2 * e < P - PW:                    # the dam between the two left-side pads
+            s.dim_v(cy + 2.2 + PW / 2 + e, cy + 2.6 - PW / 2 - e, k * Z - 0.14, "", ext_from=cx - P1 - e - 0.02)
+    bot = s.Y(ZW)
     # balloons, all in the enlarged views
-    row = bot + 34 * f
-    s.balloon(1, (-ZX - 3.875 + 0.3, -ZY + 2.6 + PW / 2), (s.X(0.5), row),
+    row = bot + 40 * f
+    s.balloon(1, (-ZX - 2.6, -ZY + P1), (s.X(1.4), row),
               "Mask opening the same size as the pad", "The mask meets the copper; no bare board shows")
-    s.balloon(2, (-ZX + 1 * Z - 1.8, -ZY + P1 + 0.01), (s.X(Z + 2.2), row),
-              "0.02 mm of bare board round each pad", "About the accuracy of a laser-imaged mask")
-    s.balloon(3, (-ZX + 2 * Z - 1.8, -ZY + P1 + 0.025), (s.X(2 * Z + 2.2), row),
-              "0.05 mm of bare board round each pad", "Common where mask is exposed through film")
-    s.balloon(4, (-ZX + 2 * Z - 1.6, -ZY + 3.4), (s.X(2 * Z + 2.5), row),
+    s.balloon(2, (-ZX + Z - 2.4, -ZY + 3.4), (s.X(Z + 1.6), row),
               "The dam: mask left between two pads", "At least 0.1 mm (PCB-DFA-032)")
+    s.balloon(3, (-ZX + Z - 2.2, -ZY + P1 + 0.01), (s.X(Z + 1.8), row),
+              "0.02 mm of bare board round each pad", "About the accuracy of a laser-imaged mask")
+    s.balloon(4, (-ZX + 2 * Z - 2.4, -ZY + 3.4), (s.X(2 * Z + 1.6), row),
+              "0.1 mm round each pad: the openings meet", "No dam is left; solder can bridge the pads")
     y = foot(s, row + 44 * f, [
         "Drawn to scale. Footprint after one maker's land pattern for a 7 by 7 mm, 56-pin QFN.",
         "The blue boxes mark the corners enlarged in the bottom row."], x0=40,

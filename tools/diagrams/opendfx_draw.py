@@ -275,6 +275,8 @@ class Sheet:
             self.d.append(dw.Line(X, Y2, X, Y2 + 14 * f, class_="dim"))
             self._arrowhead(X, Y1, math.pi / 2)
             self._arrowhead(X, Y2, -math.pi / 2)
+        if not label:
+            return
         tx = X - 6 * f if text_left else X + 6 * f
         self.d.append(dw.Text(label, self.fs(12), tx, (Y1 + Y2) / 2 + 4 * f, text_anchor="end" if text_left else "start",
                               class_="dimtxt"))

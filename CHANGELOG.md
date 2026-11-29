@@ -9,7 +9,7 @@ The book's version is in `CITATION.cff`, and on the title page of the PDF and EP
 
 ## Next version
 
-- New: PCB-DFM-046, where pads are close together, ask for laser-imaged mask and open it to the size of the pad, with drawing D71: one 0.4 mm-pitch QFN footprint with mask openings at 1:1, 0.02 mm and 0.05 mm.
+- New: PCB-DFM-046, where pads are close together, ask for laser-imaged mask and open it to the size of the pad, with drawing D71: one 0.4 mm-pitch QFN footprint with mask openings at 1:1, 0.02 mm and 0.10 mm.
 - PCB-DFA-032 and PCB-DFM-035 now link to PCB-DFM-046.
 
 ## Version 1.0, released 2026-11-25
