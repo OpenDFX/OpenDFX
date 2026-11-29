@@ -3489,14 +3489,14 @@ recommendations:
   typical_values: |-
     Some widely used design programs set an expansion of 0.1 mm (4 mil) on each side by default. An expansion of 0.05 mm (2 mil) on each side is a common default at fabs. With laser imaging, an expansion of 0 to 0.03 mm on each side is possible. One fab gives the accuracy of its laser line as 0.02 to 0.025 mm either way. That fab offers 1:1 openings on its laser line; another sets its smallest expansion there at 0.03 mm. At one fab, white and clear mask, exposed through film, needs an expansion of 0.1 mm on each side.
 
-    | Pads | Space between pads | Dam at 0.05 mm | Dam at 0.02 mm | Dam at 1:1 |
+    | Pads | Space between pads | Dam at 1:1 | Dam at 0.02 mm | Dam at 0.10 mm |
     |---|---|---|---|---|
-    | 0.5 mm pitch, pads 0.3 mm wide | 0.2 mm | 0.1 mm | 0.16 mm | 0.2 mm |
-    | 0.4 mm pitch, pads 0.2 mm wide | 0.2 mm | 0.1 mm | 0.16 mm | 0.2 mm |
-    | 0.35 mm pitch, pads 0.17 mm wide | 0.18 mm | 0.08 mm | 0.14 mm | 0.18 mm |
-    | 01005 (0402 metric), as in [PCB-DFA-029](https://opendfx.org/01-design-package/04-footprints/#pcb-dfa-029-use-proven-footprints-for-chip-resistors-and-capacitors) | 0.16 mm | 0.06 mm | 0.12 mm | 0.16 mm |
+    | 0.5 mm pitch, pads 0.3 mm wide | 0.2 mm | 0.2 mm | 0.16 mm | None |
+    | 0.4 mm pitch, pads 0.2 mm wide | 0.2 mm | 0.2 mm | 0.16 mm | None |
+    | 0.35 mm pitch, pads 0.17 mm wide | 0.18 mm | 0.18 mm | 0.14 mm | None |
+    | 01005 (0402 metric), as in [PCB-DFA-029](https://opendfx.org/01-design-package/04-footprints/#pcb-dfa-029-use-proven-footprints-for-chip-resistors-and-capacitors) | 0.16 mm | 0.16 mm | 0.12 mm | None |
 
-    A dam of 0.1 mm is the least to plan for. The last two rows keep one only at 0.02 mm or 1:1. At 0.1 mm, none of the rows keeps a dam at all.
+    A dam of 0.1 mm is the least to plan for. At the fabs' common default of 0.05 mm, the first two rows keep a 0.1 mm dam, and the last two don't.
   what_goes_wrong: The fab removes the dam and opens the mask round the whole row of pads, and solder bridges from pad to pad at assembly. Or it trims your pads to make room, and the boards don't match your files. If you draw 1:1 openings for a fab that uses film, the mask can land on the edge of the pads instead, which makes them smaller and uneven.
   example: One assembler that builds many boards with 0.4 mm and 0.3 mm-pitch parts keeps a 0.1 mm dam on every one of them. Where the pads leave no room for both the dam and the usual expansion, it gives up the expansion instead, and has the mask laser-imaged at 1:1.
   applies_to: Varies by manufacturer; check with yours. Laser imaging costs more, not every fab has it, and some fabs run only multilayer boards on their laser line.
