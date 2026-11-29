@@ -80,6 +80,7 @@ PCB-DFM-033: [release]  # Choose green solder mask and white legend unless you h
 PCB-DFA-078: [routing]  # Keep a solder mask web between every via and the pad beside it, or tent the via
 PCB-DFM-034: [library]  # Clear solder mask from non-plated holes by about 0.1 mm, with no thin ring left
 PCB-DFM-035: [library, release]  # Expect the fab to trim pads to keep mask dams, and check what they changed
+PCB-DFM-046: [library, release]  # Where pads are close together, ask for laser-imaged mask and open it to the size of the pad
 PCB-DFA-079: [library]  # For BGAs, use copper-defined pads unless the part maker says otherwise
 PCB-DFA-082: [routing]  # Join BGA and leadless pads to copper pours with a short trace, not straight into the pour
 PCB-DFM-036: [release]  # Always name the surface finish on the fabrication drawing

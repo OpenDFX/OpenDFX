@@ -10,7 +10,7 @@ citation: Denney, C. (2026). OpenDFX for Printed Circuit Boards (Version 1.0). h
 note: 'These are recommendations, not rules. Each record links to its page in the book, which has the full text, drawings and sources. Records with a `checks` field are also checked by the OpenDFX KiCad design-rules file (https://opendfx.org/opendfx.kicad_dru): run KiCad''s design rule check with it after placing and routing a board, and look up each report by its recommendation''s permanent address. See https://opendfx.org/kicad/.'
 website: https://opendfx.org
 repository: https://github.com/OpenDFX/OpenDFX
-count: 192
+count: 193
 recommendations:
 - id: PCB-DFM-008
   title: Send one complete fabrication package, in one format, from one revision
@@ -1005,9 +1005,9 @@ recommendations:
   - library
   recommendation: Give every pad of a fine-pitch part (0.5 mm pitch and finer) its own solder mask opening, so a thin strip of mask (a dam) separates each pad from the next. Never use one large mask opening around a whole row of pads. If your fab says the dams are too thin, ask what they can do rather than accept their removal. What's easy for the fab may make the assembler's work very difficult.
   why: During reflow, solder flows wherever there's bare copper. A dam between the pads keeps each joint separate. Without it, the solder runs together along the row into one long bridge.
-  typical_values: '0.25 mm (10 mil) between copper pads, made up of 0.075 mm (3 mil) of mask registration on each side and a 0.1 mm (4 mil) dam in the middle. Green solder mask can hold a 0.075 mm (3 mil) dam, but 0.1 mm is recommended for every color. Where the pitch is too fine for 0.25 mm between pads (0.4 mm pitch, for example), trim the copper pads, or use a fab that images solder mask with a laser, which needs less registration: 0.2 mm copper and a 0.3 mm opening leaves the same 0.1 mm dam. Never give up the dam itself.'
+  typical_values: '0.25 mm (10 mil) between copper pads, made up of 0.075 mm (3 mil) of mask registration on each side and a 0.1 mm (4 mil) dam in the middle. Green solder mask can hold a 0.075 mm (3 mil) dam, but 0.1 mm is recommended for every color. Where the pitch is too fine for 0.25 mm between pads (0.4 mm pitch, for example), trim the copper pads, or use a fab that images solder mask with a laser, which needs less registration: 0.2 mm copper and a 0.3 mm opening leaves the same 0.1 mm dam. At a fab whose laser line holds openings the same size as the pads, 0.2 mm copper leaves a 0.2 mm dam (see [PCB-DFM-046](https://opendfx.org/03-bare-board-fabrication/07-solder-mask/#pcb-dfm-046-where-pads-are-close-together-ask-for-laser-imaged-mask-and-open-it-to-the-size-of-the-pad)). Never give up the dam itself.'
   what_goes_wrong: Solder bridges across a whole row of pins, which then have to be cleared by hand on every board.
-  applies_to: General practice. Laser-imaged solder mask varies by fab; check with yours.
+  applies_to: General practice. Laser-imaged solder mask varies by fab; check with yours (see [PCB-DFM-046](https://opendfx.org/03-bare-board-fabrication/07-solder-mask/#pcb-dfm-046-where-pads-are-close-together-ask-for-laser-imaged-mask-and-open-it-to-the-size-of-the-pad)).
   checks:
   - check: Solder mask web between pads, and between a via and a pad
     minimum: 0.075
@@ -1055,7 +1055,7 @@ recommendations:
     other:
     - title: Solder Mask Dams Between Fine Pitch Devices
       url: https://www.worthingtonassembly.com/blog/2021/11/19/solder-mask-dams-between-fine-pitch-devices
-  last_reviewed: '2026-11-03'
+  last_reviewed: '2026-11-29'
 - id: PCB-DFA-033
   title: Set the solder mask expansion of fine-pitch pads yourself
   category: DFA
@@ -3298,13 +3298,6 @@ recommendations:
       - start_seconds: 1080
         end_seconds: 1140
         url: https://www.buzzsprout.com/1066066/episodes/19269842?t=1080
-    - title: 'Stencils: The Unsung Heroes of PCB Perfection Pt. 2'
-      url: https://www.buzzsprout.com/1066066/episodes/15484609-stencils-the-unsung-heroes-of-pcb-perfection-pt-2
-      date: Jul 2024
-      timestamps:
-      - start_seconds: 2040
-        end_seconds: 2100
-        url: https://www.buzzsprout.com/1066066/episodes/15484609?t=2040
     - title: Impedance Control Demo w/ NCAB Group Field Application Engineer Ryan Miller
       url: https://www.buzzsprout.com/1066066/episodes/13789746-impedance-control-demo-w-ncab-group-field-application-engineer-ryan-miller
       date: Oct 2023
@@ -3439,8 +3432,8 @@ recommendations:
   design_stages:
   - library
   - release
-  recommendation: Expect the fab's CAM engineers to adjust your data so it can be built, most often by shaving a little off fine-pitch pads to keep the dam between them. Ask the fab to send you its questions and changes (an engineering query) before it builds, and check them, especially on a first order. If you plan to tighten mask registration, first ask whether the fab images its mask with a laser.
-  why: The fab needs a little clearance between each pad and its mask opening, plus a dam between openings. When your pads are too close for both, it either trims the copper or drops the dam, and a dropped dam is worse (see [PCB-DFA-032](https://opendfx.org/01-design-package/04-footprints/#pcb-dfa-032-put-a-solder-mask-dam-between-every-pad-of-a-fine-pitch-part)). Changes made in CAM are silent unless you ask to see them, and some (legend resized, pads trimmed, mask opened up) change what the assembler gets. Laser-imaged mask lines up more accurately than mask exposed through film, so it needs less clearance.
+  recommendation: Expect the fab's CAM engineers to adjust your data so it can be built, most often by shaving a little off fine-pitch pads to keep the dam between them. Ask the fab to send you its questions and changes (an engineering query) before it builds, and check them, especially on a first order. If you plan to tighten mask registration, first ask whether the fab images its mask with a laser (see [PCB-DFM-046](https://opendfx.org/03-bare-board-fabrication/07-solder-mask/#pcb-dfm-046-where-pads-are-close-together-ask-for-laser-imaged-mask-and-open-it-to-the-size-of-the-pad)).
+  why: The fab needs a little clearance between each pad and its mask opening, plus a dam between openings. When your pads are too close for both, it either trims the copper or drops the dam, and a dropped dam is worse (see [PCB-DFA-032](https://opendfx.org/01-design-package/04-footprints/#pcb-dfa-032-put-a-solder-mask-dam-between-every-pad-of-a-fine-pitch-part)). Changes made in CAM are silent unless you ask to see them, and some (legend resized, pads trimmed, mask opened up) change what the assembler gets. Laser-imaged mask lines up more accurately than mask exposed through film, so it needs less clearance (see [PCB-DFM-046](https://opendfx.org/03-bare-board-fabrication/07-solder-mask/#pcb-dfm-046-where-pads-are-close-together-ask-for-laser-imaged-mask-and-open-it-to-the-size-of-the-pad)).
   typical_values: About 0.05 mm (2 mil) between a pad and its mask opening on each side, leaving a dam of about 0.1 mm (4 mil); pads trimmed by tens of microns.
   what_goes_wrong: Boards that don't match your files, discovered at assembly.
   applies_to: Varies by manufacturer; check with yours.
@@ -3477,7 +3470,81 @@ recommendations:
         url: https://www.buzzsprout.com/1066066/episodes/19269842?t=1140
     standards: []
     other: []
-  last_reviewed: '2026-11-08'
+  last_reviewed: '2026-11-29'
+- id: PCB-DFM-046
+  title: Where pads are close together, ask for laser-imaged mask and open it to the size of the pad
+  category: DFM
+  category_name: Design for manufacturing (bare-board fabrication)
+  part: 3
+  part_title: Bare board fabrication
+  page_title: Solder mask
+  permalink: https://opendfx.org/PCB-DFM-046
+  url: https://opendfx.org/03-bare-board-fabrication/07-solder-mask/#pcb-dfm-046-where-pads-are-close-together-ask-for-laser-imaged-mask-and-open-it-to-the-size-of-the-pad
+  source_file: book/03-bare-board-fabrication/07-solder-mask.md
+  design_stages:
+  - library
+  - release
+  recommendation: Where two pads are too close for a normal mask opening and a dam between them, make the mask opening the same size as the copper pad (1:1), and have the board made by a fab that images its solder mask with a laser. Before you rely on it, ask the fab three things. Will your board run on its laser line? Can the mask color you want be laser-imaged? Will its CAM engineers keep your 1:1 openings, or enlarge them to the fab's own smallest expansion? Keep the usual expansion everywhere else on the board. Avoid 1:1 openings at a fab that exposes its mask through film.
+  why: 'A mask opening is normally drawn larger than its pad, so that the mask stays off the copper when it lands a little out of place. That extra room comes out of the space between pads twice, once for each pad. Mask exposed through film lands less accurately, because the film has to be pressed flat against the panel and the light spreads a little at the edges of the pattern. A laser draws the pattern straight onto the mask, so the mask lands where it was drawn, and the opening needs little or no extra room. The space between the pads is then left for the dam (see [PCB-DFA-032](https://opendfx.org/01-design-package/04-footprints/#pcb-dfa-032-put-a-solder-mask-dam-between-every-pad-of-a-fine-pitch-part)). The dam itself can''t shrink: a laser can draw a dam much thinner than 0.1 mm, but one that thin may not stay stuck to the board. White and clear masks need much more light to harden than other colors, so some fabs can only expose those two through film. Opening the mask 1:1 is the gentler of the two ways to make room for a dam; the other is to trim the copper (see [PCB-DFM-035](https://opendfx.org/03-bare-board-fabrication/07-solder-mask/#pcb-dfm-035-expect-the-fab-to-trim-pads-to-keep-mask-dams-and-check-what-they-changed)).'
+  typical_values: |-
+    An expansion of 0.05 mm (2 mil) on each side is a common default. With laser imaging, an expansion of 0 to 0.03 mm on each side is possible. One fab gives the accuracy of its laser line as 0.02 to 0.025 mm either way. That fab offers 1:1 openings on its laser line; another sets its smallest expansion there at 0.03 mm. At one fab, white and clear mask, exposed through film, needs an expansion of 0.1 mm on each side.
+
+    | Pads | Space between pads | Dam at 0.05 mm | Dam at 0.02 mm | Dam at 1:1 |
+    |---|---|---|---|---|
+    | 0.5 mm pitch, pads 0.3 mm wide | 0.2 mm | 0.1 mm | 0.16 mm | 0.2 mm |
+    | 0.4 mm pitch, pads 0.2 mm wide | 0.2 mm | 0.1 mm | 0.16 mm | 0.2 mm |
+    | 0.35 mm pitch, pads 0.17 mm wide | 0.18 mm | 0.08 mm | 0.14 mm | 0.18 mm |
+    | 01005 (0402 metric), as in [PCB-DFA-029](https://opendfx.org/01-design-package/04-footprints/#pcb-dfa-029-use-proven-footprints-for-chip-resistors-and-capacitors) | 0.16 mm | 0.06 mm | 0.12 mm | 0.16 mm |
+
+    A dam of 0.1 mm is the least to plan for. The last two rows keep one only at 0.02 mm or 1:1.
+  what_goes_wrong: The fab removes the dam and opens the mask round the whole row of pads, and solder bridges from pad to pad at assembly. Or it trims your pads to make room, and the boards don't match your files. If you draw 1:1 openings for a fab that uses film, the mask can land on the edge of the pads instead, which makes them smaller and uneven.
+  example: One assembler that builds many boards with 0.4 mm and 0.3 mm-pitch parts keeps a 0.1 mm dam on every one of them. Where the pads leave no room for both the dam and the usual expansion, it gives up the expansion instead, and has the mask laser-imaged at 1:1.
+  applies_to: Varies by manufacturer; check with yours. Laser imaging costs more, not every fab has it, and some fabs run only multilayer boards on their laser line.
+  figures:
+  - id: D71
+    alt: 'Drawn to scale, the footprint of a 7 by 7 mm, 56-pin QFN with 0.4 mm pitch, pads 0.2 mm wide and 0.2 mm apart, shown whole three times above and with one corner enlarged below. Left: mask openings the same size as the pads (1:1), leaving a 0.2 mm dam. Middle: openings 0.02 mm larger on each side, leaving a 0.16 mm dam. Right: openings 0.05 mm larger on each side, leaving a 0.1 mm dam.'
+    url: https://opendfx.org/03-bare-board-fabrication/images/ldi-expansion.svg
+  sources:
+    text: '[“Gloves not Mittens”](https://www.buzzsprout.com/1066066/episodes/19269842-gloves-not-mittens) (Jun 2026), [19:00](https://www.buzzsprout.com/1066066/episodes/19269842?t=1140)–22:00 and [26:00](https://www.buzzsprout.com/1066066/episodes/19269842?t=1560)–28:00; [“Outer Layer Imaging w/ CAM Engineer Dave Wilcox”](https://www.buzzsprout.com/1066066/episodes/11724857-outer-layer-imaging-w-cam-engineer-dave-wilcox) (Nov 2022), [22:00](https://www.buzzsprout.com/1066066/episodes/11724857?t=1320)–30:00; [“Inner Layer Production w/ CAM Engineer Dave Wilcox”](https://www.buzzsprout.com/1066066/episodes/9018673-inner-layer-production-w-cam-engineer-dave-wilcox) (Aug 2021), [19:00](https://www.buzzsprout.com/1066066/episodes/9018673?t=1140)–22:00; [“How IPC helps the global manufacturing ecosystem build electronics better w/ Teresa Rowe and Patrick Crawford”](https://www.buzzsprout.com/1066066/episodes/10444705-how-ipc-helps-the-global-manufacturing-ecosystem-build-electronics-better-w-teresa-rowe-and-patrick-crawford) (Apr 2022), [33:00](https://www.buzzsprout.com/1066066/episodes/10444705?t=1980)–38:00; [Solder Mask Expansion Rules: Prevent PCB Assembly Defects](https://jlcpcb.com/blog/pcb-solder-mask-expansion-guide); [Soldermask](https://www.eurocircuits.com/technical-guidelines/pcb-design-guidelines/soldermask/).'
+    episodes:
+    - title: Gloves not Mittens
+      url: https://www.buzzsprout.com/1066066/episodes/19269842-gloves-not-mittens
+      date: Jun 2026
+      timestamps:
+      - start_seconds: 1140
+        end_seconds: 1320
+        url: https://www.buzzsprout.com/1066066/episodes/19269842?t=1140
+      - start_seconds: 1560
+        end_seconds: 1680
+        url: https://www.buzzsprout.com/1066066/episodes/19269842?t=1560
+    - title: Outer Layer Imaging w/ CAM Engineer Dave Wilcox
+      url: https://www.buzzsprout.com/1066066/episodes/11724857-outer-layer-imaging-w-cam-engineer-dave-wilcox
+      date: Nov 2022
+      timestamps:
+      - start_seconds: 1320
+        end_seconds: 1800
+        url: https://www.buzzsprout.com/1066066/episodes/11724857?t=1320
+    - title: Inner Layer Production w/ CAM Engineer Dave Wilcox
+      url: https://www.buzzsprout.com/1066066/episodes/9018673-inner-layer-production-w-cam-engineer-dave-wilcox
+      date: Aug 2021
+      timestamps:
+      - start_seconds: 1140
+        end_seconds: 1320
+        url: https://www.buzzsprout.com/1066066/episodes/9018673?t=1140
+    - title: How IPC helps the global manufacturing ecosystem build electronics better w/ Teresa Rowe and Patrick Crawford
+      url: https://www.buzzsprout.com/1066066/episodes/10444705-how-ipc-helps-the-global-manufacturing-ecosystem-build-electronics-better-w-teresa-rowe-and-patrick-crawford
+      date: Apr 2022
+      timestamps:
+      - start_seconds: 1980
+        end_seconds: 2280
+        url: https://www.buzzsprout.com/1066066/episodes/10444705?t=1980
+    standards: []
+    other:
+    - title: 'Solder Mask Expansion Rules: Prevent PCB Assembly Defects'
+      url: https://jlcpcb.com/blog/pcb-solder-mask-expansion-guide
+    - title: Soldermask
+      url: https://www.eurocircuits.com/technical-guidelines/pcb-design-guidelines/soldermask/
+  last_reviewed: '2026-11-29'
 - id: PCB-DFA-079
   title: For BGAs, use copper-defined pads unless the part maker says otherwise
   category: DFA

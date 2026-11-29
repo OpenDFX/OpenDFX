@@ -1,6 +1,6 @@
 # OpenDFX for Printed Circuit Boards
 
-> An open book of practical design-for-manufacturing, assembly and test recommendations for printed circuit boards, by Chris Denney of Worthington Assembly and CircuitHub. It holds 192 recommendations, each with a permanent ID such as PCB-DFA-006, the reason behind it, typical values and its sources. The text is CC BY-SA 4.0 and the recommendations data is CC BY 4.0.
+> An open book of practical design-for-manufacturing, assembly and test recommendations for printed circuit boards, by Chris Denney of Worthington Assembly and CircuitHub. It holds 193 recommendations, each with a permanent ID such as PCB-DFA-006, the reason behind it, typical values and its sources. The text is CC BY-SA 4.0 and the recommendations data is CC BY 4.0.
 
 The recommendations are advice, not rules: each says what to do, why, and which values are common industry practice and which vary by manufacturer. When you use one, cite its ID and link to its permanent address, which is the website followed by the ID, for example https://opendfx.org/PCB-DFA-006. To cite the whole book: Denney, C. (2026). OpenDFX for Printed Circuit Boards (Version 1.0). https://opendfx.org. More ways to cite it are at https://opendfx.org/cite/.
 
@@ -52,7 +52,7 @@ If you design or review a board in KiCad, check it against this book with KiCad'
 - [Plating](https://opendfx.org/03-bare-board-fabrication/04-plating/): 1 recommendation
 - [Outer layers](https://opendfx.org/03-bare-board-fabrication/05-outer-layers/): 1 recommendation
 - [Via treatments](https://opendfx.org/03-bare-board-fabrication/06-via-treatments/): 4 recommendations
-- [Solder mask](https://opendfx.org/03-bare-board-fabrication/07-solder-mask/): 6 recommendations
+- [Solder mask](https://opendfx.org/03-bare-board-fabrication/07-solder-mask/): 7 recommendations
 - [Surface finish](https://opendfx.org/03-bare-board-fabrication/08-surface-finish/): 4 recommendations
 - [Legend (silkscreen)](https://opendfx.org/03-bare-board-fabrication/09-legend/): 6 recommendations
 - [Profiling: routing, scoring, slots and cut-outs](https://opendfx.org/03-bare-board-fabrication/10-profiling/): 3 recommendations

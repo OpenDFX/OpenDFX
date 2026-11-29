@@ -2,7 +2,7 @@
 
 # Appendix A: Pre-release checklist
 
-Every recommendation in the book, 192 in all, as one line you can tick.
+Every recommendation in the book, 193 in all, as one line you can tick.
 Work through it before you release a design.
 Each line links to the full recommendation, which gives the reasons and the numbers.
 These are recommendations, not rules: where you choose not to follow one, it helps to tell your manufacturer why.
@@ -137,6 +137,7 @@ These are recommendations, not rules: where you choose not to follow one, it hel
 - [ ] **PCB-DFA-078:** [Keep a solder mask web between every via and the pad beside it, or tent the via](../03-bare-board-fabrication/07-solder-mask.md#pcb-dfa-078-keep-a-solder-mask-web-between-every-via-and-the-pad-beside-it-or-tent-the-via)
 - [ ] **PCB-DFM-034:** [Clear solder mask from non-plated holes by about 0.1 mm, with no thin ring left](../03-bare-board-fabrication/07-solder-mask.md#pcb-dfm-034-clear-solder-mask-from-non-plated-holes-by-about-01-mm-with-no-thin-ring-left)
 - [ ] **PCB-DFM-035:** [Expect the fab to trim pads to keep mask dams, and check what they changed](../03-bare-board-fabrication/07-solder-mask.md#pcb-dfm-035-expect-the-fab-to-trim-pads-to-keep-mask-dams-and-check-what-they-changed)
+- [ ] **PCB-DFM-046:** [Where pads are close together, ask for laser-imaged mask and open it to the size of the pad](../03-bare-board-fabrication/07-solder-mask.md#pcb-dfm-046-where-pads-are-close-together-ask-for-laser-imaged-mask-and-open-it-to-the-size-of-the-pad)
 - [ ] **PCB-DFA-079:** [For BGAs, use copper-defined pads unless the part maker says otherwise](../03-bare-board-fabrication/07-solder-mask.md#pcb-dfa-079-for-bgas-use-copper-defined-pads-unless-the-part-maker-says-otherwise)
 - [ ] **PCB-DFA-082:** [Join BGA and leadless pads to copper pours with a short trace, not straight into the pour](../03-bare-board-fabrication/07-solder-mask.md#pcb-dfa-082-join-bga-and-leadless-pads-to-copper-pours-with-a-short-trace-not-straight-into-the-pour)
 
