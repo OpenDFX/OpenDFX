@@ -3,7 +3,7 @@
 Rework is removing and replacing parts on an assembled board, by hand with a soldering iron, or with a hot-air or infrared rework station for BGAs and other parts with hidden joints.
 It's slow, skilled work, and every rework heats the board and its neighbors again.
 
-Much of what makes a board reworkable is decided elsewhere: space around parts ([PCB-DFA-023](02-component-placement.md)), package choice ([PCB-DFA-021 and 022](02-component-placement.md)), and reflow ratings that allow another heat cycle ([PCB-DFA-026](03-reflow-soldering.md)).
+Much of what makes a board reworkable is decided elsewhere: space around parts ([PCB-DFA-023](02-component-placement.md)), package choice ([PCB-DFA-021, 022 and 129](02-component-placement.md)), and reflow ratings that allow another heat cycle ([PCB-DFA-026](03-reflow-soldering.md)).
 This page covers sending boards back to be fixed.
 
 ## PCB-DFA-063: Before sending boards back for repair, find the failing part and get a return number

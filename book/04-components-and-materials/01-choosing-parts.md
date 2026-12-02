@@ -154,7 +154,7 @@ The assembler then can't build to your drawing without your sign-off, and a qual
 ## Related pages
 - [The BOM](../01-design-package/03-bom.md)
 - [Footprints and the component library](../01-design-package/04-footprints.md)
-- [Component placement](../05-assembly/02-component-placement.md) (package size: PCB-DFA-021 and 022)
+- [Component placement](../05-assembly/02-component-placement.md) (package size: PCB-DFA-021, 022 and 129)
 - [Reflow soldering](../05-assembly/03-reflow-soldering.md) (reflow ratings: PCB-DFA-026)
 - [Packaging: reels, cut tape, tubes, trays](02-packaging.md)
 

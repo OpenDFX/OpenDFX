@@ -127,6 +127,7 @@ PCB-DFA-018: [library, release]  # Send the paste layer 1:1 with your copper pad
 PCB-DFA-019: [library, release]  # Put paste on every pad you want soldered, and only those
 PCB-DFA-020: [parts, placement]  # Don't put one very fine-pitch part on a board of large parts
 PCB-DFA-021: [parts, placement]  # Use the largest package the board has room for
+PCB-DFA-129: [parts, placement]  # When a semiconductor comes in several packages, choose the largest one that fits
 PCB-DFA-022: [parts]  # At fine pitch, choose a BGA or QFN over a leaded QFP
 PCB-DFA-023: [placement]  # Leave room around every part, and keep tall parts away from tiny ones
 PCB-DFA-024: [placement]  # On a double-sided board, put small, light parts on one side and heavy parts on the other
