@@ -5591,13 +5591,15 @@ recommendations:
   typical_values: |-
     A pitch wider than 0.5 mm is comfortable, and a design program's default mask expansion usually leaves a dam. A pitch of 0.5 mm is the everyday floor, with the mask expansion set by hand. Use a pitch of 0.4 mm or finer only when the product needs it.
 
-    The two tables below show three of the eight packages that one single inverter is sold in, from the maker's example land patterns and stencil designs. The first matches D72. A dam of 0.1 mm is the least to plan for.
+    The two tables below show three of the eight packages that one single inverter is sold in, from the maker's example land patterns and stencil designs. The first matches D72. For mask exposed through film, an expansion of 0.075 mm on each side is recommended, and 0.05 mm is the least. A dam of 0.1 mm is the least to plan for.
 
-    | Package | Size, including the pins | Pitch | Dam, laser-imaged mask at 1:1 | Dam, film-exposed mask at 0.05 mm |
+    | Package | Size, including the pins | Pitch | Dam, laser-imaged mask at 1:1 | Dam, film-exposed mask at 0.075 mm |
     |---|---|---|---|---|
-    | SOT-23, 5 pins | 2.9 by 2.8 mm | 0.95 mm | 0.35 mm | 0.25 mm |
-    | USON, 6 pins | 1.45 by 1.0 mm | 0.5 mm | 0.3 mm | 0.2 mm |
-    | X2SON, 6 pins | 1.0 by 1.0 mm | 0.35 mm | 0.18 mm | 0.08 mm, too thin to keep |
+    | SOT-23, 5 pins | 2.9 by 2.8 mm | 0.95 mm | 0.35 mm | 0.2 mm |
+    | USON, 6 pins | 1.45 by 1.0 mm | 0.5 mm | 0.3 mm | 0.15 mm |
+    | X2SON, 6 pins | 1.0 by 1.0 mm | 0.35 mm | 0.18 mm | 0.03 mm, too thin to keep |
+
+    Even at the least expansion of 0.05 mm, the X2SON would keep only 0.08 mm.
 
     The second table gives each package's paste opening, the stencil thickness the maker's example is based on, and the area ratio of that opening in a 0.127 mm (5 mil) stencil, the usual thickness for most boards. Paste releases well only where the area ratio is 0.66 or more (see [PCB-DFA-020](https://opendfx.org/05-assembly/01-solder-paste-and-stencils/#pcb-dfa-020-dont-put-one-very-fine-pitch-part-on-a-board-of-large-parts)).
 
@@ -5611,7 +5613,7 @@ recommendations:
   applies_to: General practice. If a part is sold only in a fine-pitch package, set its mask expansion yourself ([PCB-DFA-033](https://opendfx.org/01-design-package/04-footprints/#pcb-dfa-033-set-the-solder-mask-expansion-of-fine-pitch-pads-yourself)), ask for laser-imaged mask ([PCB-DFM-046](https://opendfx.org/03-bare-board-fabrication/07-solder-mask/#pcb-dfm-046-where-pads-are-close-together-ask-for-laser-imaged-mask-and-open-it-to-the-size-of-the-pad)), and keep it on the other side of the board from large parts if you can ([PCB-DFA-020](https://opendfx.org/05-assembly/01-solder-paste-and-stencils/#pcb-dfa-020-dont-put-one-very-fine-pitch-part-on-a-board-of-large-parts)).
   figures:
   - id: D72
-    alt: 'Drawn to scale, plan views of the footprints of one single inverter in three of its packages, side by side at the same scale: a 5-pin SOT-23 with 0.95 mm pitch, a 6-pin USON with 0.5 mm pitch and a 6-pin X2SON with 0.35 mm pitch. Top row: laser-imaged mask with openings the same size as the pads, which leaves dams of 0.35, 0.30 and 0.18 mm between neighboring pads. Bottom row: mask exposed through film, with openings 0.05 mm larger than the pads on each side, which leaves dams of 0.25 and 0.20 mm on the two larger packages and, marked wrong, only 0.08 mm on the X2SON, too thin to keep.'
+    alt: 'Drawn to scale, plan views of the footprints of one single inverter in three of its packages, side by side at the same scale: a 5-pin SOT-23 with 0.95 mm pitch, a 6-pin USON with 0.5 mm pitch and a 6-pin X2SON with 0.35 mm pitch. Top row: laser-imaged mask with openings the same size as the pads, which leaves dams of 0.35, 0.30 and 0.18 mm between neighboring pads. Bottom row: mask exposed through film, with openings 0.075 mm larger than the pads on each side, which leaves dams of 0.20 and 0.15 mm on the two larger packages and, marked wrong, only 0.03 mm on the X2SON, too thin to keep.'
     url: https://opendfx.org/05-assembly/images/three-packages-mask.svg
   sources:
     text: '[“To BGA or Not to BGA”](https://www.buzzsprout.com/1066066/episodes/19944540-to-bga-or-not-to-bga) (Oct 2026), [16:43](https://www.buzzsprout.com/1066066/episodes/19944540?t=1003)–17:57; a logic maker''s datasheet for a single inverter sold in eight packages, with example land patterns and stencil designs (checked Dec 2026); IPC-7525C, stencil design guidelines (area ratio); Chris Denney (author).'

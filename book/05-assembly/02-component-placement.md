@@ -47,15 +47,15 @@ A 5-pin SOT-23 fits its pads only one way round, so it can't be placed backwards
 A 6-pin leadless package fits either way round, so it depends on a pin-1 mark, and a tiny part leaves little room beside it for that mark or for its reference designator (see [PCB-DFA-034](../01-design-package/04-footprints.md#pcb-dfa-034-make-pin-1-impossible-to-miss) and [PCB-DFA-066](../01-design-package/02-assembly-data.md#pcb-dfa-066-give-every-part-a-unique-reference-designator-placed-next-to-its-own-part)).
 The joints of a leadless part are underneath it, where an inspection camera can't see them, unlike the leads of an SOT-23.
 
-![D72: Drawn to scale, plan views of the footprints of one single inverter in three of its packages, side by side at the same scale: a 5-pin SOT-23 with 0.95 mm pitch, a 6-pin USON with 0.5 mm pitch and a 6-pin X2SON with 0.35 mm pitch. Top row: laser-imaged mask with openings the same size as the pads, which leaves dams of 0.35, 0.30 and 0.18 mm between neighboring pads. Bottom row: mask exposed through film, with openings 0.05 mm larger than the pads on each side, which leaves dams of 0.25 and 0.20 mm on the two larger packages and, marked wrong, only 0.08 mm on the X2SON, too thin to keep.](images/three-packages-mask.svg)
+![D72: Drawn to scale, plan views of the footprints of one single inverter in three of its packages, side by side at the same scale: a 5-pin SOT-23 with 0.95 mm pitch, a 6-pin USON with 0.5 mm pitch and a 6-pin X2SON with 0.35 mm pitch. Top row: laser-imaged mask with openings the same size as the pads, which leaves dams of 0.35, 0.30 and 0.18 mm between neighboring pads. Bottom row: mask exposed through film, with openings 0.075 mm larger than the pads on each side, which leaves dams of 0.20 and 0.15 mm on the two larger packages and, marked wrong, only 0.03 mm on the X2SON, too thin to keep.](images/three-packages-mask.svg)
 
 *D72 is drawn to scale, after one maker's example land patterns for a single inverter.
 The SOT-23 pads are 0.6 by 1.1 mm.
 The USON pads are 0.2 by 0.3 mm, with pin 1 0.35 mm long.
 The X2SON pads are 0.17 by 0.6 mm.
 In the top row, the mask is laser-imaged with openings the same size as the pads, so the whole space between two pads is dam, and all three packages keep more than 0.1 mm.
-In the bottom row, the mask is exposed through film, with each opening 0.05 mm larger than its pad on each side, so every dam is 0.1 mm narrower.
-The SOT-23 and the USON still keep 0.25 mm and 0.2 mm, but the X2SON is left with 0.08 mm, too thin to keep.*
+In the bottom row, the mask is exposed through film, with each opening 0.075 mm larger than its pad on each side, the recommended expansion for film, so every dam is 0.15 mm narrower.
+The SOT-23 and the USON still keep 0.2 mm and 0.15 mm, but the X2SON is left with 0.03 mm, too thin to keep.*
 
 **Typical values:** A pitch wider than 0.5 mm is comfortable, and a design program's default mask expansion usually leaves a dam.
 A pitch of 0.5 mm is the everyday floor, with the mask expansion set by hand.
@@ -63,13 +63,16 @@ Use a pitch of 0.4 mm or finer only when the product needs it.
 
 The two tables below show three of the eight packages that one single inverter is sold in, from the maker's example land patterns and stencil designs.
 The first matches D72.
+For mask exposed through film, an expansion of 0.075 mm on each side is recommended, and 0.05 mm is the least.
 A dam of 0.1 mm is the least to plan for.
 
-| Package | Size, including the pins | Pitch | Dam, laser-imaged mask at 1:1 | Dam, film-exposed mask at 0.05 mm |
+| Package | Size, including the pins | Pitch | Dam, laser-imaged mask at 1:1 | Dam, film-exposed mask at 0.075 mm |
 |---|---|---|---|---|
-| SOT-23, 5 pins | 2.9 by 2.8 mm | 0.95 mm | 0.35 mm | 0.25 mm |
-| USON, 6 pins | 1.45 by 1.0 mm | 0.5 mm | 0.3 mm | 0.2 mm |
-| X2SON, 6 pins | 1.0 by 1.0 mm | 0.35 mm | 0.18 mm | 0.08 mm, too thin to keep |
+| SOT-23, 5 pins | 2.9 by 2.8 mm | 0.95 mm | 0.35 mm | 0.2 mm |
+| USON, 6 pins | 1.45 by 1.0 mm | 0.5 mm | 0.3 mm | 0.15 mm |
+| X2SON, 6 pins | 1.0 by 1.0 mm | 0.35 mm | 0.18 mm | 0.03 mm, too thin to keep |
+
+Even at the least expansion of 0.05 mm, the X2SON would keep only 0.08 mm.
 
 The second table gives each package's paste opening, the stencil thickness the maker's example is based on, and the area ratio of that opening in a 0.127 mm (5 mil) stencil, the usual thickness for most boards.
 Paste releases well only where the area ratio is 0.66 or more (see [PCB-DFA-020](01-solder-paste-and-stencils.md#pcb-dfa-020-dont-put-one-very-fine-pitch-part-on-a-board-of-large-parts)).

@@ -949,7 +949,7 @@ def swatches(s, x0, y, items):
 
 def package_mask():
     # D72 (PCB-DFA-129): one single inverter in three packages, with laser-imaged mask at 1:1 and film-exposed mask
-    # at 0.05 mm on each side. Footprints after one maker's example land patterns: SOT-23-5 pads 0.6 by 1.1 mm on a
+    # at 0.075 mm on each side, the recommended expansion for film (0.05 mm is the least). Footprints after one maker's example land patterns: SOT-23-5 pads 0.6 by 1.1 mm on a
     # 0.95 mm pitch in rows 2.6 mm apart; USON-6 pads 0.2 by 0.3 mm (pin 1 0.35 mm long, toward the center) on a
     # 0.5 mm pitch in rows 0.6 mm apart; X2SON-6 pads 0.17 by 0.6 mm on a 0.35 mm pitch in rows 0.8 mm apart.
     # Every pad has 0.05 mm corner radii. All three are drawn at the same scale, so their sizes compare.
@@ -958,8 +958,8 @@ def package_mask():
               "by side at the same scale: a 5-pin SOT-23 with 0.95 mm pitch, a 6-pin USON with 0.5 mm pitch and a "
               "6-pin X2SON with 0.35 mm pitch. Top row: laser-imaged mask with openings the same size as the pads, "
               "which leaves dams of 0.35, 0.30 and 0.18 mm between neighboring pads. Bottom row: mask exposed "
-              "through film, with openings 0.05 mm larger than the pads on each side, which leaves dams of 0.25 and "
-              "0.20 mm on the two larger packages and, marked wrong, only 0.08 mm on the X2SON, too thin to keep.",
+              "through film, with openings 0.075 mm larger than the pads on each side, which leaves dams of 0.20 and "
+              "0.15 mm on the two larger packages and, marked wrong, only 0.03 mm on the X2SON, too thin to keep.",
               scale=58, ox=50, oy=0)
     f = s.f
     WIN_W, WIN_H, GAP = 4.4, 3.0, 0.9
@@ -974,7 +974,7 @@ def package_mask():
              ("USON, 6 pins", "0.5 mm pitch", uson, 0.30),
              ("X2SON, 6 pins", "0.35 mm pitch", x2son, 0.18)]
     rows = [(0.0, "Laser-imaged mask: openings the same size as the pads (1:1)"),
-            (0.05, "Mask exposed through film: openings 0.05 mm larger than the pads on each side")]
+            (0.075, "Mask exposed through film: openings 0.075 mm larger than the pads on each side")]
 
     def cx_of(k):
         return WIN_W / 2 + k * (WIN_W + GAP)
@@ -1016,9 +1016,9 @@ def package_mask():
     s.balloon(2, (c3 + 0.6, cy_of(0) - 0.175), (edge, s.Y(cy_of(0) - 0.175)),
               "The dam: mask left between two pads", "At least 0.1 mm (PCB-DFA-032)")
     s.balloon(3, (c1 + 1.875, cy_of(1) - 0.95), (gap1, s.Y(cy_of(1) - 0.95)),
-              "0.05 mm of bare board round each pad", "Room for film-exposed mask to land off target")
+              "0.075 mm of bare board round each pad", "Room for film-exposed mask to land off target")
     s.balloon(4, (c3 + 0.6, cy_of(1) - 0.175), (edge, s.Y(cy_of(1) - 0.175)),
-              "A dam only 0.08 mm wide", "The fab trims the pads or removes the dam")
+              "A dam only 0.03 mm wide", "The fab trims the pads or removes the dam")
     ky = s.Y(cy_of(1) + WIN_H / 2) + 70 * f
     colw = (s.width - 80 - 40 * f) / 2
     y1 = s.key(40, ky, width=colw, only=[1, 2])
@@ -1027,6 +1027,7 @@ def package_mask():
                                                 ("mask-on-fr4", "Mask over FR4")])
     notes_at(s, y + 6 * f, [
         "Drawn to scale, after one maker's example land patterns for a single inverter.",
+        "Film-exposed mask: 0.075 mm on each side recommended, 0.05 mm at least (0.08 mm dam on the X2SON).",
         "A dam of 0.1 mm is the least to plan for (PCB-DFA-032 and PCB-DFM-046)."])
     s.save(out(72, "three-packages-mask"))
 

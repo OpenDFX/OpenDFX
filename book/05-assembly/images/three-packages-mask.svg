@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
-     width="980" height="1049.8200000000002" viewBox="0 0 980 1049.8200000000002" role="img" aria-labelledby="title desc">
+     width="980" height="1077.67" viewBox="0 0 980 1077.67" role="img" aria-labelledby="title desc">
 <defs>
 <clipPath id="d0">
 <rect x="50.0" y="139.25" width="255.20000000000002" height="174.0" rx="0" class="bg" />
@@ -38,36 +38,36 @@
 <rect x="50.0" y="438.575" width="255.20000000000002" height="174.0" rx="0" class="bg" />
 </clipPath>
 <clipPath id="d7">
-<rect x="67.4" y="450.175" width="69.60000000000001" height="40.599999999999994" rx="5.800000000000001" class="bg" />
-<rect x="67.4" y="505.27500000000003" width="69.60000000000001" height="40.599999999999994" rx="5.800000000000001" class="bg" />
-<rect x="67.4" y="560.375" width="69.60000000000001" height="40.599999999999994" rx="5.800000000000001" class="bg" />
-<rect x="218.20000000000002" y="450.175" width="69.60000000000001" height="40.599999999999994" rx="5.800000000000001" class="bg" />
-<rect x="218.20000000000002" y="560.375" width="69.60000000000001" height="40.599999999999994" rx="5.800000000000001" class="bg" />
+<rect x="65.95" y="448.725" width="72.5" height="43.5" rx="7.25" class="bg" />
+<rect x="65.95" y="503.825" width="72.5" height="43.5" rx="7.25" class="bg" />
+<rect x="65.95" y="558.925" width="72.5" height="43.5" rx="7.25" class="bg" />
+<rect x="216.75" y="448.725" width="72.5" height="43.5" rx="7.25" class="bg" />
+<rect x="216.75" y="558.925" width="72.5" height="43.5" rx="7.25" class="bg" />
 </clipPath>
 <clipPath id="d8">
 <rect x="357.40000000000003" y="438.575" width="255.20000000000002" height="174.0" rx="0" class="bg" />
 </clipPath>
 <clipPath id="d9">
-<rect x="456.00000000000006" y="487.87500000000006" width="26.099999999999998" height="17.400000000000002" rx="5.800000000000001" class="bg" />
-<rect x="456.00000000000006" y="516.875" width="23.200000000000003" height="17.400000000000002" rx="5.800000000000001" class="bg" />
-<rect x="456.00000000000006" y="545.875" width="23.200000000000003" height="17.400000000000002" rx="5.800000000000001" class="bg" />
-<rect x="490.8" y="487.87500000000006" width="23.200000000000003" height="17.400000000000002" rx="5.800000000000001" class="bg" />
-<rect x="490.8" y="516.875" width="23.200000000000003" height="17.400000000000002" rx="5.800000000000001" class="bg" />
-<rect x="490.8" y="545.875" width="23.200000000000003" height="17.400000000000002" rx="5.800000000000001" class="bg" />
+<rect x="454.55" y="486.425" width="29.0" height="20.299999999999997" rx="7.25" class="bg" />
+<rect x="454.55" y="515.425" width="26.099999999999998" height="20.299999999999997" rx="7.25" class="bg" />
+<rect x="454.55" y="544.425" width="26.099999999999998" height="20.299999999999997" rx="7.25" class="bg" />
+<rect x="489.35" y="486.425" width="26.099999999999998" height="20.299999999999997" rx="7.25" class="bg" />
+<rect x="489.35" y="515.425" width="26.099999999999998" height="20.299999999999997" rx="7.25" class="bg" />
+<rect x="489.35" y="544.425" width="26.099999999999998" height="20.299999999999997" rx="7.25" class="bg" />
 </clipPath>
 <clipPath id="d10">
 <rect x="664.8000000000001" y="438.575" width="255.20000000000002" height="174.0" rx="0" class="bg" />
 </clipPath>
 <clipPath id="d11">
-<rect x="748.9" y="497.44500000000005" width="40.599999999999994" height="15.66" rx="5.800000000000001" class="bg" />
-<rect x="748.9" y="517.745" width="40.599999999999994" height="15.66" rx="5.800000000000001" class="bg" />
-<rect x="748.9" y="538.0450000000001" width="40.599999999999994" height="15.66" rx="5.800000000000001" class="bg" />
-<rect x="795.3" y="497.44500000000005" width="40.599999999999994" height="15.66" rx="5.800000000000001" class="bg" />
-<rect x="795.3" y="517.745" width="40.599999999999994" height="15.66" rx="5.800000000000001" class="bg" />
-<rect x="795.3" y="538.0450000000001" width="40.599999999999994" height="15.66" rx="5.800000000000001" class="bg" />
+<rect x="747.45" y="495.995" width="43.5" height="18.56" rx="7.25" class="bg" />
+<rect x="747.45" y="516.2950000000001" width="43.5" height="18.56" rx="7.25" class="bg" />
+<rect x="747.45" y="536.595" width="43.5" height="18.56" rx="7.25" class="bg" />
+<rect x="793.85" y="495.995" width="43.5" height="18.56" rx="7.25" class="bg" />
+<rect x="793.85" y="516.2950000000001" width="43.5" height="18.56" rx="7.25" class="bg" />
+<rect x="793.85" y="536.595" width="43.5" height="18.56" rx="7.25" class="bg" />
 </clipPath>
 </defs>
-<title id="title">One inverter in three packages, with laser-imaged and film-exposed solder mask</title><desc id="desc">Drawn to scale, plan views of the footprints of one single inverter in three of its packages, side by side at the same scale: a 5-pin SOT-23 with 0.95 mm pitch, a 6-pin USON with 0.5 mm pitch and a 6-pin X2SON with 0.35 mm pitch. Top row: laser-imaged mask with openings the same size as the pads, which leaves dams of 0.35, 0.30 and 0.18 mm between neighboring pads. Bottom row: mask exposed through film, with openings 0.05 mm larger than the pads on each side, which leaves dams of 0.25 and 0.20 mm on the two larger packages and, marked wrong, only 0.08 mm on the X2SON, too thin to keep.</desc>
+<title id="title">One inverter in three packages, with laser-imaged and film-exposed solder mask</title><desc id="desc">Drawn to scale, plan views of the footprints of one single inverter in three of its packages, side by side at the same scale: a 5-pin SOT-23 with 0.95 mm pitch, a 6-pin USON with 0.5 mm pitch and a 6-pin X2SON with 0.35 mm pitch. Top row: laser-imaged mask with openings the same size as the pads, which leaves dams of 0.35, 0.30 and 0.18 mm between neighboring pads. Bottom row: mask exposed through film, with openings 0.075 mm larger than the pads on each side, which leaves dams of 0.20 and 0.15 mm on the two larger packages and, marked wrong, only 0.03 mm on the X2SON, too thin to keep.</desc>
 <style>
 /* fonts embedded by embed_fonts.py */
 @font-face { font-family: 'Atkinson Hyperlegible Next'; font-weight: 400; font-style: normal; src: url(data:font/woff2;base64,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) format('woff2'); }
@@ -177,7 +177,7 @@ svg { font-family: 'Atkinson Hyperlegible Next', 'OpenDFX Symbols', 'Helvetica N
   .asm     { stroke: #e8eaed; }
 }
 </style>
-<rect x="0" y="0" width="980" height="1049.8200000000002" class="bg" />
+<rect x="0" y="0" width="980" height="1077.67" class="bg" />
 <g transform="translate(0,55.7)">
 <text x="177.60000000000002" y="38.99" font-size="18.67" text-anchor="middle" class="ink" font-weight="600">SOT-23, 5 pins</text>
 <text x="177.60000000000002" y="66.84" font-size="16.71" text-anchor="middle" class="muted">0.95 mm pitch</text>
@@ -247,7 +247,7 @@ svg { font-family: 'Atkinson Hyperlegible Next', 'OpenDFX Symbols', 'Helvetica N
 </g>
 </g>
 <text x="792.4000000000001" y="346.67" font-size="17.69" text-anchor="middle" class="ink" font-weight="600">✓ Dam 0.18 mm</text>
-<text x="50" y="419.08" font-size="18.18" text-anchor="start" class="ink" font-weight="600">Mask exposed through film: openings 0.05 mm larger than the pads on each side</text>
+<text x="50" y="419.08" font-size="18.18" text-anchor="start" class="ink" font-weight="600">Mask exposed through film: openings 0.075 mm larger than the pads on each side</text>
 <g clip-path="url(#d6)">
 <g>
 <rect x="50.0" y="438.575" width="255.20000000000002" height="174.0" rx="0" class="mask-on-fr4" />
@@ -266,7 +266,7 @@ svg { font-family: 'Atkinson Hyperlegible Next', 'OpenDFX Symbols', 'Helvetica N
 <rect x="221.10000000000002" y="563.2750000000001" width="63.800000000000004" height="34.8" rx="2.9000000000000004" class="cu-exposed" />
 </g>
 </g>
-<text x="177.60000000000002" y="645.995" font-size="17.69" text-anchor="middle" class="ink" font-weight="600">✓ Dam 0.25 mm</text>
+<text x="177.60000000000002" y="645.995" font-size="17.69" text-anchor="middle" class="ink" font-weight="600">✓ Dam 0.20 mm</text>
 <g clip-path="url(#d8)">
 <g>
 <rect x="357.40000000000003" y="438.575" width="255.20000000000002" height="174.0" rx="0" class="mask-on-fr4" />
@@ -287,7 +287,7 @@ svg { font-family: 'Atkinson Hyperlegible Next', 'OpenDFX Symbols', 'Helvetica N
 <rect x="493.70000000000005" y="548.7750000000001" width="17.4" height="11.600000000000001" rx="2.9000000000000004" class="cu-exposed" />
 </g>
 </g>
-<text x="485.00000000000006" y="645.995" font-size="17.69" text-anchor="middle" class="ink" font-weight="600">✓ Dam 0.20 mm</text>
+<text x="485.00000000000006" y="645.995" font-size="17.69" text-anchor="middle" class="ink" font-weight="600">✓ Dam 0.15 mm</text>
 <g clip-path="url(#d10)">
 <g>
 <rect x="664.8000000000001" y="438.575" width="255.20000000000002" height="174.0" rx="0" class="mask-on-fr4" />
@@ -308,7 +308,7 @@ svg { font-family: 'Atkinson Hyperlegible Next', 'OpenDFX Symbols', 'Helvetica N
 <rect x="798.2" y="540.9449999999999" width="34.8" height="9.860000000000001" rx="2.9000000000000004" class="cu-exposed" />
 </g>
 </g>
-<text x="792.4000000000001" y="645.995" font-size="17.69" text-anchor="middle" class="ink" font-weight="600">✗ Dam 0.08 mm, too thin to keep</text>
+<text x="792.4000000000001" y="645.995" font-size="17.69" text-anchor="middle" class="ink" font-weight="600">✗ Dam 0.03 mm, too thin to keep</text>
 <text x="40" y="710.0500000000001" font-size="17.69" class="ink" font-weight="600">Key</text>
 <path d="M40,723.975 L462.15,723.975" class="thin" />
 <circle cx="53.925" cy="754.61" r="12.5325" class="balloon" />
@@ -322,11 +322,11 @@ svg { font-family: 'Atkinson Hyperlegible Next', 'OpenDFX Symbols', 'Helvetica N
 <path d="M517.85,723.975 L940.0,723.975" class="thin" />
 <circle cx="531.775" cy="754.61" r="12.5325" class="balloon" />
 <text x="531.775" y="760.1800000000001" font-size="15.23" text-anchor="middle" class="ink" font-weight="600">3</text>
-<text x="556.84" y="760.1800000000001" font-size="17.2" class="ink">0.05 mm of bare board round each pad</text>
+<text x="556.84" y="760.1800000000001" font-size="17.2" class="ink">0.075 mm of bare board round each pad</text>
 <text x="556.84" y="782.46" font-size="15.72" class="muted">Room for film-exposed mask to land off target</text>
 <circle cx="531.775" cy="813.095" r="12.5325" class="balloon" />
 <text x="531.775" y="818.6650000000001" font-size="15.23" text-anchor="middle" class="ink" font-weight="600">4</text>
-<text x="556.84" y="818.6650000000001" font-size="17.2" class="ink">A dam only 0.08 mm wide</text>
+<text x="556.84" y="818.6650000000001" font-size="17.2" class="ink">A dam only 0.03 mm wide</text>
 <text x="556.84" y="840.945" font-size="15.72" class="muted">The fab trims the pads or removes the dam</text>
 <rect x="40" y="884.1125000000001" width="19.495" height="19.495" class="cu-exposed" />
 <rect x="40" y="884.1125000000001" width="19.495" height="19.495" class="thin" />
@@ -338,7 +338,8 @@ svg { font-family: 'Atkinson Hyperlegible Next', 'OpenDFX Symbols', 'Helvetica N
 <rect x="397.87250000000006" y="884.1125000000001" width="19.495" height="19.495" class="thin" />
 <text x="428.50750000000005" y="900.8225000000001" font-size="16.71" text-anchor="start" class="ink">Mask over FR4</text>
 <text x="40" y="935.6350000000001" font-size="15.72" class="muted">Drawn to scale, after one maker's example land patterns for a single inverter.</text>
-<text x="40" y="963.4850000000001" font-size="15.72" class="muted">A dam of 0.1 mm is the least to plan for (PCB-DFA-032 and PCB-DFM-046).</text>
+<text x="40" y="963.4850000000001" font-size="15.72" class="muted">Film-exposed mask: 0.075 mm on each side recommended, 0.05 mm at least (0.08 mm dam on the X2SON).</text>
+<text x="40" y="991.3350000000002" font-size="15.72" class="muted">A dam of 0.1 mm is the least to plan for (PCB-DFA-032 and PCB-DFM-046).</text>
 <path d="M284.90000000000003,171.15 L317.375,171.15" class="lead" fill="none" />
 <circle cx="284.90000000000003" cy="171.15" r="3.0635000000000003" class="dot" />
 <circle cx="331.3" cy="171.15" r="13.925" class="balloon" />
