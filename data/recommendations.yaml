@@ -3434,7 +3434,7 @@ recommendations:
   - release
   recommendation: Expect the fab's CAM engineers to adjust your data so it can be built, most often by shaving a little off fine-pitch pads to keep the dam between them. Ask the fab to send you its questions and changes (an engineering query) before it builds, and check them, especially on a first order. If you plan to tighten mask registration, first ask whether the fab images its mask with a laser (see [PCB-DFM-046](https://opendfx.org/03-bare-board-fabrication/07-solder-mask/#pcb-dfm-046-where-pads-are-close-together-ask-for-laser-imaged-mask-and-open-it-to-the-size-of-the-pad)).
   why: The fab needs a little clearance between each pad and its mask opening, plus a dam between openings. When your pads are too close for both, it either trims the copper or drops the dam, and a dropped dam is worse (see [PCB-DFA-032](https://opendfx.org/01-design-package/04-footprints/#pcb-dfa-032-put-a-solder-mask-dam-between-every-pad-of-a-fine-pitch-part)). Changes made in CAM are silent unless you ask to see them, and some (legend resized, pads trimmed, mask opened up) change what the assembler gets. Laser-imaged mask lines up more accurately than mask exposed through film, so it needs less clearance (see [PCB-DFM-046](https://opendfx.org/03-bare-board-fabrication/07-solder-mask/#pcb-dfm-046-where-pads-are-close-together-ask-for-laser-imaged-mask-and-open-it-to-the-size-of-the-pad)).
-  typical_values: About 0.05 mm (2 mil) between a pad and its mask opening on each side, leaving a dam of about 0.1 mm (4 mil); pads trimmed by tens of microns.
+  typical_values: For mask exposed through film, an expansion of 0.075 mm (3 mil) between a pad and its mask opening on each side is recommended, and 0.05 mm (2 mil) is the least. The dam left between two openings should be at least 0.1 mm (4 mil). D54 uses the least expansion, 0.05 mm. When pads are too close for both the expansion and the dam, fabs trim them by tens of microns.
   what_goes_wrong: Boards that don't match your files, discovered at assembly.
   applies_to: Varies by manufacturer; check with yours.
   figures:
@@ -3470,7 +3470,7 @@ recommendations:
         url: https://www.buzzsprout.com/1066066/episodes/19269842?t=1140
     standards: []
     other: []
-  last_reviewed: '2026-11-29'
+  last_reviewed: '2026-12-02'
 - id: PCB-DFM-046
   title: Where pads are close together, ask for laser-imaged mask and open it to the size of the pad
   category: DFM
@@ -3487,7 +3487,7 @@ recommendations:
   recommendation: Where two pads are too close for a normal mask opening and a dam between them, make the mask opening the same size as the copper pad (1:1), and have the board made by a fab that images its solder mask with a laser. Before you rely on it, ask the fab three things. Will your board run on its laser line? Can the mask color you want be laser-imaged? Will its CAM engineers keep your 1:1 openings, or enlarge them to the fab's own smallest expansion? Keep the usual expansion everywhere else on the board. Avoid 1:1 openings at a fab that exposes its mask through film.
   why: 'A mask opening is normally drawn larger than its pad, so that the mask stays off the copper when it lands a little out of place. That extra room comes out of the space between pads twice, once for each pad. Mask exposed through film lands less accurately, because the film has to be pressed flat against the panel and the light spreads a little at the edges of the pattern. A laser draws the pattern straight onto the mask, so the mask lands where it was drawn, and the opening needs little or no extra room. Design programs often set an expansion of 0.1 mm (4 mil) on each side by default, and some won''t calculate a smaller one. At 0.4 mm pitch with 0.2 mm pads, that uses up the whole space between the pads, and no dam is left (see [PCB-DFA-033](https://opendfx.org/01-design-package/04-footprints/#pcb-dfa-033-set-the-solder-mask-expansion-of-fine-pitch-pads-yourself)). With a 1:1 opening, the space between the pads is left for the dam (see [PCB-DFA-032](https://opendfx.org/01-design-package/04-footprints/#pcb-dfa-032-put-a-solder-mask-dam-between-every-pad-of-a-fine-pitch-part)). The dam itself can''t shrink: a laser can draw a dam much thinner than 0.1 mm, but one that thin may not stay stuck to the board. White and clear masks need much more light to harden than other colors, so some fabs can only expose those two through film. Opening the mask 1:1 is the gentler of the two ways to make room for a dam; the other is to trim the copper (see [PCB-DFM-035](https://opendfx.org/03-bare-board-fabrication/07-solder-mask/#pcb-dfm-035-expect-the-fab-to-trim-pads-to-keep-mask-dams-and-check-what-they-changed)).'
   typical_values: |-
-    Some widely used design programs set an expansion of 0.1 mm (4 mil) on each side by default. An expansion of 0.05 mm (2 mil) on each side is a common default at fabs. With laser imaging, an expansion of 0 to 0.03 mm on each side is possible. One fab gives the accuracy of its laser line as 0.02 to 0.025 mm either way. That fab offers 1:1 openings on its laser line; another sets its smallest expansion there at 0.03 mm. At one fab, white and clear mask, exposed through film, needs an expansion of 0.1 mm on each side.
+    Some widely used design programs set an expansion of 0.1 mm (4 mil) on each side by default. For mask exposed through film, an expansion of 0.075 mm (3 mil) on each side is recommended. The least is 0.05 mm (2 mil), and many fabs use it as their default. With laser imaging, an expansion of 0 to 0.03 mm on each side is possible. One fab gives the accuracy of its laser line as 0.02 to 0.025 mm either way. That fab offers 1:1 openings on its laser line; another sets its smallest expansion there at 0.03 mm. At one fab, white and clear mask, exposed through film, needs an expansion of 0.1 mm on each side.
 
     | Pads | Space between pads | Dam at 1:1 | Dam at 0.02 mm | Dam at 0.10 mm |
     |---|---|---|---|---|
@@ -3496,7 +3496,7 @@ recommendations:
     | 0.35 mm pitch, pads 0.17 mm wide | 0.18 mm | 0.18 mm | 0.14 mm | None |
     | 01005 (0402 metric), as in [PCB-DFA-029](https://opendfx.org/01-design-package/04-footprints/#pcb-dfa-029-use-proven-footprints-for-chip-resistors-and-capacitors) | 0.16 mm | 0.16 mm | 0.12 mm | None |
 
-    A dam of 0.1 mm is the least to plan for. At the fabs' common default of 0.05 mm, the first two rows keep a 0.1 mm dam, and the last two don't.
+    A dam of 0.1 mm is the least to plan for. Through film at the recommended 0.075 mm, none of the four rows keeps a 0.1 mm dam. At the least, 0.05 mm, the first two rows keep a 0.1 mm dam, and the last two don't.
   what_goes_wrong: The fab removes the dam and opens the mask round the whole row of pads, and solder bridges from pad to pad at assembly. Or it trims your pads to make room, and the boards don't match your files. If you draw 1:1 openings for a fab that uses film, the mask can land on the edge of the pads instead, which makes them smaller and uneven.
   example: One assembler that builds many boards with 0.4 mm and 0.3 mm-pitch parts keeps a 0.1 mm dam on every one of them. Where the pads leave no room for both the dam and the usual expansion, it gives up the expansion instead, and has the mask laser-imaged at 1:1.
   applies_to: Varies by manufacturer; check with yours. Laser imaging costs more, not every fab has it, and some fabs run only multilayer boards on their laser line.
@@ -3547,7 +3547,7 @@ recommendations:
       url: https://jlcpcb.com/blog/pcb-solder-mask-expansion-guide
     - title: Soldermask
       url: https://www.eurocircuits.com/technical-guidelines/pcb-design-guidelines/soldermask/
-  last_reviewed: '2026-11-29'
+  last_reviewed: '2026-12-02'
 - id: PCB-DFA-079
   title: For BGAs, use copper-defined pads unless the part maker says otherwise
   category: DFA

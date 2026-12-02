@@ -13,6 +13,7 @@ The book's version is in `CITATION.cff`, and on the title page of the PDF and EP
 - PCB-DFA-032 and PCB-DFM-035 now link to PCB-DFM-046.
 - New: PCB-DFA-129, when a semiconductor comes in several packages, choose the largest one that fits, judged by its pitch and pads rather than its body, with drawing D72: one inverter in three packages, with laser-imaged mask at 1:1 and film-exposed mask at 0.075 mm. Tables give the dam each package keeps and the stencil each needs.
 - PCB-DFA-021 now covers resistors and capacitors only, and links to PCB-DFA-129 for diodes, transistors, LEDs and chips.
+- PCB-DFM-035 and PCB-DFM-046 now give 0.075 mm on each side as the recommended mask expansion for film-exposed mask, and 0.05 mm as the least, as PCB-DFA-032 does.
 
 ## Version 1.0, released 2026-11-25
 

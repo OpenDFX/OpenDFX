@@ -109,7 +109,10 @@ A dam can only be so thin, so the pads must leave room for it.
 Pads drawn too wide for their pitch leave the fab two choices: trim the pads, as on the right, or remove the dam, as in the middle, which lets solder bridge from pad to pad.
 Draw the pads to leave room for the dam in the first place (see [PCB-DFA-032](../01-design-package/04-footprints.md#pcb-dfa-032-put-a-solder-mask-dam-between-every-pad-of-a-fine-pitch-part)).*
 
-**Typical values:** About 0.05 mm (2 mil) between a pad and its mask opening on each side, leaving a dam of about 0.1 mm (4 mil); pads trimmed by tens of microns.
+**Typical values:** For mask exposed through film, an expansion of 0.075 mm (3 mil) between a pad and its mask opening on each side is recommended, and 0.05 mm (2 mil) is the least.
+The dam left between two openings should be at least 0.1 mm (4 mil).
+D54 uses the least expansion, 0.05 mm.
+When pads are too close for both the expansion and the dam, fabs trim them by tens of microns.
 
 **What goes wrong if you don't:** Boards that don't match your files, discovered at assembly.
 
@@ -117,7 +120,7 @@ Draw the pads to leave room for the dam in the first place (see [PCB-DFA-032](..
 
 **Sources:** [“The PCB CAM Process w/ Dave Wilcox”](https://www.buzzsprout.com/1066066/episodes/8226431-the-pcb-cam-process-w-dave-wilcox) (Mar 2021), [30:00](https://www.buzzsprout.com/1066066/episodes/8226431?t=1800)–40:00; [“An EDA Tool Walks Into a CM w/ Fusion 360 Electronics Product Manager, Ben Jordan”](https://www.buzzsprout.com/1066066/episodes/9171908-an-eda-tool-walks-into-a-cm-w-fusion-360-electronics-product-manager-ben-jordan) (Sep 2021), [54:00](https://www.buzzsprout.com/1066066/episodes/9171908?t=3240)–56:00 and [01:13:00](https://www.buzzsprout.com/1066066/episodes/9171908?t=4380)–01:14:00; [“Gloves not Mittens”](https://www.buzzsprout.com/1066066/episodes/19269842-gloves-not-mittens) (Jun 2026), [19:00](https://www.buzzsprout.com/1066066/episodes/19269842?t=1140)–21:00.
 
-*Last reviewed: 2026-11-29*
+*Last reviewed: 2026-12-02*
 
 ---
 
@@ -151,7 +154,8 @@ At 0.02 mm, in the middle, a thin line of bare board shows round each pad, and t
 At 0.1 mm, on the right, the openings run into each other and no dam is left, so solder can bridge the pads.*
 
 **Typical values:** Some widely used design programs set an expansion of 0.1 mm (4 mil) on each side by default.
-An expansion of 0.05 mm (2 mil) on each side is a common default at fabs.
+For mask exposed through film, an expansion of 0.075 mm (3 mil) on each side is recommended.
+The least is 0.05 mm (2 mil), and many fabs use it as their default.
 With laser imaging, an expansion of 0 to 0.03 mm on each side is possible.
 One fab gives the accuracy of its laser line as 0.02 to 0.025 mm either way.
 That fab offers 1:1 openings on its laser line; another sets its smallest expansion there at 0.03 mm.
@@ -165,7 +169,8 @@ At one fab, white and clear mask, exposed through film, needs an expansion of 0.
 | 01005 (0402 metric), as in [PCB-DFA-029](../01-design-package/04-footprints.md#pcb-dfa-029-use-proven-footprints-for-chip-resistors-and-capacitors) | 0.16 mm | 0.16 mm | 0.12 mm | None |
 
 A dam of 0.1 mm is the least to plan for.
-At the fabs' common default of 0.05 mm, the first two rows keep a 0.1 mm dam, and the last two don't.
+Through film at the recommended 0.075 mm, none of the four rows keeps a 0.1 mm dam.
+At the least, 0.05 mm, the first two rows keep a 0.1 mm dam, and the last two don't.
 
 **What goes wrong if you don't:** The fab removes the dam and opens the mask round the whole row of pads, and solder bridges from pad to pad at assembly.
 Or it trims your pads to make room, and the boards don't match your files.
@@ -179,7 +184,7 @@ Laser imaging costs more, not every fab has it, and some fabs run only multilaye
 
 **Sources:** [“Gloves not Mittens”](https://www.buzzsprout.com/1066066/episodes/19269842-gloves-not-mittens) (Jun 2026), [09:00](https://www.buzzsprout.com/1066066/episodes/19269842?t=540)–11:00, [19:00](https://www.buzzsprout.com/1066066/episodes/19269842?t=1140)–22:00 and [26:00](https://www.buzzsprout.com/1066066/episodes/19269842?t=1560)–28:00; [“Outer Layer Imaging w/ CAM Engineer Dave Wilcox”](https://www.buzzsprout.com/1066066/episodes/11724857-outer-layer-imaging-w-cam-engineer-dave-wilcox) (Nov 2022), [22:00](https://www.buzzsprout.com/1066066/episodes/11724857?t=1320)–30:00; [“Inner Layer Production w/ CAM Engineer Dave Wilcox”](https://www.buzzsprout.com/1066066/episodes/9018673-inner-layer-production-w-cam-engineer-dave-wilcox) (Aug 2021), [19:00](https://www.buzzsprout.com/1066066/episodes/9018673?t=1140)–22:00; [“How IPC helps the global manufacturing ecosystem build electronics better w/ Teresa Rowe and Patrick Crawford”](https://www.buzzsprout.com/1066066/episodes/10444705-how-ipc-helps-the-global-manufacturing-ecosystem-build-electronics-better-w-teresa-rowe-and-patrick-crawford) (Apr 2022), [33:00](https://www.buzzsprout.com/1066066/episodes/10444705?t=1980)–38:00; [Solder Mask Expansion Rules: Prevent PCB Assembly Defects](https://jlcpcb.com/blog/pcb-solder-mask-expansion-guide); [Soldermask](https://www.eurocircuits.com/technical-guidelines/pcb-design-guidelines/soldermask/).
 
-*Last reviewed: 2026-11-29*
+*Last reviewed: 2026-12-02*
 
 ---
 
