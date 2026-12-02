@@ -22,7 +22,7 @@ They also get less solder (see [PCB-DFA-020](01-solder-paste-and-stencils.md)) a
 
 **Applies to:** General practice.
 
-**Sources:** [“The pick and place assembly process”](https://www.buzzsprout.com/1066066/episodes/4928099-the-pick-and-place-assembly-process) (Aug 2020), [44:00](https://www.buzzsprout.com/1066066/episodes/4928099?t=2640)–48:00; [“Solder paste printing”](https://www.buzzsprout.com/1066066/episodes/5321710-solder-paste-printing) (Sep 2020), [01:07:00](https://www.buzzsprout.com/1066066/episodes/5321710?t=4020)–01:08:00; [“To BGA or Not to BGA”](https://www.buzzsprout.com/1066066/episodes/19944540-to-bga-or-not-to-bga) (Oct 2026), [16:43](https://www.buzzsprout.com/1066066/episodes/19944540?t=1003)–17:57.
+**Sources:** [“The pick and place assembly process”](https://www.buzzsprout.com/1066066/episodes/4928099-the-pick-and-place-assembly-process) (Aug 2020), [44:00](https://www.buzzsprout.com/1066066/episodes/4928099?t=2640)–48:00.
 
 *Last reviewed: 2026-12-02*
 
@@ -92,7 +92,7 @@ Had the designers chosen larger parts, the assembler could have made the stencil
 **Applies to:** General practice.
 If a part is sold only in a fine-pitch package, set its mask expansion yourself ([PCB-DFA-033](../01-design-package/04-footprints.md#pcb-dfa-033-set-the-solder-mask-expansion-of-fine-pitch-pads-yourself)), ask for laser-imaged mask ([PCB-DFM-046](../03-bare-board-fabrication/07-solder-mask.md#pcb-dfm-046-where-pads-are-close-together-ask-for-laser-imaged-mask-and-open-it-to-the-size-of-the-pad)), and keep it on the other side of the board from large parts if you can ([PCB-DFA-020](01-solder-paste-and-stencils.md#pcb-dfa-020-dont-put-one-very-fine-pitch-part-on-a-board-of-large-parts)).
 
-**Sources:** [“To BGA or Not to BGA”](https://www.buzzsprout.com/1066066/episodes/19944540-to-bga-or-not-to-bga) (Oct 2026), [16:43](https://www.buzzsprout.com/1066066/episodes/19944540?t=1003)–17:57; a logic maker's datasheet for a single inverter sold in eight packages, with example land patterns and stencil designs (checked Dec 2026); IPC-7525C, stencil design guidelines (area ratio); Chris Denney (author).
+**Sources:** [“The pick and place assembly process”](https://www.buzzsprout.com/1066066/episodes/4928099-the-pick-and-place-assembly-process) (Aug 2020), [46:00](https://www.buzzsprout.com/1066066/episodes/4928099?t=2760)–48:00; [“Solder paste printing”](https://www.buzzsprout.com/1066066/episodes/5321710-solder-paste-printing) (Sep 2020), [01:07:00](https://www.buzzsprout.com/1066066/episodes/5321710?t=4020)–01:08:00; [“To BGA or Not to BGA”](https://www.buzzsprout.com/1066066/episodes/19944540-to-bga-or-not-to-bga) (Oct 2026), [16:43](https://www.buzzsprout.com/1066066/episodes/19944540?t=1003)–20:56; a logic maker's datasheet for a single inverter sold in eight packages, with example land patterns and stencil designs (checked Dec 2026); IPC-7525C, stencil design guidelines (area ratio); Chris Denney (author).
 
 *Last reviewed: 2026-12-02*
 

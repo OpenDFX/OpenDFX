@@ -5547,7 +5547,7 @@ recommendations:
   applies_to: General practice.
   figures: []
   sources:
-    text: '[“The pick and place assembly process”](https://www.buzzsprout.com/1066066/episodes/4928099-the-pick-and-place-assembly-process) (Aug 2020), [44:00](https://www.buzzsprout.com/1066066/episodes/4928099?t=2640)–48:00; [“Solder paste printing”](https://www.buzzsprout.com/1066066/episodes/5321710-solder-paste-printing) (Sep 2020), [01:07:00](https://www.buzzsprout.com/1066066/episodes/5321710?t=4020)–01:08:00; [“To BGA or Not to BGA”](https://www.buzzsprout.com/1066066/episodes/19944540-to-bga-or-not-to-bga) (Oct 2026), [16:43](https://www.buzzsprout.com/1066066/episodes/19944540?t=1003)–17:57.'
+    text: '[“The pick and place assembly process”](https://www.buzzsprout.com/1066066/episodes/4928099-the-pick-and-place-assembly-process) (Aug 2020), [44:00](https://www.buzzsprout.com/1066066/episodes/4928099?t=2640)–48:00.'
     episodes:
     - title: The pick and place assembly process
       url: https://www.buzzsprout.com/1066066/episodes/4928099-the-pick-and-place-assembly-process
@@ -5556,20 +5556,6 @@ recommendations:
       - start_seconds: 2640
         end_seconds: 2880
         url: https://www.buzzsprout.com/1066066/episodes/4928099?t=2640
-    - title: Solder paste printing
-      url: https://www.buzzsprout.com/1066066/episodes/5321710-solder-paste-printing
-      date: Sep 2020
-      timestamps:
-      - start_seconds: 4020
-        end_seconds: 4080
-        url: https://www.buzzsprout.com/1066066/episodes/5321710?t=4020
-    - title: To BGA or Not to BGA
-      url: https://www.buzzsprout.com/1066066/episodes/19944540-to-bga-or-not-to-bga
-      date: Oct 2026
-      timestamps:
-      - start_seconds: 1003
-        end_seconds: 1077
-        url: https://www.buzzsprout.com/1066066/episodes/19944540?t=1003
     standards: []
     other: []
   last_reviewed: '2026-12-02'
@@ -5616,14 +5602,28 @@ recommendations:
     alt: 'Drawn to scale, plan views of the footprints of one single inverter in three of its packages, side by side at the same scale: a 5-pin SOT-23 with 0.95 mm pitch, a 6-pin USON with 0.5 mm pitch and a 6-pin X2SON with 0.35 mm pitch. Top row: laser-imaged mask with openings the same size as the pads, which leaves dams of 0.35, 0.30 and 0.18 mm between neighboring pads. Bottom row: mask exposed through film, with openings 0.075 mm larger than the pads on each side, which leaves dams of 0.20 and 0.15 mm on the two larger packages and, marked wrong, only 0.03 mm on the X2SON, too thin to keep.'
     url: https://opendfx.org/05-assembly/images/three-packages-mask.svg
   sources:
-    text: '[“To BGA or Not to BGA”](https://www.buzzsprout.com/1066066/episodes/19944540-to-bga-or-not-to-bga) (Oct 2026), [16:43](https://www.buzzsprout.com/1066066/episodes/19944540?t=1003)–17:57; a logic maker''s datasheet for a single inverter sold in eight packages, with example land patterns and stencil designs (checked Dec 2026); IPC-7525C, stencil design guidelines (area ratio); Chris Denney (author).'
+    text: '[“The pick and place assembly process”](https://www.buzzsprout.com/1066066/episodes/4928099-the-pick-and-place-assembly-process) (Aug 2020), [46:00](https://www.buzzsprout.com/1066066/episodes/4928099?t=2760)–48:00; [“Solder paste printing”](https://www.buzzsprout.com/1066066/episodes/5321710-solder-paste-printing) (Sep 2020), [01:07:00](https://www.buzzsprout.com/1066066/episodes/5321710?t=4020)–01:08:00; [“To BGA or Not to BGA”](https://www.buzzsprout.com/1066066/episodes/19944540-to-bga-or-not-to-bga) (Oct 2026), [16:43](https://www.buzzsprout.com/1066066/episodes/19944540?t=1003)–20:56; a logic maker''s datasheet for a single inverter sold in eight packages, with example land patterns and stencil designs (checked Dec 2026); IPC-7525C, stencil design guidelines (area ratio); Chris Denney (author).'
     episodes:
+    - title: The pick and place assembly process
+      url: https://www.buzzsprout.com/1066066/episodes/4928099-the-pick-and-place-assembly-process
+      date: Aug 2020
+      timestamps:
+      - start_seconds: 2760
+        end_seconds: 2880
+        url: https://www.buzzsprout.com/1066066/episodes/4928099?t=2760
+    - title: Solder paste printing
+      url: https://www.buzzsprout.com/1066066/episodes/5321710-solder-paste-printing
+      date: Sep 2020
+      timestamps:
+      - start_seconds: 4020
+        end_seconds: 4080
+        url: https://www.buzzsprout.com/1066066/episodes/5321710?t=4020
     - title: To BGA or Not to BGA
       url: https://www.buzzsprout.com/1066066/episodes/19944540-to-bga-or-not-to-bga
       date: Oct 2026
       timestamps:
       - start_seconds: 1003
-        end_seconds: 1077
+        end_seconds: 1256
         url: https://www.buzzsprout.com/1066066/episodes/19944540?t=1003
     standards:
     - IPC-7525C
