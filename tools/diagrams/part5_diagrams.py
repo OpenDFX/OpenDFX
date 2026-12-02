@@ -949,7 +949,8 @@ def swatches(s, x0, y, items):
 
 def package_mask():
     # D72 (PCB-DFA-129): one single inverter in three packages, with laser-imaged mask at 1:1 and film-exposed mask
-    # at 0.075 mm on each side, the recommended expansion for film (0.05 mm is the least). Footprints after one maker's example land patterns: SOT-23-5 pads 0.6 by 1.1 mm on a
+    # at 0.075 mm on each side, the recommended expansion for film (0.05 mm is the minimum).
+    # Footprints after one maker's example land patterns: SOT-23-5 pads 0.6 by 1.1 mm on a
     # 0.95 mm pitch in rows 2.6 mm apart; USON-6 pads 0.2 by 0.3 mm (pin 1 0.35 mm long, toward the center) on a
     # 0.5 mm pitch in rows 0.6 mm apart; X2SON-6 pads 0.17 by 0.6 mm on a 0.35 mm pitch in rows 0.8 mm apart.
     # Every pad has 0.05 mm corner radii. All three are drawn at the same scale, so their sizes compare.
@@ -1014,7 +1015,7 @@ def package_mask():
     s.balloon(1, (c1 + 1.85, cy_of(0) - 0.95), (gap1, s.Y(cy_of(0) - 0.95)),
               "Mask opening the same size as the pad", "Laser-imaged: the mask lands where it is drawn")
     s.balloon(2, (c3 + 0.6, cy_of(0) - 0.175), (edge, s.Y(cy_of(0) - 0.175)),
-              "The dam: mask left between two pads", "At least 0.1 mm (PCB-DFA-032)")
+              "The dam: mask left between two pads", "Minimum 0.1 mm (PCB-DFA-032)")
     s.balloon(3, (c1 + 1.875, cy_of(1) - 0.95), (gap1, s.Y(cy_of(1) - 0.95)),
               "0.075 mm of bare board round each pad", "Room for film-exposed mask to land off target")
     s.balloon(4, (c3 + 0.6, cy_of(1) - 0.175), (edge, s.Y(cy_of(1) - 0.175)),
@@ -1027,8 +1028,8 @@ def package_mask():
                                                 ("mask-on-fr4", "Mask over FR4")])
     notes_at(s, y + 6 * f, [
         "Drawn to scale, after one maker's example land patterns for a single inverter.",
-        "Film-exposed mask: 0.075 mm on each side recommended, 0.05 mm at least (0.08 mm dam on the X2SON).",
-        "A dam of 0.1 mm is the least to plan for (PCB-DFA-032 and PCB-DFM-046)."])
+        "Film-exposed mask: 0.075 mm on each side recommended, 0.05 mm minimum (0.08 mm dam on the X2SON).",
+        "A dam of 0.1 mm is the minimum to plan for (PCB-DFA-032 and PCB-DFM-046)."])
     s.save(out(72, "three-packages-mask"))
 
 

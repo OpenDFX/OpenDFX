@@ -318,7 +318,7 @@ svg { font-family: 'Atkinson Hyperlegible Next', 'OpenDFX Symbols', 'Helvetica N
 <circle cx="53.925" cy="813.095" r="12.5325" class="balloon" />
 <text x="53.925" y="818.6650000000001" font-size="15.23" text-anchor="middle" class="ink" font-weight="600">2</text>
 <text x="78.99000000000001" y="818.6650000000001" font-size="17.2" class="ink">The dam: mask left between two pads</text>
-<text x="78.99000000000001" y="840.945" font-size="15.72" class="muted">At least 0.1 mm (PCB-DFA-032)</text>
+<text x="78.99000000000001" y="840.945" font-size="15.72" class="muted">Minimum 0.1 mm (PCB-DFA-032)</text>
 <path d="M517.85,723.975 L940.0,723.975" class="thin" />
 <circle cx="531.775" cy="754.61" r="12.5325" class="balloon" />
 <text x="531.775" y="760.1800000000001" font-size="15.23" text-anchor="middle" class="ink" font-weight="600">3</text>
@@ -338,8 +338,8 @@ svg { font-family: 'Atkinson Hyperlegible Next', 'OpenDFX Symbols', 'Helvetica N
 <rect x="397.87250000000006" y="884.1125000000001" width="19.495" height="19.495" class="thin" />
 <text x="428.50750000000005" y="900.8225000000001" font-size="16.71" text-anchor="start" class="ink">Mask over FR4</text>
 <text x="40" y="935.6350000000001" font-size="15.72" class="muted">Drawn to scale, after one maker's example land patterns for a single inverter.</text>
-<text x="40" y="963.4850000000001" font-size="15.72" class="muted">Film-exposed mask: 0.075 mm on each side recommended, 0.05 mm at least (0.08 mm dam on the X2SON).</text>
-<text x="40" y="991.3350000000002" font-size="15.72" class="muted">A dam of 0.1 mm is the least to plan for (PCB-DFA-032 and PCB-DFM-046).</text>
+<text x="40" y="963.4850000000001" font-size="15.72" class="muted">Film-exposed mask: 0.075 mm on each side recommended, 0.05 mm minimum (0.08 mm dam on the X2SON).</text>
+<text x="40" y="991.3350000000002" font-size="15.72" class="muted">A dam of 0.1 mm is the minimum to plan for (PCB-DFA-032 and PCB-DFM-046).</text>
 <path d="M284.90000000000003,171.15 L317.375,171.15" class="lead" fill="none" />
 <circle cx="284.90000000000003" cy="171.15" r="3.0635000000000003" class="dot" />
 <circle cx="331.3" cy="171.15" r="13.925" class="balloon" />

@@ -63,8 +63,8 @@ Use a pitch of 0.4 mm or finer only when the product needs it.
 
 The two tables below show three of the eight packages that one single inverter is sold in, from the maker's example land patterns and stencil designs.
 The first matches D72.
-For mask exposed through film, an expansion of 0.075 mm on each side is recommended, and 0.05 mm is the least.
-A dam of 0.1 mm is the least to plan for.
+For mask exposed through film, an expansion of 0.075 mm on each side is recommended, and 0.05 mm is the minimum.
+A dam of 0.1 mm is the minimum to plan for.
 
 | Package | Size, including the pins | Pitch | Dam, laser-imaged mask at 1:1 | Dam, film-exposed mask at 0.075 mm |
 |---|---|---|---|---|
@@ -72,7 +72,7 @@ A dam of 0.1 mm is the least to plan for.
 | USON, 6 pins | 1.45 by 1.0 mm | 0.5 mm | 0.3 mm | 0.15 mm |
 | X2SON, 6 pins | 1.0 by 1.0 mm | 0.35 mm | 0.18 mm | 0.03 mm, too thin to keep |
 
-Even at the least expansion of 0.05 mm, the X2SON would keep only 0.08 mm.
+Even at the minimum expansion of 0.05 mm, the X2SON would keep only 0.08 mm.
 
 The second table gives each package's paste opening, the stencil thickness the maker's example is based on, and the area ratio of that opening in a 0.127 mm (5 mil) stencil, the usual thickness for most boards.
 Paste releases well only where the area ratio is 0.66 or more (see [PCB-DFA-020](01-solder-paste-and-stencils.md#pcb-dfa-020-dont-put-one-very-fine-pitch-part-on-a-board-of-large-parts)).

@@ -109,9 +109,9 @@ A dam can only be so thin, so the pads must leave room for it.
 Pads drawn too wide for their pitch leave the fab two choices: trim the pads, as on the right, or remove the dam, as in the middle, which lets solder bridge from pad to pad.
 Draw the pads to leave room for the dam in the first place (see [PCB-DFA-032](../01-design-package/04-footprints.md#pcb-dfa-032-put-a-solder-mask-dam-between-every-pad-of-a-fine-pitch-part)).*
 
-**Typical values:** For mask exposed through film, an expansion of 0.075 mm (3 mil) between a pad and its mask opening on each side is recommended, and 0.05 mm (2 mil) is the least.
-The dam left between two openings should be at least 0.1 mm (4 mil).
-D54 uses the least expansion, 0.05 mm.
+**Typical values:** For mask exposed through film, an expansion of 0.075 mm (3 mil) between a pad and its mask opening on each side is recommended, and 0.05 mm (2 mil) is the minimum.
+The minimum dam between two openings is 0.1 mm (4 mil).
+D54 uses the minimum expansion, 0.05 mm.
 When pads are too close for both the expansion and the dam, fabs trim them by tens of microns.
 
 **What goes wrong if you don't:** Boards that don't match your files, discovered at assembly.
@@ -155,7 +155,7 @@ At 0.1 mm, on the right, the openings run into each other and no dam is left, so
 
 **Typical values:** Some widely used design programs set an expansion of 0.1 mm (4 mil) on each side by default.
 For mask exposed through film, an expansion of 0.075 mm (3 mil) on each side is recommended.
-The least is 0.05 mm (2 mil), and many fabs use it as their default.
+The minimum is 0.05 mm (2 mil), and many fabs use it as their default.
 With laser imaging, an expansion of 0 to 0.03 mm on each side is possible.
 One fab gives the accuracy of its laser line as 0.02 to 0.025 mm either way.
 That fab offers 1:1 openings on its laser line; another sets its smallest expansion there at 0.03 mm.
@@ -168,9 +168,9 @@ At one fab, white and clear mask, exposed through film, needs an expansion of 0.
 | 0.35 mm pitch, pads 0.17 mm wide | 0.18 mm | 0.18 mm | 0.14 mm | None |
 | 01005 (0402 metric), as in [PCB-DFA-029](../01-design-package/04-footprints.md#pcb-dfa-029-use-proven-footprints-for-chip-resistors-and-capacitors) | 0.16 mm | 0.16 mm | 0.12 mm | None |
 
-A dam of 0.1 mm is the least to plan for.
+A dam of 0.1 mm is the minimum to plan for.
 Through film at the recommended 0.075 mm, none of the four rows keeps a 0.1 mm dam.
-At the least, 0.05 mm, the first two rows keep a 0.1 mm dam, and the last two don't.
+At the minimum, 0.05 mm, the first two rows keep a 0.1 mm dam, and the last two don't.
 
 **What goes wrong if you don't:** The fab removes the dam and opens the mask round the whole row of pads, and solder bridges from pad to pad at assembly.
 Or it trims your pads to make room, and the boards don't match your files.

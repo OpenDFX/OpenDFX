@@ -2383,7 +2383,7 @@ Solder mask is the colored coat over most of the board. It goes on as a liquid, 
 
 *D54 is enlarged and drawn to scale. A dam can only be so thin, so the pads must leave room for it. Pads drawn too wide for their pitch leave the fab two choices: trim the pads, as on the right, or remove the dam, as in the middle, which lets solder bridge from pad to pad. Draw the pads to leave room for the dam in the first place (see [PCB-DFA-032](https://opendfx.org/01-design-package/04-footprints/#pcb-dfa-032-put-a-solder-mask-dam-between-every-pad-of-a-fine-pitch-part)).*
 
-**Typical values:** For mask exposed through film, an expansion of 0.075 mm (3 mil) between a pad and its mask opening on each side is recommended, and 0.05 mm (2 mil) is the least. The dam left between two openings should be at least 0.1 mm (4 mil). D54 uses the least expansion, 0.05 mm. When pads are too close for both the expansion and the dam, fabs trim them by tens of microns.
+**Typical values:** For mask exposed through film, an expansion of 0.075 mm (3 mil) between a pad and its mask opening on each side is recommended, and 0.05 mm (2 mil) is the minimum. The minimum dam between two openings is 0.1 mm (4 mil). D54 uses the minimum expansion, 0.05 mm. When pads are too close for both the expansion and the dam, fabs trim them by tens of microns.
 
 **What goes wrong if you don't:** Boards that don't match your files, discovered at assembly.
 
@@ -2407,7 +2407,7 @@ Solder mask is the colored coat over most of the board. It goes on as a liquid, 
 
 *D71 is drawn to scale, after one maker's land pattern for a 7 by 7 mm, 56-pin QFN with 0.4 mm pitch. The pads are 0.2 mm wide, so there is 0.2 mm between them. At 1:1, on the left, the mask meets the copper and the whole 0.2 mm is dam. At 0.02 mm, in the middle, a thin line of bare board shows round each pad, and the dam is 0.16 mm. At 0.1 mm, on the right, the openings run into each other and no dam is left, so solder can bridge the pads.*
 
-**Typical values:** Some widely used design programs set an expansion of 0.1 mm (4 mil) on each side by default. For mask exposed through film, an expansion of 0.075 mm (3 mil) on each side is recommended. The least is 0.05 mm (2 mil), and many fabs use it as their default. With laser imaging, an expansion of 0 to 0.03 mm on each side is possible. One fab gives the accuracy of its laser line as 0.02 to 0.025 mm either way. That fab offers 1:1 openings on its laser line; another sets its smallest expansion there at 0.03 mm. At one fab, white and clear mask, exposed through film, needs an expansion of 0.1 mm on each side.
+**Typical values:** Some widely used design programs set an expansion of 0.1 mm (4 mil) on each side by default. For mask exposed through film, an expansion of 0.075 mm (3 mil) on each side is recommended. The minimum is 0.05 mm (2 mil), and many fabs use it as their default. With laser imaging, an expansion of 0 to 0.03 mm on each side is possible. One fab gives the accuracy of its laser line as 0.02 to 0.025 mm either way. That fab offers 1:1 openings on its laser line; another sets its smallest expansion there at 0.03 mm. At one fab, white and clear mask, exposed through film, needs an expansion of 0.1 mm on each side.
 
 | Pads | Space between pads | Dam at 1:1 | Dam at 0.02 mm | Dam at 0.10 mm |
 |---|---|---|---|---|
@@ -2416,7 +2416,7 @@ Solder mask is the colored coat over most of the board. It goes on as a liquid, 
 | 0.35 mm pitch, pads 0.17 mm wide | 0.18 mm | 0.18 mm | 0.14 mm | None |
 | 01005 (0402 metric), as in [PCB-DFA-029](https://opendfx.org/01-design-package/04-footprints/#pcb-dfa-029-use-proven-footprints-for-chip-resistors-and-capacitors) | 0.16 mm | 0.16 mm | 0.12 mm | None |
 
-A dam of 0.1 mm is the least to plan for. Through film at the recommended 0.075 mm, none of the four rows keeps a 0.1 mm dam. At the least, 0.05 mm, the first two rows keep a 0.1 mm dam, and the last two don't.
+A dam of 0.1 mm is the minimum to plan for. Through film at the recommended 0.075 mm, none of the four rows keeps a 0.1 mm dam. At the minimum, 0.05 mm, the first two rows keep a 0.1 mm dam, and the last two don't.
 
 **What goes wrong if you don't:** The fab removes the dam and opens the mask round the whole row of pads, and solder bridges from pad to pad at assembly. Or it trims your pads to make room, and the boards don't match your files. If you draw 1:1 openings for a fab that uses film, the mask can land on the edge of the pads instead, which makes them smaller and uneven.
 
@@ -3649,7 +3649,7 @@ What your design controls is the size of those targets and how crowded they are:
 
 **Typical values:** A pitch wider than 0.5 mm is comfortable, and a design program's default mask expansion usually leaves a dam. A pitch of 0.5 mm is the everyday floor, with the mask expansion set by hand. Use a pitch of 0.4 mm or finer only when the product needs it.
 
-The two tables below show three of the eight packages that one single inverter is sold in, from the maker's example land patterns and stencil designs. The first matches D72. For mask exposed through film, an expansion of 0.075 mm on each side is recommended, and 0.05 mm is the least. A dam of 0.1 mm is the least to plan for.
+The two tables below show three of the eight packages that one single inverter is sold in, from the maker's example land patterns and stencil designs. The first matches D72. For mask exposed through film, an expansion of 0.075 mm on each side is recommended, and 0.05 mm is the minimum. A dam of 0.1 mm is the minimum to plan for.
 
 | Package | Size, including the pins | Pitch | Dam, laser-imaged mask at 1:1 | Dam, film-exposed mask at 0.075 mm |
 |---|---|---|---|---|
@@ -3657,7 +3657,7 @@ The two tables below show three of the eight packages that one single inverter i
 | USON, 6 pins | 1.45 by 1.0 mm | 0.5 mm | 0.3 mm | 0.15 mm |
 | X2SON, 6 pins | 1.0 by 1.0 mm | 0.35 mm | 0.18 mm | 0.03 mm, too thin to keep |
 
-Even at the least expansion of 0.05 mm, the X2SON would keep only 0.08 mm.
+Even at the minimum expansion of 0.05 mm, the X2SON would keep only 0.08 mm.
 
 The second table gives each package's paste opening, the stencil thickness the maker's example is based on, and the area ratio of that opening in a 0.127 mm (5 mil) stencil, the usual thickness for most boards. Paste releases well only where the area ratio is 0.66 or more (see [PCB-DFA-020](https://opendfx.org/05-assembly/01-solder-paste-and-stencils/#pcb-dfa-020-dont-put-one-very-fine-pitch-part-on-a-board-of-large-parts)).
 
