@@ -114,3 +114,4 @@ KiCad example files will be offered for download alongside diagrams where a real
 | D69 | Designators that read from two edges of the board, not four (PCB-DFA-127) | `trials/python-69-legend-orientation.svg` |
 | D70 | A callout box: a box round tightly packed parts and a map box beside it with their designators in the same places (PCB-DFA-128) | `trials/python-70-legend-callout-box.svg` |
 | D71 | One 0.4 mm-pitch QFN footprint (after one maker's 7 × 7 mm, 56-pin land pattern) with mask openings at 1:1, 0.02 mm and 0.10 mm (no dam left), whole and with two pads on each side of a corner enlarged (PCB-DFM-046) | `trials/python-71-ldi-expansion.svg` |
+| D72 | One single inverter in three packages (SOT-23-5, USON-6 and X2SON-6, after one maker's land patterns) at the same scale, with laser-imaged mask at 1:1 and film-exposed mask at 0.05 mm: the X2SON keeps only a 0.08 mm dam (PCB-DFA-129) | `trials/python-72-three-packages-mask.svg` |

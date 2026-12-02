@@ -932,6 +932,105 @@ def coating_keepouts():
     s.save(out(43, "coating-keepouts"))
 
 
+def swatches(s, x0, y, items):
+    """Color swatches with labels in rows across the sheet (DRW1). Returns the y of the last row."""
+    f = s.f
+    x = x0
+    for cls, label in items:
+        w = 22 * f + 0.55 * s.fs(12) * len(label)
+        if x + w > s.width - x0 and x > x0:
+            x, y = x0, y + 24 * f
+        s.d.append(dw.Rectangle(x, y - 11 * f, 14 * f, 14 * f, class_=cls))
+        s.d.append(dw.Rectangle(x, y - 11 * f, 14 * f, 14 * f, class_="thin"))
+        s.text(label, x + 22 * f, y + 1 * f, size=12, px=True)
+        x += w + 24 * f
+    return y
+
+
+def package_mask():
+    # D72 (PCB-DFA-129): one single inverter in three packages, with laser-imaged mask at 1:1 and film-exposed mask
+    # at 0.05 mm on each side. Footprints after one maker's example land patterns: SOT-23-5 pads 0.6 by 1.1 mm on a
+    # 0.95 mm pitch in rows 2.6 mm apart; USON-6 pads 0.2 by 0.3 mm (pin 1 0.35 mm long, toward the center) on a
+    # 0.5 mm pitch in rows 0.6 mm apart; X2SON-6 pads 0.17 by 0.6 mm on a 0.35 mm pitch in rows 0.8 mm apart.
+    # Every pad has 0.05 mm corner radii. All three are drawn at the same scale, so their sizes compare.
+    s = Sheet(980, 900, "One inverter in three packages, with laser-imaged and film-exposed solder mask",
+              "Drawn to scale, plan views of the footprints of one single inverter in three of its packages, side "
+              "by side at the same scale: a 5-pin SOT-23 with 0.95 mm pitch, a 6-pin USON with 0.5 mm pitch and a "
+              "6-pin X2SON with 0.35 mm pitch. Top row: laser-imaged mask with openings the same size as the pads, "
+              "which leaves dams of 0.35, 0.30 and 0.18 mm between neighboring pads. Bottom row: mask exposed "
+              "through film, with openings 0.05 mm larger than the pads on each side, which leaves dams of 0.25 and "
+              "0.20 mm on the two larger packages and, marked wrong, only 0.08 mm on the X2SON, too thin to keep.",
+              scale=58, ox=50, oy=0)
+    f = s.f
+    WIN_W, WIN_H, GAP = 4.4, 3.0, 0.9
+    s.oy = 100 * f                            # room for the column headings and the first row's title
+    RG = 90 * f / s.scale                    # the gap between the rows, in mm
+    RAD = 0.05
+    sot = [(-1.3, y, 1.1, 0.6) for y in (-0.95, 0, 0.95)] + [(1.3, y, 1.1, 0.6) for y in (-0.95, 0.95)]
+    uson = ([(-0.275, -0.5, 0.35, 0.2), (-0.3, 0, 0.3, 0.2), (-0.3, 0.5, 0.3, 0.2)] +
+            [(0.3, y, 0.3, 0.2) for y in (-0.5, 0, 0.5)])
+    x2son = [(sx * 0.4, y, 0.6, 0.17) for sx in (-1, 1) for y in (-0.35, 0, 0.35)]
+    parts = [("SOT-23, 5 pins", "0.95 mm pitch", sot, 0.35),
+             ("USON, 6 pins", "0.5 mm pitch", uson, 0.30),
+             ("X2SON, 6 pins", "0.35 mm pitch", x2son, 0.18)]
+    rows = [(0.0, "Laser-imaged mask: openings the same size as the pads (1:1)"),
+            (0.05, "Mask exposed through film: openings 0.05 mm larger than the pads on each side")]
+
+    def cx_of(k):
+        return WIN_W / 2 + k * (WIN_W + GAP)
+
+    def cy_of(r):
+        return r * (WIN_H + RG) + WIN_H / 2
+
+    def view(cx, cy, pads, e):
+        win = (cx - WIN_W / 2, cy - WIN_H / 2, WIN_W, WIN_H)
+
+        def geom(add, cu, fr4):
+            add(s.R(*win, fr4))
+            for x, y, w, h in pads:
+                add(s.R(cx + x - w / 2, cy + y - h / 2, w, h, cu, rx=RAD))
+        openings = [s.R(cx + x - w / 2 - e, cy + y - h / 2 - e, w + 2 * e, h + 2 * e, "bg", rx=RAD + e)
+                    for x, y, w, h in pads]
+        s.board_view(win, geom, openings)
+
+    for k, (name, pitch, _, _) in enumerate(parts):
+        s.text(name, s.X(cx_of(k)), 28 * f, size=14, anchor="middle", weight="600", px=True)
+        s.text(pitch, s.X(cx_of(k)), 48 * f, size=12, cls="muted", anchor="middle", px=True)
+    for r, (e, title) in enumerate(rows):
+        top = cy_of(r) - WIN_H / 2
+        s.text(title, s.X(0), s.Y(top) - 14 * f, size=13.5, weight="600", px=True)
+        for k, (_, _, pads, space) in enumerate(parts):
+            view(cx_of(k), cy_of(r), pads, e)
+            dam = space - 2 * e
+            ok = dam >= 0.1 - 1e-9
+            mark = "✓" if ok else "✗"
+            label = f"{mark} Dam {dam:.2f} mm" + ("" if ok else ", too thin to keep")
+            s.text(label, s.X(cx_of(k)), s.Y(top + WIN_H) + 24 * f, size=13, anchor="middle", weight="600", px=True)
+
+    # Balloons sit in the gaps to the right of the views, with straight leaders across.
+    gap1 = s.X(WIN_W + GAP / 2)
+    edge = s.X(3 * WIN_W + 2 * GAP + GAP / 2)
+    c1, c3 = cx_of(0), cx_of(2)
+    s.balloon(1, (c1 + 1.85, cy_of(0) - 0.95), (gap1, s.Y(cy_of(0) - 0.95)),
+              "Mask opening the same size as the pad", "Laser-imaged: the mask lands where it is drawn")
+    s.balloon(2, (c3 + 0.6, cy_of(0) - 0.175), (edge, s.Y(cy_of(0) - 0.175)),
+              "The dam: mask left between two pads", "At least 0.1 mm (PCB-DFA-032)")
+    s.balloon(3, (c1 + 1.875, cy_of(1) - 0.95), (gap1, s.Y(cy_of(1) - 0.95)),
+              "0.05 mm of bare board round each pad", "Room for film-exposed mask to land off target")
+    s.balloon(4, (c3 + 0.6, cy_of(1) - 0.175), (edge, s.Y(cy_of(1) - 0.175)),
+              "A dam only 0.08 mm wide", "The fab trims the pads or removes the dam")
+    ky = s.Y(cy_of(1) + WIN_H / 2) + 70 * f
+    colw = (s.width - 80 - 40 * f) / 2
+    y1 = s.key(40, ky, width=colw, only=[1, 2])
+    y2 = s.key(40 + colw + 40 * f, ky, width=colw, title="", only=[3, 4])
+    y = swatches(s, 40, max(y1, y2) + 42 * f, [("cu-exposed", "Exposed copper"), ("fr4-exposed", "Exposed FR4"),
+                                                ("mask-on-fr4", "Mask over FR4")])
+    notes_at(s, y + 6 * f, [
+        "Drawn to scale, after one maker's example land patterns for a single inverter.",
+        "A dam of 0.1 mm is the least to plan for (PCB-DFA-032 and PCB-DFM-046)."])
+    s.save(out(72, "three-packages-mask"))
+
+
 if __name__ == "__main__":
     stencil_area_ratio()
     double_sided_plan()
@@ -950,4 +1049,5 @@ if __name__ == "__main__":
     hold_downs()
     underfill_corners()
     coating_keepouts()
+    package_mask()
     print("written to", OUT)

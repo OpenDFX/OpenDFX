@@ -1,0 +1,362 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="980" height="1049.8200000000002" viewBox="0 0 980 1049.8200000000002" role="img" aria-labelledby="title desc">
+<defs>
+<clipPath id="d0">
+<rect x="50.0" y="139.25" width="255.20000000000002" height="174.0" rx="0" class="bg" />
+</clipPath>
+<clipPath id="d1">
+<rect x="70.30000000000001" y="153.75" width="63.800000000000004" height="34.8" rx="2.9000000000000004" class="bg" />
+<rect x="70.30000000000001" y="208.85" width="63.800000000000004" height="34.8" rx="2.9000000000000004" class="bg" />
+<rect x="70.30000000000001" y="263.95000000000005" width="63.800000000000004" height="34.8" rx="2.9000000000000004" class="bg" />
+<rect x="221.10000000000002" y="153.75" width="63.800000000000004" height="34.8" rx="2.9000000000000004" class="bg" />
+<rect x="221.10000000000002" y="263.95000000000005" width="63.800000000000004" height="34.8" rx="2.9000000000000004" class="bg" />
+</clipPath>
+<clipPath id="d2">
+<rect x="357.40000000000003" y="139.25" width="255.20000000000002" height="174.0" rx="0" class="bg" />
+</clipPath>
+<clipPath id="d3">
+<rect x="458.90000000000003" y="191.45" width="20.299999999999997" height="11.600000000000001" rx="2.9000000000000004" class="bg" />
+<rect x="458.90000000000003" y="220.45" width="17.4" height="11.600000000000001" rx="2.9000000000000004" class="bg" />
+<rect x="458.90000000000003" y="249.45" width="17.4" height="11.600000000000001" rx="2.9000000000000004" class="bg" />
+<rect x="493.70000000000005" y="191.45" width="17.4" height="11.600000000000001" rx="2.9000000000000004" class="bg" />
+<rect x="493.70000000000005" y="220.45" width="17.4" height="11.600000000000001" rx="2.9000000000000004" class="bg" />
+<rect x="493.70000000000005" y="249.45" width="17.4" height="11.600000000000001" rx="2.9000000000000004" class="bg" />
+</clipPath>
+<clipPath id="d4">
+<rect x="664.8000000000001" y="139.25" width="255.20000000000002" height="174.0" rx="0" class="bg" />
+</clipPath>
+<clipPath id="d5">
+<rect x="751.8" y="201.01999999999998" width="34.8" height="9.860000000000001" rx="2.9000000000000004" class="bg" />
+<rect x="751.8" y="221.32" width="34.8" height="9.860000000000001" rx="2.9000000000000004" class="bg" />
+<rect x="751.8" y="241.62" width="34.8" height="9.860000000000001" rx="2.9000000000000004" class="bg" />
+<rect x="798.2" y="201.01999999999998" width="34.8" height="9.860000000000001" rx="2.9000000000000004" class="bg" />
+<rect x="798.2" y="221.32" width="34.8" height="9.860000000000001" rx="2.9000000000000004" class="bg" />
+<rect x="798.2" y="241.62" width="34.8" height="9.860000000000001" rx="2.9000000000000004" class="bg" />
+</clipPath>
+<clipPath id="d6">
+<rect x="50.0" y="438.575" width="255.20000000000002" height="174.0" rx="0" class="bg" />
+</clipPath>
+<clipPath id="d7">
+<rect x="67.4" y="450.175" width="69.60000000000001" height="40.599999999999994" rx="5.800000000000001" class="bg" />
+<rect x="67.4" y="505.27500000000003" width="69.60000000000001" height="40.599999999999994" rx="5.800000000000001" class="bg" />
+<rect x="67.4" y="560.375" width="69.60000000000001" height="40.599999999999994" rx="5.800000000000001" class="bg" />
+<rect x="218.20000000000002" y="450.175" width="69.60000000000001" height="40.599999999999994" rx="5.800000000000001" class="bg" />
+<rect x="218.20000000000002" y="560.375" width="69.60000000000001" height="40.599999999999994" rx="5.800000000000001" class="bg" />
+</clipPath>
+<clipPath id="d8">
+<rect x="357.40000000000003" y="438.575" width="255.20000000000002" height="174.0" rx="0" class="bg" />
+</clipPath>
+<clipPath id="d9">
+<rect x="456.00000000000006" y="487.87500000000006" width="26.099999999999998" height="17.400000000000002" rx="5.800000000000001" class="bg" />
+<rect x="456.00000000000006" y="516.875" width="23.200000000000003" height="17.400000000000002" rx="5.800000000000001" class="bg" />
+<rect x="456.00000000000006" y="545.875" width="23.200000000000003" height="17.400000000000002" rx="5.800000000000001" class="bg" />
+<rect x="490.8" y="487.87500000000006" width="23.200000000000003" height="17.400000000000002" rx="5.800000000000001" class="bg" />
+<rect x="490.8" y="516.875" width="23.200000000000003" height="17.400000000000002" rx="5.800000000000001" class="bg" />
+<rect x="490.8" y="545.875" width="23.200000000000003" height="17.400000000000002" rx="5.800000000000001" class="bg" />
+</clipPath>
+<clipPath id="d10">
+<rect x="664.8000000000001" y="438.575" width="255.20000000000002" height="174.0" rx="0" class="bg" />
+</clipPath>
+<clipPath id="d11">
+<rect x="748.9" y="497.44500000000005" width="40.599999999999994" height="15.66" rx="5.800000000000001" class="bg" />
+<rect x="748.9" y="517.745" width="40.599999999999994" height="15.66" rx="5.800000000000001" class="bg" />
+<rect x="748.9" y="538.0450000000001" width="40.599999999999994" height="15.66" rx="5.800000000000001" class="bg" />
+<rect x="795.3" y="497.44500000000005" width="40.599999999999994" height="15.66" rx="5.800000000000001" class="bg" />
+<rect x="795.3" y="517.745" width="40.599999999999994" height="15.66" rx="5.800000000000001" class="bg" />
+<rect x="795.3" y="538.0450000000001" width="40.599999999999994" height="15.66" rx="5.800000000000001" class="bg" />
+</clipPath>
+</defs>
+<title id="title">One inverter in three packages, with laser-imaged and film-exposed solder mask</title><desc id="desc">Drawn to scale, plan views of the footprints of one single inverter in three of its packages, side by side at the same scale: a 5-pin SOT-23 with 0.95 mm pitch, a 6-pin USON with 0.5 mm pitch and a 6-pin X2SON with 0.35 mm pitch. Top row: laser-imaged mask with openings the same size as the pads, which leaves dams of 0.35, 0.30 and 0.18 mm between neighboring pads. Bottom row: mask exposed through film, with openings 0.05 mm larger than the pads on each side, which leaves dams of 0.25 and 0.20 mm on the two larger packages and, marked wrong, only 0.08 mm on the X2SON, too thin to keep.</desc>
+<style>
+/* fonts embedded by embed_fonts.py */
+@font-face { font-family: 'Atkinson Hyperlegible Next'; font-weight: 400; font-style: normal; src: url(data:font/woff2;base64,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) format('woff2'); }
+@font-face { font-family: 'OpenDFX Symbols'; font-weight: 400; font-style: normal; src: url(data:font/woff2;base64,d09GMk9UVE8AAAOMAAsAAAAABugAAANBAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAADYMhGyAcKgZgADwBNgIkAwwEBgWGDgcgGyAGEdWbNMXPw9hY1nha3Iyt4wXJzYjKL2oRlo7mN700nILnX/++3+cmGVHVfAgVhBJSSa/epaupPqDkaYYx4HoAXeSLuU2BRCZxH3FJIlan/sNzINIS9fX5+2uriEUPBXZWM6X8vRNPNJN1oiXxkBghUSHUq4jGn1DJgXUO2w1BvhZffYWpgvYQkfQRS2Yu6tt/4llMeu0lRpAAu7vLxSXF5cfgwHOFKvAzRtmCGJ03cP3OPTt2mLuKCbfLbK+csMk5+rqxB+IvutQkeyRRuEh0elbfBRv2z7BnT5vcPlaGwR+5eMWalrqG53n7C8YN+qkhJ7vmLlcLGIdVDUPLli9cXtdwWNoTY+fMzMXPTv4fyjxLegFvL6gVeUaIbBGUiKpf8zbO3bY9/1Gxy3LMOmWX+RpT3ebgRuMv9heaQKyNNqELoTMmmOiiTA7z/eId4or8e5Q7EYKUdTJdunEZwXRjY2ysCWa4NBOD8kNgNDOYTgAjEVLLacQUfHzc8pP+3yftz5NheY2lD7piIk/ERO2IibYtUXZYdI7+kNoIEogiRxLZt//QscTQAF1dAEgVKpNCjRdfMHXFIhJpzUzWplD2MmCa9UPguI/hPWSnN4tRcJCfANbyPYzesDH8ypPL08NvdyYhwm/Ld0AA9CTzDCgQAzxAASloBEjBUIEgDI3glQOwOF++43vHl5IwAQE0pPxnT3z7v5iKAODV2sMuXHnOcy6H0ddrCnoAPCw5PY3p1gBIrEJlesrA8GSM0mHIboxEKCCSZWhERwIjESGEkGdLeMSxiFC0+xCaOl/C0OZPhFGTHCJWCmTg/xNHS+cw4HA9+TQKFQIVJWUN4EglATM2JPGBLZ9DJxEg0BNCKocvsOGS2IbGrsDBk4XnMAX2JIqQiePnqCX0yuMeXbGZ2nqBKJ8xQDTWOGygpqBkL9Ol0KA8Tl1FWVV017VbBxL6S9XqV8c1GSNw4JChe7qABLY1aQQSW0AiAiGb2Ms69rx8EJNLAKW6/O5lOaZcbTZNZXDxI1m3dh5SBc4NR2MmxjPj5bsIYECH2mM9u5DfPeoAKoRcHUVFAYFP40KBgoDGVODwKYo2xpY5IzRWuM5TdgIAAAA=) format('woff2'); }
+@font-face { font-family: 'Atkinson Hyperlegible Next'; font-weight: 600; font-style: normal; src: url(data:font/woff2;base64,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) format('woff2'); }
+@font-face { font-family: 'OpenDFX Symbols'; font-weight: 600; font-style: normal; src: url(data:font/woff2;base64,d09GMk9UVE8AAAOgAAsAAAAABuAAAANYAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAADYMxGyAcKgZgADwBNgIkAwwEBgWFdgcgGxgGAC4KbGP6GM2Wo726i1pqjJHVltEQHvATPP+/1u6b+YhJYjdh4klMk2qGSKaSlywWGpXOmXU21oZYIhN3HZUkYu2N8b8XHVY5ciBVzLb9GG/QHZ54NEqo5krd5FDGAYthjGNinS9si3TIcKq/vFuI62AV0ioY0q4TyfTpT9WMJTyWBTikEfn30rVxTAx9D3VMoF6Bqi1osBerlrrPSwWrQAE7jF3GABIFpSEi0W0u2oPR5UFMYW6PFl1zhfK3qLBKYJWKVWZY5cmqUKsyOyamht1UYv3HF/R6/cVYuME4p3sedeSFnjmLoa5G4QK8RfyiYqvNbzTmdKmy0IeBxPjf6/Crmk9/Re8mHKf/apiSCgVF6Hlc17DjB1aQ73as3jvdGtaTnkDTf6Kc7q0yUAnGlQNp5OT+ZUKvOxFAF9HTtv4l6s6ZK3Gmx5/0zrzcZk2vGF/mqafD7ja6Qp+X79t9z2JtVc/0qcdrqlHIE0WzgqSVXomcAYd2OulCLnZQdDjckWNzghVW1Bx2iGrzVGXMeoPA1YfXKeuHwiY13fJiQRZ5b9SF0YZ7N2KHWP02COBLvERSXbs4hFIogP8/AEBoKcy0w9Jzw2yHMv40AOVRqPUTB48s9Qa4Szu0Nzw2OcRLh6BuA9h1KTq/3Id+utsU5WX5K/CyyAAIgBrw+AYk8+ZxoAPhdAQ7FWbg2RS0pqCrUuhm3dFdAwIACKDgOUQGg4r/CPUG4MdzP4h28AHs7Ci326NqAGmUD6uCudgCIaB1j3Kp9wqGpKozZIxQu5AO+LAiiigfoF0obwjp2g2NQHYNnVLXy8oaHuR6NTxJjWYESLKkf2Ig2W2nz+F68xGVhoFM6TLkStZNg0ADG0M+0M7n0CEFAxXumMbhC6y5kG1g5AJ0ebPIHKagGIst0uPfuNpBqjuTxG/COOadW9epp3WC3RFPHDaQLVV6+EsWmURYzrCaTBmyZMhRIKe9GCpF6ptibZswFKJdHDfs2R8dBFWFc4jS/AQBdAXW2a7Dsrw2fPNdvLsA3TLa9NXmpjDZ8f3JZCBOj6+J7U530VHDHiTEJJGZZVubqFtQBdrd6trm/+esLdkUxlxtadKsUviIiwXyVhFT3iKfqqDNyKK+liiBn7uEBw==) format('woff2'); }
+@font-face { font-family: 'Atkinson Hyperlegible Next'; font-weight: 700; font-style: normal; src: url(data:font/woff2;base64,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) format('woff2'); }
+@font-face { font-family: 'OpenDFX Symbols'; font-weight: 700; font-style: normal; src: url(data:font/woff2;base64,d09GMk9UVE8AAANcAAsAAAAABswAAAMUAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAADYMeGyAcKgZgADwBNgIkAwwEBgWFdgcgGwUGERWcJwh+JMYOk5mVF7Cr9L8jD54n/97OHQR0lV1XgCvIFYESRLepVp73lQTAwtyQVFavBknE2t2GNSxbzu6jXiJk/WY1xpDhj9KaasJgSxeKIBQWjG1Foui2OYuQWNQuQHtx8qu/sFQwChFJ6TrRL6bz52FMLmbNFdKv0czLxcsTLz8Gr0B5hdpLMYE3Mdr1iDF57eatWL18uXummHDX50tO2JYc89a61fEnvMQktz6RcJHo9KxWY/+rh44PHbN7Vh2TP7XEr1xZ+4LeUejd/qeGqs6PmuIuaDtWNUxMnpK3LDgW92yvkX4+Nj/ZP5RZq7wga6BZ2gM7iCwWtIiuNfN9nHfuS46ZKa5Pjn2mXR9fZKp3OnjU+jv4W9tAX9fHhuaFZtnAR1dl83AXaLyjKlSepr0TX4yE9bRTNUFtHR8KmmhHmKq1gX4WXhcWtDZIlu8bII+M0zJ9QdyU/f7f+93Pw2F5Ze1q910dE7k9Jmp5TLRbFeVuROeYX6kIEEUOeUirNttrJwIDUFMDAM1YRgVqtrixg7DoZJD3AzC2s7qIBVvPPAK2hZWoR1xWu0tEaCSUIABzeB169NxdOnvKk8vTw69WJ0H4VfkOCIDpb58DBUQACtBAChoBUjBUAGEYBFUSwNRw7e33t18oi5V5rIH7B4hNA+Ib/YvQEQB8mHNZKax6wx0Ghm0xbxE0KjcDcyaSaMYYBE+9ts2kXXg8d4gnSBfoBhqIZDIaMZFAN4gThDy6CYoIxguahkwXDBWcECwNeSmEUSZRQqwUSO1nx1FfdaOlsqx+TRxGCCIvqHCNfFgV6DdwbMpEdbu5zjt6YVQ27aHyi+n8CZdf7pRZOw4P8cjNFD/DDxmqndThB9V9B57XxmUBMsv7folhGCNjK6IgCYqhoGFg3HGtNMfgAGdpGeDHbnwgVrPYLXtJ63vwKrzh9OIQOy9qbgsYjTUMbksiunkXSYCfTVnL+hnUXPttx5ntZATnRwUOSKg/PTrF/e9xABFiNeC41m3iClu2jTO2bELuMN/mDfc95qovXQY=) format('woff2'); }
+/* end of embedded fonts */
+
+svg { font-family: 'Atkinson Hyperlegible Next', 'OpenDFX Symbols', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+.bg      { fill: #ffffff; }
+.ink     { fill: #1d2125; }
+.ink-s   { stroke: #1d2125; }
+.muted   { fill: #5b636b; }
+.thin    { stroke: #5b636b; stroke-width: 1.87; fill: none; }
+.mask    { fill: #1e7a3e; }   /* mask over FR4, Chris's key */
+.mask-lt { fill: #1e7a3e; }
+.mask-lt-s { stroke: #1e7a3e; stroke-width: 2.16; fill: none; }
+.waste   { fill: #1e7a3e; }   /* rails, tabs, frames: board material too */
+.edge    { stroke: #1d2125; stroke-width: 2.36; fill: none; }
+.copper  { fill: #d9b44a; }   /* exposed copper */
+.bare    { fill: #9c7a4a; }   /* exposed FR4 */
+.hole    { fill: #17191c; stroke: #17191c; stroke-width: 2.16; }
+.score   { stroke: #b23a2b; stroke-width: 2.56; stroke-dasharray: 9.75 5.57; fill: none; }
+.zone    { fill: #b23a2b; fill-opacity: 0.12; }
+.zone-s  { stroke: #b23a2b; stroke-width: 1.87; stroke-dasharray: 4.18 4.18; fill: none; }
+.keep    { fill: #2563a8; fill-opacity: 0.10; }
+.keep-s  { stroke: #2563a8; stroke-width: 1.87; stroke-dasharray: 4.18 4.18; fill: none; }
+.part    { fill: #3b3f45; }
+.term    { fill: #c9ccd1; }
+.balloon { fill: #ffffff; stroke: #1d2125; stroke-width: 2.16; }
+.lead    { stroke: #1d2125; stroke-width: 1.87; fill: none; }
+.dim     { stroke: #2563a8; stroke-width: 1.87; fill: none; }
+.dimtxt  { fill: #2563a8; paint-order: stroke; stroke: #ffffff; stroke-width: 3.45px; stroke-linejoin: round; }
+.arrow   { fill: #2563a8; }
+.dot     { fill: #1d2125; }
+.capbody { fill: #c8a878; stroke: #8a6d45; stroke-width: 1.57; }
+.capterm { fill: #d9dde2; stroke: #8f969d; stroke-width: 1.57; }
+.stub    { fill: #9aa69e; stroke: #3b4147; stroke-width: 1.77; }
+.foil    { fill: #b9c0c7; stroke: #5b636b; stroke-width: 1.77; }
+.paste   { fill: #bdbdb6; }   /* solder paste */
+.wall    { stroke: #b23a2b; stroke-width: 3.34; fill: none; }
+.shadow  { fill: #1d2125; fill-opacity: 0.12; }
+.ray     { stroke: #b23a2b; stroke-width: 2.06; stroke-dasharray: 6.96 4.18; fill: none; }
+.silk    { fill: #ffffff; }
+.silk-s  { stroke: #ffffff; stroke-width: 3.14; fill: none; }
+.outline { stroke: #e8eaed; stroke-width: 2.06; stroke-dasharray: 5.57 4.18; fill: none; }
+.asm     { stroke: #1d2125; stroke-width: 2.16; stroke-dasharray: 8.36 4.18; fill: none; }
+/* Board colors, from Chris's key (2026-11-05). A board looks the same in light and dark mode. */
+.cu-exposed    { fill: #d9b44a; }
+.fr4-exposed   { fill: #9c7a4a; }
+.mask-on-cu    { fill: #2f9e4f; }
+.mask-on-fr4   { fill: #1e7a3e; }
+.silkscreen    { fill: #f2f2ef; }
+.solder-paste  { fill: #bdbdb6; }
+.drill         { fill: #17191c; }
+.offboard      { fill: #3b4046; }
+.contact       { fill: #e0392b; }
+.adhesive      { fill: #8fb3d1; }
+.s-part        { stroke: #3b3f45; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.solder        { fill: #d0d4d8; stroke: #8f969d; stroke-width: 1.57; }
+.s-cu-exposed, .s-fr4-exposed, .s-mask-on-cu, .s-mask-on-fr4, .s-silkscreen, .s-offboard, .s-foil, .s-foil-edge
+               { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.s-cu-exposed  { stroke: #d9b44a; }
+.s-fr4-exposed { stroke: #9c7a4a; }
+.s-mask-on-cu  { stroke: #2f9e4f; }
+.s-mask-on-fr4 { stroke: #1e7a3e; }
+.s-silkscreen  { stroke: #f2f2ef; }
+.s-offboard    { stroke: #3b4046; }
+.s-foil        { stroke: #b9c0c7; }
+.s-foil-edge   { stroke: #5b636b; }
+.enclosure     { fill: #26292d; }
+.flux          { fill: #c8a24a; fill-opacity: 0.35; }
+.figbox        { fill: none; stroke: #1d2125; stroke-width: 2.95; }
+.ko-rec        { stroke: #f2f2ef; stroke-width: 2.56; stroke-dasharray: 9.75 5.57; fill: none; }
+.ko-min        { stroke: #ff7a66; stroke-width: 2.56; stroke-dasharray: 4.18 4.18; fill: none; }
+@media (prefers-color-scheme: dark) {
+  .figbox { stroke: #e8eaed; }
+  .enclosure { fill: #3d434a; }
+  .bg      { fill: #16191c; }
+  .ink     { fill: #e8eaed; }
+  .ink-s   { stroke: #e8eaed; }
+  .muted   { fill: #a3abb3; }
+  .thin    { stroke: #a3abb3; }
+  .edge    { stroke: #e8eaed; }
+  .score   { stroke: #f08a7a; }
+  .zone    { fill: #f08a7a; }
+  .zone-s  { stroke: #f08a7a; }
+  .keep    { fill: #79aef0; }
+  .keep-s  { stroke: #79aef0; }
+  .part    { fill: #c7cbd1; }
+  .term    { fill: #6e747b; }
+  .balloon { fill: #16191c; stroke: #e8eaed; }
+  .lead    { stroke: #e8eaed; }
+  .dim     { stroke: #79aef0; }
+  .dimtxt  { fill: #79aef0; stroke: #16191c; }
+  .arrow   { fill: #79aef0; }
+  .dot     { fill: #e8eaed; }
+  .capbody { fill: #a88a5e; stroke: #d8c3a0; }
+  .capterm { fill: #9aa1a8; stroke: #d8dde2; }
+  .stub    { fill: #5d6a62; stroke: #c7cbd1; }
+  .foil    { fill: #5b636b; stroke: #a3abb3; }
+  .wall    { stroke: #f08a7a; }
+  .shadow  { fill: #e8eaed; fill-opacity: 0.14; }
+  .ray     { stroke: #f08a7a; }
+  .asm     { stroke: #e8eaed; }
+}
+</style>
+<rect x="0" y="0" width="980" height="1049.8200000000002" class="bg" />
+<g transform="translate(0,55.7)">
+<text x="177.60000000000002" y="38.99" font-size="18.67" text-anchor="middle" class="ink" font-weight="600">SOT-23, 5 pins</text>
+<text x="177.60000000000002" y="66.84" font-size="16.71" text-anchor="middle" class="muted">0.95 mm pitch</text>
+<text x="485.00000000000006" y="38.99" font-size="18.67" text-anchor="middle" class="ink" font-weight="600">USON, 6 pins</text>
+<text x="485.00000000000006" y="66.84" font-size="16.71" text-anchor="middle" class="muted">0.5 mm pitch</text>
+<text x="792.4000000000001" y="38.99" font-size="18.67" text-anchor="middle" class="ink" font-weight="600">X2SON, 6 pins</text>
+<text x="792.4000000000001" y="66.84" font-size="16.71" text-anchor="middle" class="muted">0.35 mm pitch</text>
+<text x="50" y="119.755" font-size="18.18" text-anchor="start" class="ink" font-weight="600">Laser-imaged mask: openings the same size as the pads (1:1)</text>
+<g clip-path="url(#d0)">
+<g>
+<rect x="50.0" y="139.25" width="255.20000000000002" height="174.0" rx="0" class="mask-on-fr4" />
+<rect x="70.30000000000001" y="153.75" width="63.800000000000004" height="34.8" rx="2.9000000000000004" class="mask-on-cu" />
+<rect x="70.30000000000001" y="208.85" width="63.800000000000004" height="34.8" rx="2.9000000000000004" class="mask-on-cu" />
+<rect x="70.30000000000001" y="263.95000000000005" width="63.800000000000004" height="34.8" rx="2.9000000000000004" class="mask-on-cu" />
+<rect x="221.10000000000002" y="153.75" width="63.800000000000004" height="34.8" rx="2.9000000000000004" class="mask-on-cu" />
+<rect x="221.10000000000002" y="263.95000000000005" width="63.800000000000004" height="34.8" rx="2.9000000000000004" class="mask-on-cu" />
+</g>
+<g clip-path="url(#d1)">
+<rect x="50.0" y="139.25" width="255.20000000000002" height="174.0" rx="0" class="fr4-exposed" />
+<rect x="70.30000000000001" y="153.75" width="63.800000000000004" height="34.8" rx="2.9000000000000004" class="cu-exposed" />
+<rect x="70.30000000000001" y="208.85" width="63.800000000000004" height="34.8" rx="2.9000000000000004" class="cu-exposed" />
+<rect x="70.30000000000001" y="263.95000000000005" width="63.800000000000004" height="34.8" rx="2.9000000000000004" class="cu-exposed" />
+<rect x="221.10000000000002" y="153.75" width="63.800000000000004" height="34.8" rx="2.9000000000000004" class="cu-exposed" />
+<rect x="221.10000000000002" y="263.95000000000005" width="63.800000000000004" height="34.8" rx="2.9000000000000004" class="cu-exposed" />
+</g>
+</g>
+<text x="177.60000000000002" y="346.67" font-size="17.69" text-anchor="middle" class="ink" font-weight="600">✓ Dam 0.35 mm</text>
+<g clip-path="url(#d2)">
+<g>
+<rect x="357.40000000000003" y="139.25" width="255.20000000000002" height="174.0" rx="0" class="mask-on-fr4" />
+<rect x="458.90000000000003" y="191.45" width="20.299999999999997" height="11.600000000000001" rx="2.9000000000000004" class="mask-on-cu" />
+<rect x="458.90000000000003" y="220.45" width="17.4" height="11.600000000000001" rx="2.9000000000000004" class="mask-on-cu" />
+<rect x="458.90000000000003" y="249.45" width="17.4" height="11.600000000000001" rx="2.9000000000000004" class="mask-on-cu" />
+<rect x="493.70000000000005" y="191.45" width="17.4" height="11.600000000000001" rx="2.9000000000000004" class="mask-on-cu" />
+<rect x="493.70000000000005" y="220.45" width="17.4" height="11.600000000000001" rx="2.9000000000000004" class="mask-on-cu" />
+<rect x="493.70000000000005" y="249.45" width="17.4" height="11.600000000000001" rx="2.9000000000000004" class="mask-on-cu" />
+</g>
+<g clip-path="url(#d3)">
+<rect x="357.40000000000003" y="139.25" width="255.20000000000002" height="174.0" rx="0" class="fr4-exposed" />
+<rect x="458.90000000000003" y="191.45" width="20.299999999999997" height="11.600000000000001" rx="2.9000000000000004" class="cu-exposed" />
+<rect x="458.90000000000003" y="220.45" width="17.4" height="11.600000000000001" rx="2.9000000000000004" class="cu-exposed" />
+<rect x="458.90000000000003" y="249.45" width="17.4" height="11.600000000000001" rx="2.9000000000000004" class="cu-exposed" />
+<rect x="493.70000000000005" y="191.45" width="17.4" height="11.600000000000001" rx="2.9000000000000004" class="cu-exposed" />
+<rect x="493.70000000000005" y="220.45" width="17.4" height="11.600000000000001" rx="2.9000000000000004" class="cu-exposed" />
+<rect x="493.70000000000005" y="249.45" width="17.4" height="11.600000000000001" rx="2.9000000000000004" class="cu-exposed" />
+</g>
+</g>
+<text x="485.00000000000006" y="346.67" font-size="17.69" text-anchor="middle" class="ink" font-weight="600">✓ Dam 0.30 mm</text>
+<g clip-path="url(#d4)">
+<g>
+<rect x="664.8000000000001" y="139.25" width="255.20000000000002" height="174.0" rx="0" class="mask-on-fr4" />
+<rect x="751.8" y="201.01999999999998" width="34.8" height="9.860000000000001" rx="2.9000000000000004" class="mask-on-cu" />
+<rect x="751.8" y="221.32" width="34.8" height="9.860000000000001" rx="2.9000000000000004" class="mask-on-cu" />
+<rect x="751.8" y="241.62" width="34.8" height="9.860000000000001" rx="2.9000000000000004" class="mask-on-cu" />
+<rect x="798.2" y="201.01999999999998" width="34.8" height="9.860000000000001" rx="2.9000000000000004" class="mask-on-cu" />
+<rect x="798.2" y="221.32" width="34.8" height="9.860000000000001" rx="2.9000000000000004" class="mask-on-cu" />
+<rect x="798.2" y="241.62" width="34.8" height="9.860000000000001" rx="2.9000000000000004" class="mask-on-cu" />
+</g>
+<g clip-path="url(#d5)">
+<rect x="664.8000000000001" y="139.25" width="255.20000000000002" height="174.0" rx="0" class="fr4-exposed" />
+<rect x="751.8" y="201.01999999999998" width="34.8" height="9.860000000000001" rx="2.9000000000000004" class="cu-exposed" />
+<rect x="751.8" y="221.32" width="34.8" height="9.860000000000001" rx="2.9000000000000004" class="cu-exposed" />
+<rect x="751.8" y="241.62" width="34.8" height="9.860000000000001" rx="2.9000000000000004" class="cu-exposed" />
+<rect x="798.2" y="201.01999999999998" width="34.8" height="9.860000000000001" rx="2.9000000000000004" class="cu-exposed" />
+<rect x="798.2" y="221.32" width="34.8" height="9.860000000000001" rx="2.9000000000000004" class="cu-exposed" />
+<rect x="798.2" y="241.62" width="34.8" height="9.860000000000001" rx="2.9000000000000004" class="cu-exposed" />
+</g>
+</g>
+<text x="792.4000000000001" y="346.67" font-size="17.69" text-anchor="middle" class="ink" font-weight="600">✓ Dam 0.18 mm</text>
+<text x="50" y="419.08" font-size="18.18" text-anchor="start" class="ink" font-weight="600">Mask exposed through film: openings 0.05 mm larger than the pads on each side</text>
+<g clip-path="url(#d6)">
+<g>
+<rect x="50.0" y="438.575" width="255.20000000000002" height="174.0" rx="0" class="mask-on-fr4" />
+<rect x="70.30000000000001" y="453.075" width="63.800000000000004" height="34.8" rx="2.9000000000000004" class="mask-on-cu" />
+<rect x="70.30000000000001" y="508.175" width="63.800000000000004" height="34.8" rx="2.9000000000000004" class="mask-on-cu" />
+<rect x="70.30000000000001" y="563.2750000000001" width="63.800000000000004" height="34.8" rx="2.9000000000000004" class="mask-on-cu" />
+<rect x="221.10000000000002" y="453.075" width="63.800000000000004" height="34.8" rx="2.9000000000000004" class="mask-on-cu" />
+<rect x="221.10000000000002" y="563.2750000000001" width="63.800000000000004" height="34.8" rx="2.9000000000000004" class="mask-on-cu" />
+</g>
+<g clip-path="url(#d7)">
+<rect x="50.0" y="438.575" width="255.20000000000002" height="174.0" rx="0" class="fr4-exposed" />
+<rect x="70.30000000000001" y="453.075" width="63.800000000000004" height="34.8" rx="2.9000000000000004" class="cu-exposed" />
+<rect x="70.30000000000001" y="508.175" width="63.800000000000004" height="34.8" rx="2.9000000000000004" class="cu-exposed" />
+<rect x="70.30000000000001" y="563.2750000000001" width="63.800000000000004" height="34.8" rx="2.9000000000000004" class="cu-exposed" />
+<rect x="221.10000000000002" y="453.075" width="63.800000000000004" height="34.8" rx="2.9000000000000004" class="cu-exposed" />
+<rect x="221.10000000000002" y="563.2750000000001" width="63.800000000000004" height="34.8" rx="2.9000000000000004" class="cu-exposed" />
+</g>
+</g>
+<text x="177.60000000000002" y="645.995" font-size="17.69" text-anchor="middle" class="ink" font-weight="600">✓ Dam 0.25 mm</text>
+<g clip-path="url(#d8)">
+<g>
+<rect x="357.40000000000003" y="438.575" width="255.20000000000002" height="174.0" rx="0" class="mask-on-fr4" />
+<rect x="458.90000000000003" y="490.77500000000003" width="20.299999999999997" height="11.600000000000001" rx="2.9000000000000004" class="mask-on-cu" />
+<rect x="458.90000000000003" y="519.7750000000001" width="17.4" height="11.600000000000001" rx="2.9000000000000004" class="mask-on-cu" />
+<rect x="458.90000000000003" y="548.7750000000001" width="17.4" height="11.600000000000001" rx="2.9000000000000004" class="mask-on-cu" />
+<rect x="493.70000000000005" y="490.77500000000003" width="17.4" height="11.600000000000001" rx="2.9000000000000004" class="mask-on-cu" />
+<rect x="493.70000000000005" y="519.7750000000001" width="17.4" height="11.600000000000001" rx="2.9000000000000004" class="mask-on-cu" />
+<rect x="493.70000000000005" y="548.7750000000001" width="17.4" height="11.600000000000001" rx="2.9000000000000004" class="mask-on-cu" />
+</g>
+<g clip-path="url(#d9)">
+<rect x="357.40000000000003" y="438.575" width="255.20000000000002" height="174.0" rx="0" class="fr4-exposed" />
+<rect x="458.90000000000003" y="490.77500000000003" width="20.299999999999997" height="11.600000000000001" rx="2.9000000000000004" class="cu-exposed" />
+<rect x="458.90000000000003" y="519.7750000000001" width="17.4" height="11.600000000000001" rx="2.9000000000000004" class="cu-exposed" />
+<rect x="458.90000000000003" y="548.7750000000001" width="17.4" height="11.600000000000001" rx="2.9000000000000004" class="cu-exposed" />
+<rect x="493.70000000000005" y="490.77500000000003" width="17.4" height="11.600000000000001" rx="2.9000000000000004" class="cu-exposed" />
+<rect x="493.70000000000005" y="519.7750000000001" width="17.4" height="11.600000000000001" rx="2.9000000000000004" class="cu-exposed" />
+<rect x="493.70000000000005" y="548.7750000000001" width="17.4" height="11.600000000000001" rx="2.9000000000000004" class="cu-exposed" />
+</g>
+</g>
+<text x="485.00000000000006" y="645.995" font-size="17.69" text-anchor="middle" class="ink" font-weight="600">✓ Dam 0.20 mm</text>
+<g clip-path="url(#d10)">
+<g>
+<rect x="664.8000000000001" y="438.575" width="255.20000000000002" height="174.0" rx="0" class="mask-on-fr4" />
+<rect x="751.8" y="500.345" width="34.8" height="9.860000000000001" rx="2.9000000000000004" class="mask-on-cu" />
+<rect x="751.8" y="520.645" width="34.8" height="9.860000000000001" rx="2.9000000000000004" class="mask-on-cu" />
+<rect x="751.8" y="540.9449999999999" width="34.8" height="9.860000000000001" rx="2.9000000000000004" class="mask-on-cu" />
+<rect x="798.2" y="500.345" width="34.8" height="9.860000000000001" rx="2.9000000000000004" class="mask-on-cu" />
+<rect x="798.2" y="520.645" width="34.8" height="9.860000000000001" rx="2.9000000000000004" class="mask-on-cu" />
+<rect x="798.2" y="540.9449999999999" width="34.8" height="9.860000000000001" rx="2.9000000000000004" class="mask-on-cu" />
+</g>
+<g clip-path="url(#d11)">
+<rect x="664.8000000000001" y="438.575" width="255.20000000000002" height="174.0" rx="0" class="fr4-exposed" />
+<rect x="751.8" y="500.345" width="34.8" height="9.860000000000001" rx="2.9000000000000004" class="cu-exposed" />
+<rect x="751.8" y="520.645" width="34.8" height="9.860000000000001" rx="2.9000000000000004" class="cu-exposed" />
+<rect x="751.8" y="540.9449999999999" width="34.8" height="9.860000000000001" rx="2.9000000000000004" class="cu-exposed" />
+<rect x="798.2" y="500.345" width="34.8" height="9.860000000000001" rx="2.9000000000000004" class="cu-exposed" />
+<rect x="798.2" y="520.645" width="34.8" height="9.860000000000001" rx="2.9000000000000004" class="cu-exposed" />
+<rect x="798.2" y="540.9449999999999" width="34.8" height="9.860000000000001" rx="2.9000000000000004" class="cu-exposed" />
+</g>
+</g>
+<text x="792.4000000000001" y="645.995" font-size="17.69" text-anchor="middle" class="ink" font-weight="600">✗ Dam 0.08 mm, too thin to keep</text>
+<text x="40" y="710.0500000000001" font-size="17.69" class="ink" font-weight="600">Key</text>
+<path d="M40,723.975 L462.15,723.975" class="thin" />
+<circle cx="53.925" cy="754.61" r="12.5325" class="balloon" />
+<text x="53.925" y="760.1800000000001" font-size="15.23" text-anchor="middle" class="ink" font-weight="600">1</text>
+<text x="78.99000000000001" y="760.1800000000001" font-size="17.2" class="ink">Mask opening the same size as the pad</text>
+<text x="78.99000000000001" y="782.46" font-size="15.72" class="muted">Laser-imaged: the mask lands where it is drawn</text>
+<circle cx="53.925" cy="813.095" r="12.5325" class="balloon" />
+<text x="53.925" y="818.6650000000001" font-size="15.23" text-anchor="middle" class="ink" font-weight="600">2</text>
+<text x="78.99000000000001" y="818.6650000000001" font-size="17.2" class="ink">The dam: mask left between two pads</text>
+<text x="78.99000000000001" y="840.945" font-size="15.72" class="muted">At least 0.1 mm (PCB-DFA-032)</text>
+<path d="M517.85,723.975 L940.0,723.975" class="thin" />
+<circle cx="531.775" cy="754.61" r="12.5325" class="balloon" />
+<text x="531.775" y="760.1800000000001" font-size="15.23" text-anchor="middle" class="ink" font-weight="600">3</text>
+<text x="556.84" y="760.1800000000001" font-size="17.2" class="ink">0.05 mm of bare board round each pad</text>
+<text x="556.84" y="782.46" font-size="15.72" class="muted">Room for film-exposed mask to land off target</text>
+<circle cx="531.775" cy="813.095" r="12.5325" class="balloon" />
+<text x="531.775" y="818.6650000000001" font-size="15.23" text-anchor="middle" class="ink" font-weight="600">4</text>
+<text x="556.84" y="818.6650000000001" font-size="17.2" class="ink">A dam only 0.08 mm wide</text>
+<text x="556.84" y="840.945" font-size="15.72" class="muted">The fab trims the pads or removes the dam</text>
+<rect x="40" y="884.1125000000001" width="19.495" height="19.495" class="cu-exposed" />
+<rect x="40" y="884.1125000000001" width="19.495" height="19.495" class="thin" />
+<text x="70.635" y="900.8225000000001" font-size="16.71" text-anchor="start" class="ink">Exposed copper</text>
+<rect x="232.72200000000004" y="884.1125000000001" width="19.495" height="19.495" class="fr4-exposed" />
+<rect x="232.72200000000004" y="884.1125000000001" width="19.495" height="19.495" class="thin" />
+<text x="263.357" y="900.8225000000001" font-size="16.71" text-anchor="start" class="ink">Exposed FR4</text>
+<rect x="397.87250000000006" y="884.1125000000001" width="19.495" height="19.495" class="mask-on-fr4" />
+<rect x="397.87250000000006" y="884.1125000000001" width="19.495" height="19.495" class="thin" />
+<text x="428.50750000000005" y="900.8225000000001" font-size="16.71" text-anchor="start" class="ink">Mask over FR4</text>
+<text x="40" y="935.6350000000001" font-size="15.72" class="muted">Drawn to scale, after one maker's example land patterns for a single inverter.</text>
+<text x="40" y="963.4850000000001" font-size="15.72" class="muted">A dam of 0.1 mm is the least to plan for (PCB-DFA-032 and PCB-DFM-046).</text>
+<path d="M284.90000000000003,171.15 L317.375,171.15" class="lead" fill="none" />
+<circle cx="284.90000000000003" cy="171.15" r="3.0635000000000003" class="dot" />
+<circle cx="331.3" cy="171.15" r="13.925" class="balloon" />
+<text x="331.3" y="176.72" font-size="16.21" text-anchor="middle" class="ink" font-weight="600">1</text>
+<path d="M286.35,470.475 L317.375,470.475" class="lead" fill="none" />
+<circle cx="286.35" cy="470.475" r="3.0635000000000003" class="dot" />
+<circle cx="331.3" cy="470.475" r="13.925" class="balloon" />
+<text x="331.3" y="476.045" font-size="16.21" text-anchor="middle" class="ink" font-weight="600">3</text>
+<path d="M827.2,216.1 L932.1750000000001,216.1" class="lead" fill="none" />
+<circle cx="827.2" cy="216.1" r="3.0635000000000003" class="dot" />
+<circle cx="946.1" cy="216.1" r="13.925" class="balloon" />
+<text x="946.1" y="221.67" font-size="16.21" text-anchor="middle" class="ink" font-weight="600">2</text>
+<path d="M827.2,515.425 L932.1750000000001,515.425" class="lead" fill="none" />
+<circle cx="827.2" cy="515.425" r="3.0635000000000003" class="dot" />
+<circle cx="946.1" cy="515.425" r="13.925" class="balloon" />
+<text x="946.1" y="520.995" font-size="16.21" text-anchor="middle" class="ink" font-weight="600">4</text>
+</g>
+<rect x="16.71" y="11.14" width="66.14375" height="36.205" rx="8.355" class="figbox" />
+<text x="49.781875" y="37.597500000000004" font-size="20.64" text-anchor="middle" font-weight="700" class="ink">D72</text>
+<text x="96.77874999999999" y="36.205" font-size="17.69" class="muted">PCB-DFA-129</text>
+</svg>
