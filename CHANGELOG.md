@@ -11,7 +11,8 @@ The book's version is in `CITATION.cff`, and on the title page of the PDF and EP
 
 - New: PCB-DFM-046, where pads are close together, ask for laser-imaged mask and open it to the size of the pad, with drawing D71: one 0.4 mm-pitch QFN footprint with mask openings at 1:1, 0.02 mm and 0.10 mm.
 - PCB-DFA-032 and PCB-DFM-035 now link to PCB-DFM-046.
-- PCB-DFA-021 now covers every kind of part, not only resistors, capacitors and chips: judge a package by its pitch and pads, not its body, with a table of one inverter in three packages and the mask dam each leaves.
+- New: PCB-DFA-129, when a semiconductor comes in several packages, choose the largest one that fits, judged by its pitch and pads rather than its body, with a table of one inverter in three packages and the mask dam each leaves.
+- PCB-DFA-021 now covers resistors and capacitors only, and links to PCB-DFA-129 for diodes, transistors, LEDs and chips.
 
 ## Version 1.0, released 2026-11-25
 

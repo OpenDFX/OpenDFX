@@ -25,7 +25,7 @@ Anything that adds a machine set-up, a manual step or a slower process adds cost
 | Parts on both sides | A second side costs at least 15% more, even if it carries only two passive parts already used on the top. It can cost about twice as much if the bottom parts are all different from the top. | [PCB-DFA-024 and 025](../05-assembly/03-reflow-soldering.md) |
 | Through-hole parts | Each one is placed and soldered by hand or on a separate machine. | [PCB-DFA-039](../05-assembly/05-through-hole-soldering.md) |
 | Parts in tubes or loose | They're slower to load and to place than parts on tape. | [PCB-DFA-089](../04-components-and-materials/02-packaging.md) |
-| Very small or very fine-pitch parts | They need tighter process control and more inspection, and fail more often. | [PCB-DFA-021 and 022](../05-assembly/02-component-placement.md) |
+| Very small or very fine-pitch parts | They need tighter process control and more inspection, and fail more often. | [PCB-DFA-021, 022 and 129](../05-assembly/02-component-placement.md) |
 | Hardware such as heatsinks, screws and brackets | Each piece is fitted by hand. | [PCB-DFA-048](../05-assembly/06-press-fit-and-mechanical.md) |
 | Conformal coating | It needs masking, coating and inspection, usually by hand. | [PCB-DFA-061](../05-assembly/09-conformal-coating.md) |
 | Cleaning | Many assemblers run no-clean flux only, so cleaning may be sent out to another company. | [PCB-DFA-055](../05-assembly/08-cleaning.md) |

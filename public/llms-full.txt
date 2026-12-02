@@ -3024,7 +3024,7 @@ Check these when you choose the part, not only when you release the BOM ([PCB-DF
 ### Related pages
 - [The BOM](https://opendfx.org/01-design-package/03-bom/)
 - [Footprints and the component library](https://opendfx.org/01-design-package/04-footprints/)
-- [Component placement](https://opendfx.org/05-assembly/02-component-placement/) (package size: PCB-DFA-021 and 022)
+- [Component placement](https://opendfx.org/05-assembly/02-component-placement/) (package size: PCB-DFA-021, 022 and 129)
 - [Reflow soldering](https://opendfx.org/05-assembly/03-reflow-soldering/) (reflow ratings: PCB-DFA-026)
 - [Packaging: reels, cut tape, tubes, trays](https://opendfx.org/04-components-and-materials/02-packaging/)
 
@@ -3619,13 +3619,31 @@ What your design controls is the size of those targets and how crowded they are:
 
 **Permanent address:** https://opendfx.org/PCB-DFA-021
 
-**Recommendation:** Many parts are sold in several packages, from easy to build to barely visible. For every part on the board, choose the largest package that fits the space and the product. For resistors and capacitors, use 0603 where you have room, and 0402 where you need to save space. Go to 0201 or smaller only when the product truly needs it. For every other part, such as diodes, transistors, LEDs, crystals, regulators and logic chips, look at all the packages it's sold in before you choose its footprint, and take the largest one that fits. Choose a 5-pin SOT-23 rather than a leadless package 1 mm square, for example, or an SO-8 rather than a tiny BGA. Judge a package by its pitch (the distance between the centers of neighboring pins) and the size of its pads, not by the size of its body. A BGA with a 0.8 mm pitch is easier to build than a 0.4 mm-pitch QFP, even though the QFP is larger overall (see [PCB-DFA-022](https://opendfx.org/05-assembly/02-component-placement/#pcb-dfa-022-at-fine-pitch-choose-a-bga-or-qfn-over-a-leaded-qfp)).
+**Recommendation:** For resistors and capacitors, use 0603 where you have room and 0402 where you need to save space. Go to 0201 or smaller only when the product truly needs it. For diodes, transistors, LEDs and chips sold in more than one package, see [PCB-DFA-129](https://opendfx.org/05-assembly/02-component-placement/#pcb-dfa-129-when-a-semiconductor-comes-in-several-packages-choose-the-largest-one-that-fits).
 
-**Why:** Smaller parts need more accurate feeders, nozzles, printing and inspection, and slower machine speeds. They also get less solder (see [PCB-DFA-020](https://opendfx.org/05-assembly/01-solder-paste-and-stencils/)) and are harder to rework and test. 0603 parts are big enough to carry printed value markings, so inspection cameras can check them; 0402 parts aren't. The same is true of every other kind of part, and a finer pitch brings problems of its own. The closer the pads, the less room there is for a solder mask dam between them, and a design program's default mask expansion can leave no dam at all (see [PCB-DFA-032](https://opendfx.org/01-design-package/04-footprints/#pcb-dfa-032-put-a-solder-mask-dam-between-every-pad-of-a-fine-pitch-part) and [PCB-DFA-033](https://opendfx.org/01-design-package/04-footprints/#pcb-dfa-033-set-the-solder-mask-expansion-of-fine-pitch-pads-yourself)). A 5-pin SOT-23 fits its pads only one way round, so it can't be placed backwards. A 6-pin leadless package fits either way round, so it depends on a pin-1 mark, and a tiny part leaves little room beside it for that mark or for its reference designator (see [PCB-DFA-034](https://opendfx.org/01-design-package/04-footprints/#pcb-dfa-034-make-pin-1-impossible-to-miss) and [PCB-DFA-066](https://opendfx.org/01-design-package/02-assembly-data/#pcb-dfa-066-give-every-part-a-unique-reference-designator-placed-next-to-its-own-part)). The joints of a leadless part are underneath it, where an inspection camera can't see them, unlike the leads of an SOT-23.
+**Why:** Smaller parts need more accurate feeders, nozzles, printing and inspection, and slower machine speeds. They also get less solder (see [PCB-DFA-020](https://opendfx.org/05-assembly/01-solder-paste-and-stencils/)) and are harder to rework and test. 0603 parts are big enough to carry printed value markings, so inspection cameras can check them; 0402 parts aren't.
 
-**Typical values:** For resistors and capacitors, 0603 is comfortable. 0402 is the everyday floor, placed by the million without trouble. 0201 is workable, with more care at every step. Use 01005 and smaller only when needed.
+**Typical values:** 0603: comfortable · 0402: the everyday floor, placed by the million without trouble · 0201: workable, with more care at every step · 01005 and smaller: only when needed.
 
-For other parts, a pitch wider than 0.5 mm is comfortable, and a design program's default mask expansion usually leaves a dam. A pitch of 0.5 mm is the everyday floor, with the mask expansion set by hand. Use a pitch of 0.4 mm or finer only when the product needs it.
+**What goes wrong if you don't:** Lower yield, longer lead times and higher prices, for no benefit when the board had room.
+
+**Applies to:** General practice.
+
+**Sources:** [“The pick and place assembly process”](https://www.buzzsprout.com/1066066/episodes/4928099-the-pick-and-place-assembly-process) (Aug 2020), [44:00](https://www.buzzsprout.com/1066066/episodes/4928099?t=2640)–48:00; [“Solder paste printing”](https://www.buzzsprout.com/1066066/episodes/5321710-solder-paste-printing) (Sep 2020), [01:07:00](https://www.buzzsprout.com/1066066/episodes/5321710?t=4020)–01:08:00; [“To BGA or Not to BGA”](https://www.buzzsprout.com/1066066/episodes/19944540-to-bga-or-not-to-bga) (Oct 2026), [16:43](https://www.buzzsprout.com/1066066/episodes/19944540?t=1003)–17:57.
+
+*Last reviewed: 2026-12-02*
+
+---
+
+### PCB-DFA-129: When a semiconductor comes in several packages, choose the largest one that fits
+
+**Permanent address:** https://opendfx.org/PCB-DFA-129
+
+**Recommendation:** Many semiconductors, from diodes and transistors to LEDs, regulators and logic chips, are sold in several packages, from easy to build to barely visible. Before you choose a footprint, look at every package the part is sold in, and take the largest one that fits the space and the product. Choose a 5-pin SOT-23 rather than a leadless package 1 mm square, for example, or an SO-8 rather than a tiny BGA. Judge a package by its pitch (the distance between the centers of neighboring pins) and the size of its pads, not by the size of its body. A BGA with a 0.8 mm pitch is easier to build than a 0.4 mm-pitch QFP, even though the QFP is larger overall (see [PCB-DFA-022](https://opendfx.org/05-assembly/02-component-placement/#pcb-dfa-022-at-fine-pitch-choose-a-bga-or-qfn-over-a-leaded-qfp)).
+
+**Why:** Small packages need the same extra care as small resistors and capacitors (see [PCB-DFA-021](https://opendfx.org/05-assembly/02-component-placement/#pcb-dfa-021-use-the-largest-package-the-board-has-room-for)), and a finer pitch brings problems of its own. The closer the pads, the less room there is for a solder mask dam between them, and a design program's default mask expansion can leave no dam at all (see [PCB-DFA-032](https://opendfx.org/01-design-package/04-footprints/#pcb-dfa-032-put-a-solder-mask-dam-between-every-pad-of-a-fine-pitch-part) and [PCB-DFA-033](https://opendfx.org/01-design-package/04-footprints/#pcb-dfa-033-set-the-solder-mask-expansion-of-fine-pitch-pads-yourself)). A 5-pin SOT-23 fits its pads only one way round, so it can't be placed backwards. A 6-pin leadless package fits either way round, so it depends on a pin-1 mark, and a tiny part leaves little room beside it for that mark or for its reference designator (see [PCB-DFA-034](https://opendfx.org/01-design-package/04-footprints/#pcb-dfa-034-make-pin-1-impossible-to-miss) and [PCB-DFA-066](https://opendfx.org/01-design-package/02-assembly-data/#pcb-dfa-066-give-every-part-a-unique-reference-designator-placed-next-to-its-own-part)). The joints of a leadless part are underneath it, where an inspection camera can't see them, unlike the leads of an SOT-23.
+
+**Typical values:** A pitch wider than 0.5 mm is comfortable, and a design program's default mask expansion usually leaves a dam. A pitch of 0.5 mm is the everyday floor, with the mask expansion set by hand. Use a pitch of 0.4 mm or finer only when the product needs it.
 
 The table below shows three of the eight packages that one single inverter is sold in, with the pads of the maker's example land patterns. The last column is the dam left between neighboring pads when each mask opening is 0.1 mm larger than its pad on every side, a common default in design programs.
 
@@ -3635,11 +3653,11 @@ The table below shows three of the eight packages that one single inverter is so
 | USON, 6 pins | 1.45 by 1.0 mm | 0.5 mm | 0.3 mm | 0.1 mm |
 | X2SON, 6 pins | 1.0 by 1.0 mm | 0.35 mm | 0.18 mm | None: the openings merge |
 
-**What goes wrong if you don't:** Lower yield, solder bridges, parts placed backwards, longer lead times and higher prices, all for no benefit when the board had room.
+**What goes wrong if you don't:** Solder bridges, parts placed backwards and joints that can't be inspected, all for no benefit when the board had room.
 
 **Applies to:** General practice. If a part is sold only in a fine-pitch package, set its mask expansion yourself ([PCB-DFA-033](https://opendfx.org/01-design-package/04-footprints/#pcb-dfa-033-set-the-solder-mask-expansion-of-fine-pitch-pads-yourself)), or ask for laser-imaged mask ([PCB-DFM-046](https://opendfx.org/03-bare-board-fabrication/07-solder-mask/#pcb-dfm-046-where-pads-are-close-together-ask-for-laser-imaged-mask-and-open-it-to-the-size-of-the-pad)).
 
-**Sources:** [“The pick and place assembly process”](https://www.buzzsprout.com/1066066/episodes/4928099-the-pick-and-place-assembly-process) (Aug 2020), [44:00](https://www.buzzsprout.com/1066066/episodes/4928099?t=2640)–48:00; [“Solder paste printing”](https://www.buzzsprout.com/1066066/episodes/5321710-solder-paste-printing) (Sep 2020), [01:07:00](https://www.buzzsprout.com/1066066/episodes/5321710?t=4020)–01:08:00; [“To BGA or Not to BGA”](https://www.buzzsprout.com/1066066/episodes/19944540-to-bga-or-not-to-bga) (Oct 2026), [16:43](https://www.buzzsprout.com/1066066/episodes/19944540?t=1003)–17:57; a logic maker's datasheet for a single inverter sold in eight packages, with example land patterns (checked Dec 2026); Chris Denney (author).
+**Sources:** [“To BGA or Not to BGA”](https://www.buzzsprout.com/1066066/episodes/19944540-to-bga-or-not-to-bga) (Oct 2026), [16:43](https://www.buzzsprout.com/1066066/episodes/19944540?t=1003)–17:57; a logic maker's datasheet for a single inverter sold in eight packages, with example land patterns (checked Dec 2026); Chris Denney (author).
 
 *Last reviewed: 2026-12-02*
 
@@ -4464,7 +4482,7 @@ Source: https://opendfx.org/05-assembly/11-rework/
 
 Rework is removing and replacing parts on an assembled board, by hand with a soldering iron, or with a hot-air or infrared rework station for BGAs and other parts with hidden joints. It's slow, skilled work, and every rework heats the board and its neighbors again.
 
-Much of what makes a board reworkable is decided elsewhere: space around parts ([PCB-DFA-023](https://opendfx.org/05-assembly/02-component-placement/)), package choice ([PCB-DFA-021 and 022](https://opendfx.org/05-assembly/02-component-placement/)), and reflow ratings that allow another heat cycle ([PCB-DFA-026](https://opendfx.org/05-assembly/03-reflow-soldering/)). This page covers sending boards back to be fixed.
+Much of what makes a board reworkable is decided elsewhere: space around parts ([PCB-DFA-023](https://opendfx.org/05-assembly/02-component-placement/)), package choice ([PCB-DFA-021, 022 and 129](https://opendfx.org/05-assembly/02-component-placement/)), and reflow ratings that allow another heat cycle ([PCB-DFA-026](https://opendfx.org/05-assembly/03-reflow-soldering/)). This page covers sending boards back to be fixed.
 
 ### PCB-DFA-063: Before sending boards back for repair, find the failing part and get a return number
 
@@ -5180,7 +5198,7 @@ Most of the cost of an assembled board is decided in layout, long before anyone 
 | Parts on both sides | A second side costs at least 15% more, even if it carries only two passive parts already used on the top. It can cost about twice as much if the bottom parts are all different from the top. | [PCB-DFA-024 and 025](https://opendfx.org/05-assembly/03-reflow-soldering/) |
 | Through-hole parts | Each one is placed and soldered by hand or on a separate machine. | [PCB-DFA-039](https://opendfx.org/05-assembly/05-through-hole-soldering/) |
 | Parts in tubes or loose | They're slower to load and to place than parts on tape. | [PCB-DFA-089](https://opendfx.org/04-components-and-materials/02-packaging/) |
-| Very small or very fine-pitch parts | They need tighter process control and more inspection, and fail more often. | [PCB-DFA-021 and 022](https://opendfx.org/05-assembly/02-component-placement/) |
+| Very small or very fine-pitch parts | They need tighter process control and more inspection, and fail more often. | [PCB-DFA-021, 022 and 129](https://opendfx.org/05-assembly/02-component-placement/) |
 | Hardware such as heatsinks, screws and brackets | Each piece is fitted by hand. | [PCB-DFA-048](https://opendfx.org/05-assembly/06-press-fit-and-mechanical/) |
 | Conformal coating | It needs masking, coating and inspection, usually by hand. | [PCB-DFA-061](https://opendfx.org/05-assembly/09-conformal-coating/) |
 | Cleaning | Many assemblers run no-clean flux only, so cleaning may be sent out to another company. | [PCB-DFA-055](https://opendfx.org/05-assembly/08-cleaning/) |
@@ -5474,7 +5492,7 @@ Source: https://opendfx.org/09-appendices/01-checklist/
 
 ## Appendix A: Pre-release checklist
 
-Every recommendation in the book, 193 in all, as one line you can tick. Work through it before you release a design. Each line links to the full recommendation, which gives the reasons and the numbers. These are recommendations, not rules: where you choose not to follow one, it helps to tell your manufacturer why.
+Every recommendation in the book, 194 in all, as one line you can tick. Work through it before you release a design. Each line links to the full recommendation, which gives the reasons and the numbers. These are recommendations, not rules: where you choose not to follow one, it helps to tell your manufacturer why.
 
 ### Part 1: The design package (what you send)
 
@@ -5690,6 +5708,7 @@ Every recommendation in the book, 193 in all, as one line you can tick. Work thr
 #### [Component placement](https://opendfx.org/05-assembly/02-component-placement/)
 
 - [ ] **PCB-DFA-021:** [Use the largest package the board has room for](https://opendfx.org/05-assembly/02-component-placement/#pcb-dfa-021-use-the-largest-package-the-board-has-room-for)
+- [ ] **PCB-DFA-129:** [When a semiconductor comes in several packages, choose the largest one that fits](https://opendfx.org/05-assembly/02-component-placement/#pcb-dfa-129-when-a-semiconductor-comes-in-several-packages-choose-the-largest-one-that-fits)
 - [ ] **PCB-DFA-022:** [At fine pitch, choose a BGA or QFN over a leaded QFP](https://opendfx.org/05-assembly/02-component-placement/#pcb-dfa-022-at-fine-pitch-choose-a-bga-or-qfn-over-a-leaded-qfp)
 - [ ] **PCB-DFA-023:** [Leave room around every part, and keep tall parts away from tiny ones](https://opendfx.org/05-assembly/02-component-placement/#pcb-dfa-023-leave-room-around-every-part-and-keep-tall-parts-away-from-tiny-ones)
 
@@ -5863,6 +5882,7 @@ While you choose parts and draw the schematic.
 - **PCB-DFA-097:** [Find your long-lead and single-source parts early and buy them ahead, without hoarding](https://opendfx.org/04-components-and-materials/04-sourcing/#pcb-dfa-097-find-your-long-lead-and-single-source-parts-early-and-buy-them-ahead-without-hoarding)
 - **PCB-DFA-020:** [Don't put one very fine-pitch part on a board of large parts](https://opendfx.org/05-assembly/01-solder-paste-and-stencils/#pcb-dfa-020-dont-put-one-very-fine-pitch-part-on-a-board-of-large-parts)
 - **PCB-DFA-021:** [Use the largest package the board has room for](https://opendfx.org/05-assembly/02-component-placement/#pcb-dfa-021-use-the-largest-package-the-board-has-room-for)
+- **PCB-DFA-129:** [When a semiconductor comes in several packages, choose the largest one that fits](https://opendfx.org/05-assembly/02-component-placement/#pcb-dfa-129-when-a-semiconductor-comes-in-several-packages-choose-the-largest-one-that-fits)
 - **PCB-DFA-022:** [At fine pitch, choose a BGA or QFN over a leaded QFP](https://opendfx.org/05-assembly/02-component-placement/#pcb-dfa-022-at-fine-pitch-choose-a-bga-or-qfn-over-a-leaded-qfp)
 - **PCB-DFA-026:** [Check that every part can survive a standard lead-free reflow, and flag any that can't](https://opendfx.org/05-assembly/03-reflow-soldering/#pcb-dfa-026-check-that-every-part-can-survive-a-standard-lead-free-reflow-and-flag-any-that-cant)
 - **PCB-DFA-039:** [Use surface mount by default, and through-hole only where a part takes force](https://opendfx.org/05-assembly/05-through-hole-soldering/#pcb-dfa-039-use-surface-mount-by-default-and-through-hole-only-where-a-part-takes-force)
@@ -5936,6 +5956,7 @@ While you place parts on the board.
 - **PCB-DFA-092:** [Prefer a lower moisture level when you have the choice, and remember a double-sided build uses one floor life for both sides](https://opendfx.org/04-components-and-materials/03-moisture-sensitive-parts/#pcb-dfa-092-prefer-a-lower-moisture-level-when-you-have-the-choice-and-remember-a-double-sided-build-uses-one-floor-life-for-both-sides)
 - **PCB-DFA-020:** [Don't put one very fine-pitch part on a board of large parts](https://opendfx.org/05-assembly/01-solder-paste-and-stencils/#pcb-dfa-020-dont-put-one-very-fine-pitch-part-on-a-board-of-large-parts)
 - **PCB-DFA-021:** [Use the largest package the board has room for](https://opendfx.org/05-assembly/02-component-placement/#pcb-dfa-021-use-the-largest-package-the-board-has-room-for)
+- **PCB-DFA-129:** [When a semiconductor comes in several packages, choose the largest one that fits](https://opendfx.org/05-assembly/02-component-placement/#pcb-dfa-129-when-a-semiconductor-comes-in-several-packages-choose-the-largest-one-that-fits)
 - **PCB-DFA-023:** [Leave room around every part, and keep tall parts away from tiny ones](https://opendfx.org/05-assembly/02-component-placement/#pcb-dfa-023-leave-room-around-every-part-and-keep-tall-parts-away-from-tiny-ones)
 - **PCB-DFA-024:** [On a double-sided board, put small, light parts on one side and heavy parts on the other](https://opendfx.org/05-assembly/03-reflow-soldering/#pcb-dfa-024-on-a-double-sided-board-put-small-light-parts-on-one-side-and-heavy-parts-on-the-other)
 - **PCB-DFA-025:** [Don't put a few parts on the second side just because there's room](https://opendfx.org/05-assembly/03-reflow-soldering/#pcb-dfa-025-dont-put-a-few-parts-on-the-second-side-just-because-theres-room)
@@ -6519,7 +6540,7 @@ In order of publication.
 | [Gloves not Mittens](https://www.buzzsprout.com/1066066/episodes/19269842-gloves-not-mittens) | Jun 2026 | [PCB-DFA-032](https://opendfx.org/01-design-package/04-footprints/#pcb-dfa-032-put-a-solder-mask-dam-between-every-pad-of-a-fine-pitch-part), [PCB-DFA-033](https://opendfx.org/01-design-package/04-footprints/#pcb-dfa-033-set-the-solder-mask-expansion-of-fine-pitch-pads-yourself), [PCB-DFM-033](https://opendfx.org/03-bare-board-fabrication/07-solder-mask/#pcb-dfm-033-choose-green-solder-mask-and-white-legend-unless-you-have-a-reason-not-to), [PCB-DFM-035](https://opendfx.org/03-bare-board-fabrication/07-solder-mask/#pcb-dfm-035-expect-the-fab-to-trim-pads-to-keep-mask-dams-and-check-what-they-changed), [PCB-DFM-046](https://opendfx.org/03-bare-board-fabrication/07-solder-mask/#pcb-dfm-046-where-pads-are-close-together-ask-for-laser-imaged-mask-and-open-it-to-the-size-of-the-pad), [PCB-DFA-082](https://opendfx.org/03-bare-board-fabrication/07-solder-mask/#pcb-dfa-082-join-bga-and-leadless-pads-to-copper-pours-with-a-short-trace-not-straight-into-the-pour), [PCB-DFA-022](https://opendfx.org/05-assembly/02-component-placement/#pcb-dfa-022-at-fine-pitch-choose-a-bga-or-qfn-over-a-leaded-qfp) |
 | [Flex & Rigid-Flex PCB Assembly](https://www.buzzsprout.com/1066066/episodes/19401881-flex-rigid-flex-pcb-assembly) | Jun 2026 | [PCB-DFA-058](https://opendfx.org/05-assembly/08-cleaning/#pcb-dfa-058-flag-parts-that-cant-be-washed-and-dont-wash-rigid-flex-boards-with-chemicals), [PCB-DFA-062](https://opendfx.org/05-assembly/10-depaneling/#pcb-dfa-062-ask-how-flexible-boards-will-be-separated) |
 | [Building the factory of the future with CircuitHub CEO, Andrew Seddon](https://www.buzzsprout.com/1066066/episodes/19621440-building-the-factory-of-the-future-with-circuithub-ceo-andrew-seddon) | Aug 2026 | [PCB-DFM-008](https://opendfx.org/01-design-package/01-fabrication-data/#pcb-dfm-008-send-one-complete-fabrication-package-in-one-format-from-one-revision), [PCB-DFA-030](https://opendfx.org/01-design-package/04-footprints/#pcb-dfa-030-use-one-footprint-per-package-size-not-one-per-part-maker), [PCB-DFA-031](https://opendfx.org/01-design-package/04-footprints/#pcb-dfa-031-check-every-footprint-you-didnt-draw-yourself-against-the-datasheet-and-a-real-part) |
-| [To BGA or Not to BGA](https://www.buzzsprout.com/1066066/episodes/19944540-to-bga-or-not-to-bga) | Oct 2026 | [PCB-DFA-020](https://opendfx.org/05-assembly/01-solder-paste-and-stencils/#pcb-dfa-020-dont-put-one-very-fine-pitch-part-on-a-board-of-large-parts), [PCB-DFA-021](https://opendfx.org/05-assembly/02-component-placement/#pcb-dfa-021-use-the-largest-package-the-board-has-room-for), [PCB-DFA-022](https://opendfx.org/05-assembly/02-component-placement/#pcb-dfa-022-at-fine-pitch-choose-a-bga-or-qfn-over-a-leaded-qfp), [PCB-DFA-126](https://opendfx.org/08-working-with-a-manufacturer/03-design-reviews-and-communication/#pcb-dfa-126-talk-to-your-manufacturer-before-designing-in-anything-unusual-and-dont-assume-standard-pricing) |
+| [To BGA or Not to BGA](https://www.buzzsprout.com/1066066/episodes/19944540-to-bga-or-not-to-bga) | Oct 2026 | [PCB-DFA-020](https://opendfx.org/05-assembly/01-solder-paste-and-stencils/#pcb-dfa-020-dont-put-one-very-fine-pitch-part-on-a-board-of-large-parts), [PCB-DFA-021](https://opendfx.org/05-assembly/02-component-placement/#pcb-dfa-021-use-the-largest-package-the-board-has-room-for), [PCB-DFA-129](https://opendfx.org/05-assembly/02-component-placement/#pcb-dfa-129-when-a-semiconductor-comes-in-several-packages-choose-the-largest-one-that-fits), [PCB-DFA-022](https://opendfx.org/05-assembly/02-component-placement/#pcb-dfa-022-at-fine-pitch-choose-a-bga-or-qfn-over-a-leaded-qfp), [PCB-DFA-126](https://opendfx.org/08-working-with-a-manufacturer/03-design-reviews-and-communication/#pcb-dfa-126-talk-to-your-manufacturer-before-designing-in-anything-unusual-and-dont-assume-standard-pricing) |
 
 ### Other published documents
 

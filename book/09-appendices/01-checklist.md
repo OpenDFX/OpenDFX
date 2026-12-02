@@ -2,7 +2,7 @@
 
 # Appendix A: Pre-release checklist
 
-Every recommendation in the book, 193 in all, as one line you can tick.
+Every recommendation in the book, 194 in all, as one line you can tick.
 Work through it before you release a design.
 Each line links to the full recommendation, which gives the reasons and the numbers.
 These are recommendations, not rules: where you choose not to follow one, it helps to tell your manufacturer why.
@@ -221,6 +221,7 @@ These are recommendations, not rules: where you choose not to follow one, it hel
 ### [Component placement](../05-assembly/02-component-placement.md)
 
 - [ ] **PCB-DFA-021:** [Use the largest package the board has room for](../05-assembly/02-component-placement.md#pcb-dfa-021-use-the-largest-package-the-board-has-room-for)
+- [ ] **PCB-DFA-129:** [When a semiconductor comes in several packages, choose the largest one that fits](../05-assembly/02-component-placement.md#pcb-dfa-129-when-a-semiconductor-comes-in-several-packages-choose-the-largest-one-that-fits)
 - [ ] **PCB-DFA-022:** [At fine pitch, choose a BGA or QFN over a leaded QFP](../05-assembly/02-component-placement.md#pcb-dfa-022-at-fine-pitch-choose-a-bga-or-qfn-over-a-leaded-qfp)
 - [ ] **PCB-DFA-023:** [Leave room around every part, and keep tall parts away from tiny ones](../05-assembly/02-component-placement.md#pcb-dfa-023-leave-room-around-every-part-and-keep-tall-parts-away-from-tiny-ones)
 

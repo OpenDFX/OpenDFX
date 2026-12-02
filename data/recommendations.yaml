@@ -10,7 +10,7 @@ citation: Denney, C. (2026). OpenDFX for Printed Circuit Boards (Version 1.0). h
 note: 'These are recommendations, not rules. Each record links to its page in the book, which has the full text, drawings and sources. Records with a `checks` field are also checked by the OpenDFX KiCad design-rules file (https://opendfx.org/opendfx.kicad_dru): run KiCad''s design rule check with it after placing and routing a board, and look up each report by its recommendation''s permanent address. See https://opendfx.org/kicad/.'
 website: https://opendfx.org
 repository: https://github.com/OpenDFX/OpenDFX
-count: 193
+count: 194
 recommendations:
 - id: PCB-DFM-008
   title: Send one complete fabrication package, in one format, from one revision
@@ -5540,25 +5540,14 @@ recommendations:
   design_stages:
   - parts
   - placement
-  recommendation: Many parts are sold in several packages, from easy to build to barely visible. For every part on the board, choose the largest package that fits the space and the product. For resistors and capacitors, use 0603 where you have room, and 0402 where you need to save space. Go to 0201 or smaller only when the product truly needs it. For every other part, such as diodes, transistors, LEDs, crystals, regulators and logic chips, look at all the packages it's sold in before you choose its footprint, and take the largest one that fits. Choose a 5-pin SOT-23 rather than a leadless package 1 mm square, for example, or an SO-8 rather than a tiny BGA. Judge a package by its pitch (the distance between the centers of neighboring pins) and the size of its pads, not by the size of its body. A BGA with a 0.8 mm pitch is easier to build than a 0.4 mm-pitch QFP, even though the QFP is larger overall (see [PCB-DFA-022](https://opendfx.org/05-assembly/02-component-placement/#pcb-dfa-022-at-fine-pitch-choose-a-bga-or-qfn-over-a-leaded-qfp)).
-  why: Smaller parts need more accurate feeders, nozzles, printing and inspection, and slower machine speeds. They also get less solder (see [PCB-DFA-020](https://opendfx.org/05-assembly/01-solder-paste-and-stencils/)) and are harder to rework and test. 0603 parts are big enough to carry printed value markings, so inspection cameras can check them; 0402 parts aren't. The same is true of every other kind of part, and a finer pitch brings problems of its own. The closer the pads, the less room there is for a solder mask dam between them, and a design program's default mask expansion can leave no dam at all (see [PCB-DFA-032](https://opendfx.org/01-design-package/04-footprints/#pcb-dfa-032-put-a-solder-mask-dam-between-every-pad-of-a-fine-pitch-part) and [PCB-DFA-033](https://opendfx.org/01-design-package/04-footprints/#pcb-dfa-033-set-the-solder-mask-expansion-of-fine-pitch-pads-yourself)). A 5-pin SOT-23 fits its pads only one way round, so it can't be placed backwards. A 6-pin leadless package fits either way round, so it depends on a pin-1 mark, and a tiny part leaves little room beside it for that mark or for its reference designator (see [PCB-DFA-034](https://opendfx.org/01-design-package/04-footprints/#pcb-dfa-034-make-pin-1-impossible-to-miss) and [PCB-DFA-066](https://opendfx.org/01-design-package/02-assembly-data/#pcb-dfa-066-give-every-part-a-unique-reference-designator-placed-next-to-its-own-part)). The joints of a leadless part are underneath it, where an inspection camera can't see them, unlike the leads of an SOT-23.
-  typical_values: |-
-    For resistors and capacitors, 0603 is comfortable. 0402 is the everyday floor, placed by the million without trouble. 0201 is workable, with more care at every step. Use 01005 and smaller only when needed.
-
-    For other parts, a pitch wider than 0.5 mm is comfortable, and a design program's default mask expansion usually leaves a dam. A pitch of 0.5 mm is the everyday floor, with the mask expansion set by hand. Use a pitch of 0.4 mm or finer only when the product needs it.
-
-    The table below shows three of the eight packages that one single inverter is sold in, with the pads of the maker's example land patterns. The last column is the dam left between neighboring pads when each mask opening is 0.1 mm larger than its pad on every side, a common default in design programs.
-
-    | Package | Size, including the pins | Pitch | Space between pads | Dam left at 0.1 mm expansion |
-    |---|---|---|---|---|
-    | SOT-23, 5 pins | 2.9 by 2.8 mm | 0.95 mm | 0.35 mm | 0.15 mm |
-    | USON, 6 pins | 1.45 by 1.0 mm | 0.5 mm | 0.3 mm | 0.1 mm |
-    | X2SON, 6 pins | 1.0 by 1.0 mm | 0.35 mm | 0.18 mm | None: the openings merge |
-  what_goes_wrong: Lower yield, solder bridges, parts placed backwards, longer lead times and higher prices, all for no benefit when the board had room.
-  applies_to: General practice. If a part is sold only in a fine-pitch package, set its mask expansion yourself ([PCB-DFA-033](https://opendfx.org/01-design-package/04-footprints/#pcb-dfa-033-set-the-solder-mask-expansion-of-fine-pitch-pads-yourself)), or ask for laser-imaged mask ([PCB-DFM-046](https://opendfx.org/03-bare-board-fabrication/07-solder-mask/#pcb-dfm-046-where-pads-are-close-together-ask-for-laser-imaged-mask-and-open-it-to-the-size-of-the-pad)).
+  recommendation: For resistors and capacitors, use 0603 where you have room and 0402 where you need to save space. Go to 0201 or smaller only when the product truly needs it. For diodes, transistors, LEDs and chips sold in more than one package, see [PCB-DFA-129](https://opendfx.org/05-assembly/02-component-placement/#pcb-dfa-129-when-a-semiconductor-comes-in-several-packages-choose-the-largest-one-that-fits).
+  why: Smaller parts need more accurate feeders, nozzles, printing and inspection, and slower machine speeds. They also get less solder (see [PCB-DFA-020](https://opendfx.org/05-assembly/01-solder-paste-and-stencils/)) and are harder to rework and test. 0603 parts are big enough to carry printed value markings, so inspection cameras can check them; 0402 parts aren't.
+  typical_values: '0603: comfortable · 0402: the everyday floor, placed by the million without trouble · 0201: workable, with more care at every step · 01005 and smaller: only when needed.'
+  what_goes_wrong: Lower yield, longer lead times and higher prices, for no benefit when the board had room.
+  applies_to: General practice.
   figures: []
   sources:
-    text: '[“The pick and place assembly process”](https://www.buzzsprout.com/1066066/episodes/4928099-the-pick-and-place-assembly-process) (Aug 2020), [44:00](https://www.buzzsprout.com/1066066/episodes/4928099?t=2640)–48:00; [“Solder paste printing”](https://www.buzzsprout.com/1066066/episodes/5321710-solder-paste-printing) (Sep 2020), [01:07:00](https://www.buzzsprout.com/1066066/episodes/5321710?t=4020)–01:08:00; [“To BGA or Not to BGA”](https://www.buzzsprout.com/1066066/episodes/19944540-to-bga-or-not-to-bga) (Oct 2026), [16:43](https://www.buzzsprout.com/1066066/episodes/19944540?t=1003)–17:57; a logic maker''s datasheet for a single inverter sold in eight packages, with example land patterns (checked Dec 2026); Chris Denney (author).'
+    text: '[“The pick and place assembly process”](https://www.buzzsprout.com/1066066/episodes/4928099-the-pick-and-place-assembly-process) (Aug 2020), [44:00](https://www.buzzsprout.com/1066066/episodes/4928099?t=2640)–48:00; [“Solder paste printing”](https://www.buzzsprout.com/1066066/episodes/5321710-solder-paste-printing) (Sep 2020), [01:07:00](https://www.buzzsprout.com/1066066/episodes/5321710?t=4020)–01:08:00; [“To BGA or Not to BGA”](https://www.buzzsprout.com/1066066/episodes/19944540-to-bga-or-not-to-bga) (Oct 2026), [16:43](https://www.buzzsprout.com/1066066/episodes/19944540?t=1003)–17:57.'
     episodes:
     - title: The pick and place assembly process
       url: https://www.buzzsprout.com/1066066/episodes/4928099-the-pick-and-place-assembly-process
@@ -5574,6 +5563,47 @@ recommendations:
       - start_seconds: 4020
         end_seconds: 4080
         url: https://www.buzzsprout.com/1066066/episodes/5321710?t=4020
+    - title: To BGA or Not to BGA
+      url: https://www.buzzsprout.com/1066066/episodes/19944540-to-bga-or-not-to-bga
+      date: Oct 2026
+      timestamps:
+      - start_seconds: 1003
+        end_seconds: 1077
+        url: https://www.buzzsprout.com/1066066/episodes/19944540?t=1003
+    standards: []
+    other: []
+  last_reviewed: '2026-12-02'
+- id: PCB-DFA-129
+  title: When a semiconductor comes in several packages, choose the largest one that fits
+  category: DFA
+  category_name: Design for assembly
+  part: 5
+  part_title: Assembly
+  page_title: Component placement
+  permalink: https://opendfx.org/PCB-DFA-129
+  url: https://opendfx.org/05-assembly/02-component-placement/#pcb-dfa-129-when-a-semiconductor-comes-in-several-packages-choose-the-largest-one-that-fits
+  source_file: book/05-assembly/02-component-placement.md
+  design_stages:
+  - parts
+  - placement
+  recommendation: Many semiconductors, from diodes and transistors to LEDs, regulators and logic chips, are sold in several packages, from easy to build to barely visible. Before you choose a footprint, look at every package the part is sold in, and take the largest one that fits the space and the product. Choose a 5-pin SOT-23 rather than a leadless package 1 mm square, for example, or an SO-8 rather than a tiny BGA. Judge a package by its pitch (the distance between the centers of neighboring pins) and the size of its pads, not by the size of its body. A BGA with a 0.8 mm pitch is easier to build than a 0.4 mm-pitch QFP, even though the QFP is larger overall (see [PCB-DFA-022](https://opendfx.org/05-assembly/02-component-placement/#pcb-dfa-022-at-fine-pitch-choose-a-bga-or-qfn-over-a-leaded-qfp)).
+  why: Small packages need the same extra care as small resistors and capacitors (see [PCB-DFA-021](https://opendfx.org/05-assembly/02-component-placement/#pcb-dfa-021-use-the-largest-package-the-board-has-room-for)), and a finer pitch brings problems of its own. The closer the pads, the less room there is for a solder mask dam between them, and a design program's default mask expansion can leave no dam at all (see [PCB-DFA-032](https://opendfx.org/01-design-package/04-footprints/#pcb-dfa-032-put-a-solder-mask-dam-between-every-pad-of-a-fine-pitch-part) and [PCB-DFA-033](https://opendfx.org/01-design-package/04-footprints/#pcb-dfa-033-set-the-solder-mask-expansion-of-fine-pitch-pads-yourself)). A 5-pin SOT-23 fits its pads only one way round, so it can't be placed backwards. A 6-pin leadless package fits either way round, so it depends on a pin-1 mark, and a tiny part leaves little room beside it for that mark or for its reference designator (see [PCB-DFA-034](https://opendfx.org/01-design-package/04-footprints/#pcb-dfa-034-make-pin-1-impossible-to-miss) and [PCB-DFA-066](https://opendfx.org/01-design-package/02-assembly-data/#pcb-dfa-066-give-every-part-a-unique-reference-designator-placed-next-to-its-own-part)). The joints of a leadless part are underneath it, where an inspection camera can't see them, unlike the leads of an SOT-23.
+  typical_values: |-
+    A pitch wider than 0.5 mm is comfortable, and a design program's default mask expansion usually leaves a dam. A pitch of 0.5 mm is the everyday floor, with the mask expansion set by hand. Use a pitch of 0.4 mm or finer only when the product needs it.
+
+    The table below shows three of the eight packages that one single inverter is sold in, with the pads of the maker's example land patterns. The last column is the dam left between neighboring pads when each mask opening is 0.1 mm larger than its pad on every side, a common default in design programs.
+
+    | Package | Size, including the pins | Pitch | Space between pads | Dam left at 0.1 mm expansion |
+    |---|---|---|---|---|
+    | SOT-23, 5 pins | 2.9 by 2.8 mm | 0.95 mm | 0.35 mm | 0.15 mm |
+    | USON, 6 pins | 1.45 by 1.0 mm | 0.5 mm | 0.3 mm | 0.1 mm |
+    | X2SON, 6 pins | 1.0 by 1.0 mm | 0.35 mm | 0.18 mm | None: the openings merge |
+  what_goes_wrong: Solder bridges, parts placed backwards and joints that can't be inspected, all for no benefit when the board had room.
+  applies_to: General practice. If a part is sold only in a fine-pitch package, set its mask expansion yourself ([PCB-DFA-033](https://opendfx.org/01-design-package/04-footprints/#pcb-dfa-033-set-the-solder-mask-expansion-of-fine-pitch-pads-yourself)), or ask for laser-imaged mask ([PCB-DFM-046](https://opendfx.org/03-bare-board-fabrication/07-solder-mask/#pcb-dfm-046-where-pads-are-close-together-ask-for-laser-imaged-mask-and-open-it-to-the-size-of-the-pad)).
+  figures: []
+  sources:
+    text: '[“To BGA or Not to BGA”](https://www.buzzsprout.com/1066066/episodes/19944540-to-bga-or-not-to-bga) (Oct 2026), [16:43](https://www.buzzsprout.com/1066066/episodes/19944540?t=1003)–17:57; a logic maker''s datasheet for a single inverter sold in eight packages, with example land patterns (checked Dec 2026); Chris Denney (author).'
+    episodes:
     - title: To BGA or Not to BGA
       url: https://www.buzzsprout.com/1066066/episodes/19944540-to-bga-or-not-to-bga
       date: Oct 2026
@@ -7935,7 +7965,7 @@ recommendations:
     | Parts on both sides | A second side costs at least 15% more, even if it carries only two passive parts already used on the top. It can cost about twice as much if the bottom parts are all different from the top. | [PCB-DFA-024 and 025](https://opendfx.org/05-assembly/03-reflow-soldering/) |
     | Through-hole parts | Each one is placed and soldered by hand or on a separate machine. | [PCB-DFA-039](https://opendfx.org/05-assembly/05-through-hole-soldering/) |
     | Parts in tubes or loose | They're slower to load and to place than parts on tape. | [PCB-DFA-089](https://opendfx.org/04-components-and-materials/02-packaging/) |
-    | Very small or very fine-pitch parts | They need tighter process control and more inspection, and fail more often. | [PCB-DFA-021 and 022](https://opendfx.org/05-assembly/02-component-placement/) |
+    | Very small or very fine-pitch parts | They need tighter process control and more inspection, and fail more often. | [PCB-DFA-021, 022 and 129](https://opendfx.org/05-assembly/02-component-placement/) |
     | Hardware such as heatsinks, screws and brackets | Each piece is fitted by hand. | [PCB-DFA-048](https://opendfx.org/05-assembly/06-press-fit-and-mechanical/) |
     | Conformal coating | It needs masking, coating and inspection, usually by hand. | [PCB-DFA-061](https://opendfx.org/05-assembly/09-conformal-coating/) |
     | Cleaning | Many assemblers run no-clean flux only, so cleaning may be sent out to another company. | [PCB-DFA-055](https://opendfx.org/05-assembly/08-cleaning/) |
