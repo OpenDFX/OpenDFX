@@ -982,7 +982,7 @@
         "parts",
         "release"
       ],
-      "recommendation": "Give every location the BOM leaves empty its own line or column marked DNP (do not place), rather than deleting it. Mark parts you'll supply yourself as CONSIGNED, and confirm with the assembler that they'll use your parts and not buy their own. If you'll fit the through-hole parts yourself to save cost on a prototype, mark those lines DNP too.",
+      "recommendation": "Give every location the BOM leaves empty its own line or column marked DNP (do not place), rather than deleting it. Leave the paste on a DNP part's pads in the board files (see [PCB-DFA-019](https://opendfx.org/05-assembly/01-solder-paste-and-stencils/#pcb-dfa-019-put-paste-on-every-pad-a-part-is-soldered-to-dnp-parts-included-and-keep-it-off-pads-that-must-stay-bare)). Mark parts you'll supply yourself as CONSIGNED, and confirm with the assembler that they'll use your parts and not buy their own. If you'll fit the through-hole parts yourself to save cost on a prototype, mark those lines DNP too.",
       "why": "A location missing from the BOM looks like a mistake; one marked DNP is a decision. Assemblers buy from the BOM unless told otherwise, so a consigned part that isn't marked may be bought again, and the wrong one fitted. Through-hole parts are slow and costly to fit at low volumes, and leaving them off is a common, easy saving.",
       "what_goes_wrong": "A question for every empty footprint, or parts fitted that you meant to leave off; a consigned, pre-programmed chip replaced with a blank one.",
       "example": "A designer consigned pre-programmed bootloader chips, and the assembler bought and fitted blank ones instead; the boards had to be shipped back and forth to put it right.",
@@ -1019,7 +1019,7 @@
         "standards": [],
         "other": []
       },
-      "last_reviewed": "2026-11-07"
+      "last_reviewed": "2026-12-07"
     },
     {
       "id": "PCB-DFA-072",
@@ -7400,22 +7400,22 @@
     },
     {
       "id": "PCB-DFA-019",
-      "title": "Put paste on every pad you want soldered, and only those",
+      "title": "Put paste on every pad a part is soldered to, DNP parts included, and keep it off pads that must stay bare",
       "category": "DFA",
       "category_name": "Design for assembly",
       "part": 5,
       "part_title": "Assembly",
       "page_title": "Solder paste printing and stencils",
       "permalink": "https://opendfx.org/PCB-DFA-019",
-      "url": "https://opendfx.org/05-assembly/01-solder-paste-and-stencils/#pcb-dfa-019-put-paste-on-every-pad-you-want-soldered-and-only-those",
+      "url": "https://opendfx.org/05-assembly/01-solder-paste-and-stencils/#pcb-dfa-019-put-paste-on-every-pad-a-part-is-soldered-to-dnp-parts-included-and-keep-it-off-pads-that-must-stay-bare",
       "source_file": "book/05-assembly/01-solder-paste-and-stencils.md",
       "design_stages": [
         "library",
         "release"
       ],
-      "recommendation": "Check the paste layer pad by pad before you release the design. Remove paste from pads that must stay bare, such as test points. The exception is a board with an OSP finish, where test points should get paste (see [PCB-DFT-008](https://opendfx.org/06-test-and-programming/01-test-points/#pcb-dft-008-make-test-points-surface-mount-pads-at-least-09-mm-in-diameter-and-19-mm-apart-with-no-paste)). Add paste where library footprints leave it out, such as surface-mount standoffs and some battery contacts. For a surface-mount standoff, draw the paste openings the maker's datasheet shows; the assembler then adjusts them for its own stencil and the look you expect, often adding a lot more paste.",
-      "why": "The paste layer is the only place the assembler learns which pads get solder, and on which side of the board. Footprints downloaded from part makers often have no paste data at all; a surface-mount standoff then looks like a plain mounting hole.",
-      "what_goes_wrong": "Solder on test points you meant to probe, or a standoff, battery contact or pogo pin soldered on the wrong side or not at all. Assemblers catch many of these, but each catch is a question and a delay.",
+      "recommendation": "Check the paste layer pad by pad before you release the design. Remove paste from pads that must stay bare on every build, such as test points. The exception is a board with an OSP finish, where test points should get paste (see [PCB-DFT-008](https://opendfx.org/06-test-and-programming/01-test-points/#pcb-dft-008-make-test-points-surface-mount-pads-at-least-09-mm-in-diameter-and-19-mm-apart-with-no-paste)). Leave paste on the pads of parts marked DNP (do not place) on the BOM, just as if they were fitted (see [PCB-DFA-071](https://opendfx.org/01-design-package/03-bom/#pcb-dfa-071-mark-do-not-place-and-customer-supplied-lines-clearly)). Add paste where library footprints leave it out, such as surface-mount standoffs and some battery contacts. For a surface-mount standoff, draw the paste openings the maker's datasheet shows; the assembler then adjusts them for its own stencil and the look you expect, often adding a lot more paste.",
+      "why": "The paste layer is the only place the assembler learns which pads get solder, and on which side of the board. Footprints downloaded from part makers often have no paste data at all; a surface-mount standoff then looks like a plain mounting hole. A DNP mark is a decision about one build, made on the BOM, but the paste layer serves every build of the board through one stencil. The assembler sees from the BOM which locations are empty on each build, and decides whether its stencil prints paste on them.",
+      "what_goes_wrong": "Solder on test points you meant to probe, or a standoff, battery contact or pogo pin soldered on the wrong side or not at all. Assemblers catch many of these, but each catch is a question and a delay. If you take the paste off a DNP part's pads, a later build that fits the part has no paste there, so it needs a new stencil, or the part is soldered by hand.",
       "example": "Boards were shipped with solder on every test point. The paste layer asked for it, so that's what was built. The assembler now asks about test points on every new job.",
       "applies_to": "General practice.",
       "figures": [
@@ -7426,7 +7426,7 @@
         }
       ],
       "sources": {
-        "text": "[“Solder paste printing”](https://www.buzzsprout.com/1066066/episodes/5321710-solder-paste-printing) (Sep 2020), [01:04:00](https://www.buzzsprout.com/1066066/episodes/5321710?t=3840)–01:06:00; [“Stencils: The Unsung Heroes of PCB Perfection Pt.1”](https://www.buzzsprout.com/1066066/episodes/15448360-stencils-the-unsung-heroes-of-pcb-perfection-pt-1) (Jul 2024), [06:00](https://www.buzzsprout.com/1066066/episodes/15448360?t=360)–08:00.",
+        "text": "[“Solder paste printing”](https://www.buzzsprout.com/1066066/episodes/5321710-solder-paste-printing) (Sep 2020), [01:04:00](https://www.buzzsprout.com/1066066/episodes/5321710?t=3840)–01:06:00; [“Stencils: The Unsung Heroes of PCB Perfection Pt.1”](https://www.buzzsprout.com/1066066/episodes/15448360-stencils-the-unsung-heroes-of-pcb-perfection-pt-1) (Jul 2024), [06:00](https://www.buzzsprout.com/1066066/episodes/15448360?t=360)–08:00; Chris Denney (author).",
         "episodes": [
           {
             "title": "Solder paste printing",
@@ -7456,7 +7456,7 @@
         "standards": [],
         "other": []
       },
-      "last_reviewed": "2026-11-01"
+      "last_reviewed": "2026-12-07"
     },
     {
       "id": "PCB-DFA-020",
@@ -9609,7 +9609,7 @@
       "design_stages": [
         "library"
       ],
-      "recommendation": "Make each test point a surface-mount copper pad with the solder mask pulled back from it. Make it at least 0.9 mm in diameter, and 1.0 mm if you can. Round pads are the usual choice, but square pads are fine too and give the probe more room to land. For a square pad, use the same numbers for the length of each side. Space test points at least 1.9 mm (75 mil) apart, center to center, and 2.54 mm (100 mil) if you can. Leave paste off the test points (see [PCB-DFA-019](https://opendfx.org/05-assembly/01-solder-paste-and-stencils/#pcb-dfa-019-put-paste-on-every-pad-you-want-soldered-and-only-those)). The one exception is a board with an OSP finish, where you should put paste on the test points so they're solder-coated. Print the net name in silkscreen beside each pad. If someone needs to clip a meter or scope probe on by hand, use a surface-mount test point (a small metal loop made for reflow), not a through-hole one. Tell your assembler on the assembly drawing whether the test points must stay free of flux and solder. If the test points won't be used in production, say that too.",
+      "recommendation": "Make each test point a surface-mount copper pad with the solder mask pulled back from it. Make it at least 0.9 mm in diameter, and 1.0 mm if you can. Round pads are the usual choice, but square pads are fine too and give the probe more room to land. For a square pad, use the same numbers for the length of each side. Space test points at least 1.9 mm (75 mil) apart, center to center, and 2.54 mm (100 mil) if you can. Leave paste off the test points (see [PCB-DFA-019](https://opendfx.org/05-assembly/01-solder-paste-and-stencils/#pcb-dfa-019-put-paste-on-every-pad-a-part-is-soldered-to-dnp-parts-included-and-keep-it-off-pads-that-must-stay-bare)). The one exception is a board with an OSP finish, where you should put paste on the test points so they're solder-coated. Print the net name in silkscreen beside each pad. If someone needs to clip a meter or scope probe on by hand, use a surface-mount test point (a small metal loop made for reflow), not a through-hole one. Tell your assembler on the assembly drawing whether the test points must stay free of flux and solder. If the test points won't be used in production, say that too.",
       "why": "A probe never lands exactly on target, because the fixture and the board both have tolerances. A bigger pad means the probe still hits it. A square pad has about 27% more area than a round pad whose diameter equals the square's side. IPC-2221C asks for test points to be solder-coated, or to have a surface finish that doesn't oxidize. ENIG, HASL, immersion silver and immersion tin don't oxidize the way bare copper does, so on those boards the finish is enough. Solder on a test point makes a dome that a probe can slide off, so avoid it on boards with those finishes. OSP is different, because it leaves bare copper that oxidizes, and probes can't make good contact through the oxide. So on an OSP board, a thin coat of solder on each test point is better than bare copper. Spacing decides which probes will fit. At 2.54 mm, the fixture can use standard probes, which are the sturdiest and cheapest. Closer spacing needs thinner probes, which cost more, bend more easily and wear out faster. A flying-probe tester can reach much smaller pads than a fixture can. So a board laid out for a fixture can always be flying-probed, but not the other way round. A surface-mount test point is placed by the machine and soldered in reflow with everything else, so it adds almost nothing to the cost. A through-hole test point has to be fitted by hand and soldered afterwards, often by selective soldering, which is slower and harder than reflow. Test points that must stay clean also have to be protected during selective soldering, and that can get in the way of soldering nearby through-hole parts. If the assembler knows the test points won't be used, it doesn't have to protect them, and selective soldering is much easier.",
       "typical_values": "| Test point | Minimum | Recommended |\n|---|---|---|\n| Pad diameter | 0.9 mm | 1.0 mm or more |\n| Center-to-center spacing | 1.9 mm (75 mil) | 2.54 mm (100 mil) |\n\nIPC-2221C says a test land used for probing should be at least 0.9 mm in diameter. It says 0.6 mm is possible on boards smaller than 7,700 mm². It also asks for test lands on 2.5 mm centers where possible, so standard probes can be used. One test-equipment maker's fixture specification asks for test points at least 1.0 mm in diameter and at least 2.0 mm apart. The fixture builder on the podcast gives 0.8 mm as its minimum. Some published guides say 1.27 mm (50 mil) spacing is possible, but it costs more. Flying-probe testers can usually probe pads of 0.5 mm or smaller, but check with yours.",
       "what_goes_wrong": "Probes miss their pads, and good boards fail the test. Or the fixture costs more because it needs fine probes.",

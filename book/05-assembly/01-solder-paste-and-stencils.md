@@ -35,16 +35,19 @@ If you've already reduced them, they reduce them again, and the pads get too lit
 
 ---
 
-## PCB-DFA-019: Put paste on every pad you want soldered, and only those
+## PCB-DFA-019: Put paste on every pad a part is soldered to, DNP parts included, and keep it off pads that must stay bare
 
 **Recommendation:** Check the paste layer pad by pad before you release the design.
-Remove paste from pads that must stay bare, such as test points.
+Remove paste from pads that must stay bare on every build, such as test points.
 The exception is a board with an OSP finish, where test points should get paste (see [PCB-DFT-008](../06-test-and-programming/01-test-points.md#pcb-dft-008-make-test-points-surface-mount-pads-at-least-09-mm-in-diameter-and-19-mm-apart-with-no-paste)).
+Leave paste on the pads of parts marked DNP (do not place) on the BOM, just as if they were fitted (see [PCB-DFA-071](../01-design-package/03-bom.md#pcb-dfa-071-mark-do-not-place-and-customer-supplied-lines-clearly)).
 Add paste where library footprints leave it out, such as surface-mount standoffs and some battery contacts.
 For a surface-mount standoff, draw the paste openings the maker's datasheet shows; the assembler then adjusts them for its own stencil and the look you expect, often adding a lot more paste.
 
 **Why:** The paste layer is the only place the assembler learns which pads get solder, and on which side of the board.
 Footprints downloaded from part makers often have no paste data at all; a surface-mount standoff then looks like a plain mounting hole.
+A DNP mark is a decision about one build, made on the BOM, but the paste layer serves every build of the board through one stencil.
+The assembler sees from the BOM which locations are empty on each build, and decides whether its stencil prints paste on them.
 
 ![D34: Drawn to scale except copper and mask thickness, after a maker's datasheet for an M3 surface-mount standoff 5 mm long, with the plated hole most boards use. Plan views of a 7.4 mm round pad around a 4.4 mm plated hole: with no paste in the footprint the pad stays bare; with the maker's stencil, a ring of paste from 4.48 to 7.27 mm in four segments covers it. Cut-away side views after reflow: the standoff's 6 mm body rests on the pad and its 4.2 mm locating collar drops into the hole. With no paste it sits loose; with paste, solder fills under the body, forms a fillet out to the pad's edge, and some drains down the hole round the collar.](images/standoff-paste.svg)
 
@@ -55,6 +58,7 @@ Some of the solder drains down the plated hole, which is one reason assemblers o
 
 **What goes wrong if you don't:** Solder on test points you meant to probe, or a standoff, battery contact or pogo pin soldered on the wrong side or not at all.
 Assemblers catch many of these, but each catch is a question and a delay.
+If you take the paste off a DNP part's pads, a later build that fits the part has no paste there, so it needs a new stencil, or the part is soldered by hand.
 
 **Example:** Boards were shipped with solder on every test point.
 The paste layer asked for it, so that's what was built.
@@ -62,9 +66,9 @@ The assembler now asks about test points on every new job.
 
 **Applies to:** General practice.
 
-**Sources:** [“Solder paste printing”](https://www.buzzsprout.com/1066066/episodes/5321710-solder-paste-printing) (Sep 2020), [01:04:00](https://www.buzzsprout.com/1066066/episodes/5321710?t=3840)–01:06:00; [“Stencils: The Unsung Heroes of PCB Perfection Pt.1”](https://www.buzzsprout.com/1066066/episodes/15448360-stencils-the-unsung-heroes-of-pcb-perfection-pt-1) (Jul 2024), [06:00](https://www.buzzsprout.com/1066066/episodes/15448360?t=360)–08:00.
+**Sources:** [“Solder paste printing”](https://www.buzzsprout.com/1066066/episodes/5321710-solder-paste-printing) (Sep 2020), [01:04:00](https://www.buzzsprout.com/1066066/episodes/5321710?t=3840)–01:06:00; [“Stencils: The Unsung Heroes of PCB Perfection Pt.1”](https://www.buzzsprout.com/1066066/episodes/15448360-stencils-the-unsung-heroes-of-pcb-perfection-pt-1) (Jul 2024), [06:00](https://www.buzzsprout.com/1066066/episodes/15448360?t=360)–08:00; Chris Denney (author).
 
-*Last reviewed: 2026-11-01*
+*Last reviewed: 2026-12-07*
 
 ---
 

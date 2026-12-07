@@ -362,7 +362,7 @@ def check(folder, board=None):
                   f"{len(differ)} of {len(paste.flashes)} paste openings differ from their pads, for example at X {differ[0][0]:.2f} mm, Y {differ[0][1]:.2f} mm. Set the paste margins to zero." if differ else f"{len(paste.flashes)} paste openings checked.")
         if testpads:
             r.add("PCB-DFA-019", f"No paste on test pads, {name}", NOT_MET, f"{len(testpads)} test pads have paste. Remove it, unless the finish is OSP.")
-    r.add("PCB-DFA-019", "Paste on every pad that should be soldered", PERSON, "Check the paste layers pad by pad. Only you know which pads must stay bare.")
+    r.add("PCB-DFA-019", "Paste on every pad a part is soldered to, DNP parts included", PERSON, "Check the paste layers pad by pad. Only you know which pads must stay bare. Leave paste on the pads of DNP parts; the assembler decides from the BOM whether to print it.")
 
     # PCB-DFA-064 and PCB-DFA-066: placement file
     placement = next((p for p in files if re.search(r"(pos|xy|centroid|place)", p.stem, re.I) and p.suffix.lower() in (".txt", ".csv", ".pos")), None)

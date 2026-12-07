@@ -115,7 +115,7 @@ Make it at least 0.9 mm in diameter, and 1.0 mm if you can.
 Round pads are the usual choice, but square pads are fine too and give the probe more room to land.
 For a square pad, use the same numbers for the length of each side.
 Space test points at least 1.9 mm (75 mil) apart, center to center, and 2.54 mm (100 mil) if you can.
-Leave paste off the test points (see [PCB-DFA-019](../05-assembly/01-solder-paste-and-stencils.md#pcb-dfa-019-put-paste-on-every-pad-you-want-soldered-and-only-those)).
+Leave paste off the test points (see [PCB-DFA-019](../05-assembly/01-solder-paste-and-stencils.md#pcb-dfa-019-put-paste-on-every-pad-a-part-is-soldered-to-dnp-parts-included-and-keep-it-off-pads-that-must-stay-bare)).
 The one exception is a board with an OSP finish, where you should put paste on the test points so they're solder-coated.
 Print the net name in silkscreen beside each pad.
 If someone needs to clip a meter or scope probe on by hand, use a surface-mount test point (a small metal loop made for reflow), not a through-hole one.

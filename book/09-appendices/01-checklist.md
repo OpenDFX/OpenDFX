@@ -215,7 +215,7 @@ These are recommendations, not rules: where you choose not to follow one, it hel
 ### [Solder paste printing and stencils](../05-assembly/01-solder-paste-and-stencils.md)
 
 - [ ] **PCB-DFA-018:** [Send the paste layer 1:1 with your copper pads](../05-assembly/01-solder-paste-and-stencils.md#pcb-dfa-018-send-the-paste-layer-11-with-your-copper-pads)
-- [ ] **PCB-DFA-019:** [Put paste on every pad you want soldered, and only those](../05-assembly/01-solder-paste-and-stencils.md#pcb-dfa-019-put-paste-on-every-pad-you-want-soldered-and-only-those)
+- [ ] **PCB-DFA-019:** [Put paste on every pad a part is soldered to, DNP parts included, and keep it off pads that must stay bare](../05-assembly/01-solder-paste-and-stencils.md#pcb-dfa-019-put-paste-on-every-pad-a-part-is-soldered-to-dnp-parts-included-and-keep-it-off-pads-that-must-stay-bare)
 - [ ] **PCB-DFA-020:** [Don't put one very fine-pitch part on a board of large parts](../05-assembly/01-solder-paste-and-stencils.md#pcb-dfa-020-dont-put-one-very-fine-pitch-part-on-a-board-of-large-parts)
 
 ### [Component placement](../05-assembly/02-component-placement.md)

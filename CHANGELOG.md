@@ -14,6 +14,7 @@ The book's version is in `CITATION.cff`, and on the title page of the PDF and EP
 - New: PCB-DFA-129, when a semiconductor comes in several packages, choose the largest one that fits, judged by its pitch and pads rather than its body, with drawing D72: one inverter in three packages, with laser-imaged mask at 1:1 and film-exposed mask at 0.075 mm. Tables give the dam each package keeps and the stencil each needs.
 - PCB-DFA-021 now covers resistors and capacitors only, and links to PCB-DFA-129 for diodes, transistors, LEDs and chips. Its sources about chip packages ("Solder paste printing" at 1:07:00 and "To BGA or Not to BGA" at 16:43) moved to PCB-DFA-129.
 - PCB-DFM-035 and PCB-DFM-046 now give 0.075 mm on each side as the recommended mask expansion for film-exposed mask, and 0.05 mm as the minimum, as PCB-DFA-032 does.
+- PCB-DFA-019 now says to leave paste on the pads of parts marked DNP, because the paste layer serves every build and the assembler handles empty locations from the BOM. Its title is now "Put paste on every pad a part is soldered to, DNP parts included, and keep it off pads that must stay bare". AI agents had read the old title, "Put paste on every pad you want soldered, and only those", as a reason to take paste off DNP parts. PCB-DFA-071 and the release checker now say the same.
 
 ## Version 1.0, released 2026-11-25
 
