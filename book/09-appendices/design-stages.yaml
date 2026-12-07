@@ -124,7 +124,7 @@ PCB-DFA-104: [production]  # Get consigned parts to the assembler at least the q
 PCB-DFA-105: [production]  # Send spares: plenty of cheap parts, at least one of each expensive one, and say when you can't
 PCB-DFA-106: [production]  # Tell your assembler before a substitute part number arrives
 PCB-DFA-018: [library, release]  # Send the paste layer 1:1 with your copper pads
-PCB-DFA-019: [library, release]  # Put paste on every pad you want soldered, and only those
+PCB-DFA-019: [library, release]  # Put paste on every pad a part is soldered to, DNP parts included, and keep it off pads that must stay bare
 PCB-DFA-020: [parts, placement]  # Don't put one very fine-pitch part on a board of large parts
 PCB-DFA-021: [parts, placement]  # Use the largest package the board has room for
 PCB-DFA-129: [parts, placement]  # When a semiconductor comes in several packages, choose the largest one that fits

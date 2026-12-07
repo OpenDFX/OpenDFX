@@ -81,6 +81,7 @@ One assembler received a freshly generated BOM with 16 obsolete part numbers on 
 ## PCB-DFA-071: Mark do-not-place and customer-supplied lines clearly
 
 **Recommendation:** Give every location the BOM leaves empty its own line or column marked DNP (do not place), rather than deleting it.
+Leave the paste on a DNP part's pads in the board files (see [PCB-DFA-019](../05-assembly/01-solder-paste-and-stencils.md#pcb-dfa-019-put-paste-on-every-pad-a-part-is-soldered-to-dnp-parts-included-and-keep-it-off-pads-that-must-stay-bare)).
 Mark parts you'll supply yourself as CONSIGNED, and confirm with the assembler that they'll use your parts and not buy their own.
 If you'll fit the through-hole parts yourself to save cost on a prototype, mark those lines DNP too.
 
@@ -96,7 +97,7 @@ Through-hole parts are slow and costly to fit at low volumes, and leaving them o
 
 **Sources:** [“How Joel Murphy went from visual artist to electronics design engineer”](https://www.buzzsprout.com/1066066/episodes/5963659-how-joel-murphy-went-from-visual-artist-to-electronics-design-engineer) (Oct 2020), [24:00](https://www.buzzsprout.com/1066066/episodes/5963659?t=1440)–25:00; [“All the Tricks and Gotchas in Surface Mount Assembly (Repost from the Coriolis Effect)”](https://www.buzzsprout.com/1066066/episodes/11006453-all-the-tricks-and-gotchas-in-surface-mount-assembly-repost-from-the-coriolis-effect) (Jul 2022), [30:00](https://www.buzzsprout.com/1066066/episodes/11006453?t=1800)–31:00; Chris Denney (author).
 
-*Last reviewed: 2026-11-07*
+*Last reviewed: 2026-12-07*
 
 ---
 
